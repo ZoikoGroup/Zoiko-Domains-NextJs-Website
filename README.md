@@ -16,7 +16,7 @@ npm run build && npm start
 app/
   layout.tsx                 # Root layout: fonts, Header, Footer
   page.tsx                   # Home
-  about-zoiko-domains/page.tsx
+  about-us/page.tsx
   pricing/page.tsx
   [...slug]/page.tsx         # "Coming soon" page for nav/footer links without a page yet
   not-found.tsx
@@ -24,7 +24,7 @@ components/
   layout/                    # Header, TopBar, MobileMenu
     footer/                  # FooterHero, FooterLinks, FooterBrandCard, FooterBottom
   home/                      # Sections used by app/page.tsx
-  about-zoiko-domains/       # Sections used by app/about-zoiko-domains/page.tsx
+  about-us/                  # Sections used by app/about-us/page.tsx
   pricing/                   # Sections used by app/pricing/page.tsx
   ui/                        # Shared: Reveal, SectionHeading, Globe, Accordion, CtaBanner, PageHero, CountUp, Logo
 lib/navigation.ts            # All header mega-menu, footer and legal links (edit here)
