@@ -53,10 +53,11 @@ const panelSteps = [
 ];
 
 const assurances = [
-  { icon: ShieldCheck, title: "Transparent Pricing", text: "Clear registration and renewal costs" },
-  { icon: Lock, title: "Secure & Reliable", text: "Industry-leading DNS and protection" },
-  { icon: Zap, title: "Fast & Simple", text: "Search, register and manage with ease" },
-  { icon: Headphones, title: "Expert Support", text: "Global, responsive assistance" },
+  // Each description is split exactly where the Figma breaks it, so it always shows as two lines.
+  { icon: ShieldCheck, title: "Transparent Pricing", lines: ["Clear registration and", "renewal costs"] },
+  { icon: Lock, title: "Secure & Reliable", lines: ["Industry-leading DNS", "and protection"] },
+  { icon: Zap, title: "Fast & Simple", lines: ["Search, register and", "manage with ease"] },
+  { icon: Headphones, title: "Expert Support", lines: ["Global, responsive", "assistance"] },
 ];
 
 function SearchPill() {
@@ -98,14 +99,16 @@ function SearchPill() {
 export default function PopularExtensions() {
   return (
     <section className="bg-gradient-to-b from-white to-slate-50 py-16 sm:py-20">
-      <div className="container-x">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-0">
+      {/* Same 56px side margins as the Figma (and the hero), so the 4 cards are wide enough for one-line prices */}
+      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 xl:px-14">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-0">
           <Reveal className="relative z-10">
             <p className="flex items-center gap-4 text-xs font-semibold tracking-[0.22em] text-slate-900 uppercase sm:text-sm">
               Your place in the digital world
               <span className="h-0.5 w-16 bg-brand-700" />
             </p>
-            <h2 className="mt-4 text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl">
+            {/* Single line on desktop like the Figma; the size scales with the viewport so it always fits */}
+            <h2 className="mt-4 text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[clamp(2.75rem,4.3vw,4rem)] lg:whitespace-nowrap">
               Find Your <span className="text-brand-700">Perfect Domain.</span>
             </h2>
             <p className="mt-4 max-w-2xl text-base text-slate-700 sm:text-xl sm:leading-relaxed">
@@ -142,12 +145,12 @@ export default function PopularExtensions() {
           </Reveal>
         </div>
 
-        <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <Stagger className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4 xl:gap-4">
           {extensions.map((x) => (
             <motion.article
               key={x.tld}
               variants={staggerChild}
-              className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/10"
+              className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition xl:px-4 duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/10"
             >
               <div className="flex items-start gap-4">
                 <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-white shadow-lg shadow-slate-900/15 ${x.tile}`}>
@@ -163,12 +166,13 @@ export default function PopularExtensions() {
               </div>
 
               <div className="mt-auto pt-5">
-                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-t border-slate-200 pt-5 text-xs text-slate-600">
+                {/* Always one line. On 4-column desktops the text scales with the viewport (cards do too), capped at the Figma's 12px / 14px. */}
+                <div className="flex items-baseline justify-between gap-x-2 border-t border-slate-200 pt-5 text-xs whitespace-nowrap text-slate-600 xl:text-[min(12px,0.833vw)]">
                   <span>
-                    Registration <strong className="ml-1 text-sm font-bold text-slate-900">{x.register}</strong>
+                    Registration <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.register}</strong>
                   </span>
                   <span>
-                    Renewal <strong className="ml-1 text-sm font-bold text-slate-900">{x.renew}</strong> / {x.term}
+                    Renewal <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.renew}</strong> / {x.term}
                   </span>
                 </div>
                 <Link
@@ -184,24 +188,39 @@ export default function PopularExtensions() {
         </Stagger>
 
         <Reveal delay={0.1} className="mt-6">
-          <div className="flex flex-col gap-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-900/5 lg:flex-row lg:items-center lg:rounded-full lg:py-4 lg:pr-3 lg:pl-8">
-            <ul className="grid flex-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
-              {assurances.map((a, i) => (
-                <li key={a.title} className={`flex items-center gap-4 lg:px-6 ${i === 0 ? "lg:pl-0" : "lg:border-l lg:border-slate-200"}`}>
-                  <a.icon className="h-7 w-7 shrink-0 text-slate-900" strokeWidth={1.6} />
+          {/*
+            From 768px up this is always the Figma's single pill row with the button on the right.
+            Every size is "Figma px × --s", where --s = viewport / 1440 (capped at 1), so the whole strip
+            scales down as one piece on smaller screens instead of re-flowing. Phones get a stacked layout.
+          */}
+          <div
+            style={{ "--s": "min(1px, calc(100vw / 1440))" } as React.CSSProperties}
+            className="flex flex-col gap-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-900/5 md:flex-row md:items-center md:gap-[calc(var(--s)*12)] md:rounded-full md:py-[calc(var(--s)*16)] md:pr-[calc(var(--s)*12)] md:pl-[calc(var(--s)*32)]"
+          >
+            <ul className="grid flex-1 gap-5 sm:grid-cols-2 md:flex md:min-w-0 md:gap-0">
+              {assurances.map((a) => (
+                <li
+                  key={a.title}
+                  className="flex items-center gap-4 md:flex-1 md:gap-[calc(var(--s)*16)] md:border-l md:border-slate-200 md:px-[calc(var(--s)*20)] md:first:border-l-0 md:first:pl-0"
+                >
+                  <a.icon className="h-7 w-7 shrink-0 text-slate-900 md:h-[calc(var(--s)*28)] md:w-[calc(var(--s)*28)]" strokeWidth={1.6} />
                   <span>
-                    <span className="block text-base font-bold text-slate-900">{a.title}</span>
-                    <span className="block text-[13px] leading-snug text-slate-600">{a.text}</span>
+                    <span className="block text-base font-bold whitespace-nowrap text-slate-900 md:text-[calc(var(--s)*16)]">{a.title}</span>
+                    <span className="block text-[13px] leading-snug whitespace-nowrap text-slate-600 md:text-[calc(var(--s)*13)]">
+                      {a.lines[0]}
+                      <br />
+                      {a.lines[1]}
+                    </span>
                   </span>
                 </li>
               ))}
             </ul>
             <Link
               href="/all-extensions"
-              className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-brand-700 px-7 py-4 text-lg font-semibold text-white shadow-lg shadow-brand-700/30 transition hover:bg-brand-600"
+              className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-brand-700 px-7 py-4 text-lg font-semibold whitespace-nowrap text-white shadow-lg shadow-brand-700/30 transition hover:bg-brand-600 md:gap-[calc(var(--s)*12)] md:px-[calc(var(--s)*28)] md:py-[calc(var(--s)*16)] md:text-[calc(var(--s)*18)]"
             >
               View All Domain Extensions
-              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1 md:h-[calc(var(--s)*20)] md:w-[calc(var(--s)*20)]" />
             </Link>
           </div>
         </Reveal>
