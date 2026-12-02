@@ -57,9 +57,15 @@ export default function Header() {
         )}
         onMouseLeave={scheduleClose}
       >
-        <div className={clsx("container-x flex items-center justify-between transition-all duration-300", scrolled ? "h-16" : "h-16 lg:h-[76px]")}>
-          <div className="flex items-center gap-10">
-            <Logo />
+        {/* Mobile: logo | actions. Desktop: 3 columns — logo | centred nav | actions (equal side columns keep the nav truly centred). */}
+        <div
+          className={clsx(
+            "container-x flex items-center justify-between gap-6 transition-all duration-300 lg:grid lg:grid-cols-[1fr_auto_1fr]",
+            scrolled ? "h-16" : "h-16 lg:h-[76px]",
+          )}
+        >
+          <div className="flex items-center lg:contents">
+            <Logo className="lg:justify-self-start" />
             <nav aria-label="Main" className="hidden lg:block">
               <ul className="flex items-center gap-1">
                 {mainNav.map((item) => {
@@ -102,7 +108,7 @@ export default function Header() {
             </nav>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 lg:justify-self-end">
             <Link
               href="/cart"
               aria-label="Cart, 0 items"
