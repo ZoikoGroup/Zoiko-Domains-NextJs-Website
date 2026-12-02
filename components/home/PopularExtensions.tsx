@@ -1,76 +1,214 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
-import { Eyebrow, ArrowLink } from "@/components/ui/Eyebrow";
-import { Stagger, staggerChild } from "@/components/ui/Reveal";
-import Reveal from "@/components/ui/Reveal";
+import { useState } from "react";
+import { Search, ArrowRight, ShieldCheck, Laptop, ChartNoAxesCombined, Globe, Layers, Users, Cpu, Rocket, CodeXml, Lock, Zap, Headphones } from "lucide-react";
+import Reveal, { Stagger, staggerChild } from "@/components/ui/Reveal";
 
-// Prices are placeholders from the design — replace "$XX.XX" with catalog prices.
-const extensions = [
-  { tld: ".com", tag: "Most familiar", text: "A familiar choice for businesses and individuals.", register: "$XX.XX", registerNote: "first year", renew: "$XX.XX", note: "Excl. taxes and ICANN fee." },
-  { tld: ".org", tag: "Communities", text: "Trusted by nonprofits, communities and open projects.", register: "$XX.XX", registerNote: "first year", renew: "$XX.XX", note: "Excl. taxes and ICANN fee." },
-  { tld: ".net", tag: "Tech & services", text: "Suited to networks, technology products and services.", register: "$XX.XX", registerNote: "first year", renew: "$XX.XX", note: "Excl. taxes and ICANN fee." },
-  { tld: ".co", tag: "Startups", text: "Short and flexible for companies and new ventures.", register: "$XX.XX", registerNote: "first year", renew: "$XX.XX", note: "Excl. taxes." },
-  { tld: ".ai", tag: "Technology", text: "Popular with AI products and technology ventures.", register: "$XX.XX", registerNote: "per year · 2-year minimum", renew: "$XX.XX", note: "Total due for 2 years shown at checkout." },
-  { tld: ".co.uk", tag: "United Kingdom", text: "For individuals and businesses in the United Kingdom.", register: "$XX.XX", registerNote: "first year", renew: "$XX.XX", note: "Excl. VAT where applicable." },
+function UkFlag() {
+  return (
+    <svg viewBox="0 0 60 30" className="h-6 w-9 rounded-[3px]" aria-hidden>
+      <clipPath id="uk-flag">
+        <path d="M30 15h30v15zv15H0zH0V0zV0h30z" />
+      </clipPath>
+      <path d="M0 0v30h60V0z" fill="#012169" />
+      <path d="M0 0l60 30m0-30L0 30" stroke="#fff" strokeWidth="6" />
+      <path d="M0 0l60 30m0-30L0 30" clipPath="url(#uk-flag)" stroke="#C8102E" strokeWidth="4" />
+      <path d="M30 0v30M0 15h60" stroke="#fff" strokeWidth="10" />
+      <path d="M30 0v30M0 15h60" stroke="#C8102E" strokeWidth="6" />
+    </svg>
+  );
+}
+
+type Extension = {
+  tld: string;
+  tag: string;
+  text: string;
+  register: string;
+  renew: string;
+  term: string;
+  icon: React.ComponentType<{ className?: string }>;
+  tile: string;
+};
+
+// Standard first-term and renewal prices (USD) from the design.
+const extensions: Extension[] = [
+  { tld: ".com", tag: "Global Favorite", text: "A globally recognized choice for businesses and individuals.", register: "$12.99", renew: "$19.99", term: "year", icon: Globe, tile: "from-emerald-500 to-teal-700" },
+  { tld: ".co.uk", tag: "UK Presence", text: "A distinctive choice for your UK digital presence.", register: "$9.99", renew: "$12.99", term: "year", icon: UkFlag, tile: "from-indigo-600 to-violet-800" },
+  { tld: ".net", tag: "Technology", text: "Ideal for technology, networks and online services.", register: "$14.99", renew: "$19.99", term: "year", icon: Layers, tile: "from-sky-500 to-blue-700" },
+  { tld: ".org", tag: "Organizations", text: "A familiar home for nonprofits, communities and open projects.", register: "$12.99", renew: "$19.99", term: "year", icon: Users, tile: "from-violet-500 to-purple-700" },
+  { tld: ".ai", tag: "AI & Innovation", text: "For artificial intelligence and emerging technology.", register: "$69.99", renew: "$69.99", term: "2 years", icon: Cpu, tile: "from-emerald-500 to-teal-700" },
+  { tld: ".co", tag: "Entrepreneurs", text: "A short, versatile choice for startups and growing businesses.", register: "$24.99", renew: "$29.99", term: "year", icon: Rocket, tile: "from-orange-400 to-orange-600" },
+  { tld: ".io", tag: "Developers", text: "Popular with software teams, SaaS and developer tools.", register: "$39.99", renew: "$49.99", term: "year", icon: CodeXml, tile: "from-sky-500 to-blue-700" },
+  { tld: ".xyz", tag: "Modern Brands", text: "A modern choice for creative, innovative and digital-first brands.", register: "$12.99", renew: "$14.99", term: "year", icon: Layers, tile: "from-pink-500 to-rose-600" },
 ];
+
+const panelSteps = [
+  { icon: ShieldCheck, title: "Register", text: "Secure your domain" },
+  { icon: Laptop, title: "Build", text: "Create your presence" },
+  { icon: ChartNoAxesCombined, title: "Grow", text: "Scale without limits" },
+];
+
+const assurances = [
+  { icon: ShieldCheck, title: "Transparent Pricing", text: "Clear registration and renewal costs" },
+  { icon: Lock, title: "Secure & Reliable", text: "Industry-leading DNS and protection" },
+  { icon: Zap, title: "Fast & Simple", text: "Search, register and manage with ease" },
+  { icon: Headphones, title: "Expert Support", text: "Global, responsive assistance" },
+];
+
+function SearchPill() {
+  const router = useRouter();
+  const [q, setQ] = useState("");
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const name = q.trim().toLowerCase().replace(/\s+/g, "");
+    router.push(name ? `/domain-search?q=${encodeURIComponent(name)}` : "/domain-search");
+  };
+  return (
+    <form
+      onSubmit={submit}
+      className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 pl-5 shadow-xl shadow-slate-900/5 transition focus-within:border-brand-500 sm:rounded-full sm:p-2 sm:pl-7"
+    >
+      <Search className="h-5 w-5 shrink-0 text-slate-700" />
+      <label htmlFor="extensions-search" className="sr-only">
+        Search for a domain
+      </label>
+      <input
+        id="extensions-search"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        placeholder="Search for a domain (e.g. yourbrand.com)"
+        autoComplete="off"
+        className="min-w-0 flex-1 bg-transparent py-3 text-base text-slate-900 placeholder:text-slate-500 focus:outline-none sm:text-lg"
+      />
+      <button
+        type="submit"
+        className="group inline-flex shrink-0 items-center gap-2.5 rounded-xl bg-brand-700 px-5 py-3.5 text-base font-semibold text-white shadow-lg shadow-brand-700/30 transition hover:bg-brand-600 sm:rounded-full sm:px-8 sm:text-lg"
+      >
+        <span className="max-sm:sr-only">Search Domains</span>
+        <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+      </button>
+    </form>
+  );
+}
 
 export default function PopularExtensions() {
   return (
-    <section className="bg-white py-16 sm:py-24">
+    <section className="bg-gradient-to-b from-white to-slate-50 py-16 sm:py-20">
       <div className="container-x">
-        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
-          <Reveal className="max-w-xl">
-            <Eyebrow>Popular extensions</Eyebrow>
-            <h2 className="mt-3 text-3xl font-extrabold sm:text-[2.6rem]">Find your domain extension.</h2>
-            <p className="mt-3 text-slate-600">Registration and renewal prices sit side by side, so you know what you&apos;ll pay this year and next.</p>
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-0">
+          <Reveal className="relative z-10">
+            <p className="flex items-center gap-4 text-xs font-semibold tracking-[0.22em] text-slate-900 uppercase sm:text-sm">
+              Your place in the digital world
+              <span className="h-0.5 w-16 bg-brand-700" />
+            </p>
+            <h2 className="mt-4 text-4xl font-extrabold tracking-[-0.03em] sm:text-6xl">
+              Find Your <span className="text-brand-700">Perfect Domain.</span>
+            </h2>
+            <p className="mt-4 max-w-2xl text-base text-slate-700 sm:text-xl sm:leading-relaxed">
+              Discover the perfect domain for your business, brand or next big idea. Register with confidence, transparent pricing and the freedom to grow.
+            </p>
+            <div className="mt-8 lg:-mr-24">
+              <SearchPill />
+            </div>
           </Reveal>
-          <Reveal delay={0.1}>
-            <ArrowLink href="/all-extensions">View all domain extensions</ArrowLink>
+
+          <Reveal direction="left" delay={0.1}>
+            <div className="relative h-64 overflow-hidden rounded-2xl bg-[#0b2135] sm:h-[273px] lg:rounded-l-[45%_50%] lg:rounded-r-none">
+              <Image src="/home/extensions-globe-network.webp" alt="" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover object-left" />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#0b2135]/30 to-[#0b2135]/95" />
+              <ul className="absolute inset-y-0 right-0 flex flex-col justify-center gap-5 border-l border-white/15 pr-6 pl-6 sm:pr-14">
+                {panelSteps.map((s, i) => (
+                  <motion.li
+                    key={s.title}
+                    initial={{ opacity: 0, x: 16 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.4 + i * 0.15 }}
+                    className="flex items-center gap-4"
+                  >
+                    <s.icon className="h-8 w-8 shrink-0 text-white" strokeWidth={1.4} />
+                    <span>
+                      <span className="block font-display text-xl font-bold text-white">{s.title}</span>
+                      <span className="block text-sm text-slate-200 sm:text-[15px]">{s.text}</span>
+                    </span>
+                  </motion.li>
+                ))}
+              </ul>
+            </div>
           </Reveal>
         </div>
 
-        <Stagger className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {extensions.map((x) => (
             <motion.article
               key={x.tld}
               variants={staggerChild}
-              className="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/10"
+              className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/10"
             >
-              <div className="flex items-start justify-between gap-3">
-                <h3 className="font-mono text-2xl font-medium text-slate-900">{x.tld}</h3>
-                <span className="mt-1 rounded-full bg-brand-50 px-2.5 py-0.5 text-[10px] font-semibold whitespace-nowrap text-brand-800 ring-1 ring-brand-100">{x.tag}</span>
-              </div>
-              <p className="mt-4 text-sm text-slate-600">{x.text}</p>
-              <div className="mt-4 grid grid-cols-2 gap-4 border-t border-slate-100 pt-4">
-                <div>
-                  <p className="text-xs text-slate-500">Register</p>
-                  <p className="mt-0.5 font-mono text-base font-semibold text-slate-900">{x.register}</p>
-                  <p className="text-xs text-slate-500">{x.registerNote}</p>
-                </div>
-                <div>
-                  <p className="text-xs text-slate-500">Renews at</p>
-                  <p className="mt-0.5 font-mono text-base font-semibold text-slate-900">{x.renew}</p>
-                  <p className="text-xs text-slate-500">per year</p>
+              <div className="flex items-start gap-4">
+                <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-white shadow-lg shadow-slate-900/15 ${x.tile}`}>
+                  <x.icon className="h-6 w-6" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="text-3xl font-bold tracking-tight">{x.tld}</h3>
+                    <span className="rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold whitespace-nowrap text-brand-800">{x.tag}</span>
+                  </div>
+                  <p className="mt-1.5 text-[15px] leading-snug text-slate-600">{x.text}</p>
                 </div>
               </div>
-              <p className="mt-4 flex-1 text-xs text-slate-500">{x.note}</p>
-              <Link
-                href={`/domain-search?tld=${encodeURIComponent(x.tld)}`}
-                className="mt-4 block rounded-md border border-brand-700/60 py-2.5 text-center text-sm font-semibold text-brand-700 transition group-hover:border-brand-700 hover:bg-brand-700 hover:text-white"
-              >
-                Search {x.tld}
-              </Link>
+
+              <div className="mt-auto pt-5">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-t border-slate-200 pt-5 text-xs text-slate-600">
+                  <span>
+                    Registration <strong className="ml-1 text-sm font-bold text-slate-900">{x.register}</strong>
+                  </span>
+                  <span>
+                    Renewal <strong className="ml-1 text-sm font-bold text-slate-900">{x.renew}</strong> / {x.term}
+                  </span>
+                </div>
+                <Link
+                  href={`/domain-search?tld=${encodeURIComponent(x.tld)}`}
+                  className="mt-4 flex items-center justify-center gap-2.5 rounded-lg border border-brand-700 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-700 hover:text-white"
+                >
+                  Search {x.tld}
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
             </motion.article>
           ))}
         </Stagger>
 
-        <Reveal delay={0.1}>
-          <p className="mt-8 text-xs text-slate-500">
-            Prices in USD, excluding applicable taxes and the ICANN fee where it applies. Shown as of [catalog date]; your total is confirmed before payment.
-          </p>
+        <Reveal delay={0.1} className="mt-6">
+          <div className="flex flex-col gap-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-900/5 lg:flex-row lg:items-center lg:rounded-full lg:py-4 lg:pr-3 lg:pl-8">
+            <ul className="grid flex-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
+              {assurances.map((a, i) => (
+                <li key={a.title} className={`flex items-center gap-4 lg:px-6 ${i === 0 ? "lg:pl-0" : "lg:border-l lg:border-slate-200"}`}>
+                  <a.icon className="h-7 w-7 shrink-0 text-slate-900" strokeWidth={1.6} />
+                  <span>
+                    <span className="block text-base font-bold text-slate-900">{a.title}</span>
+                    <span className="block text-[13px] leading-snug text-slate-600">{a.text}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/all-extensions"
+              className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-brand-700 px-7 py-4 text-lg font-semibold text-white shadow-lg shadow-brand-700/30 transition hover:bg-brand-600"
+            >
+              View All Domain Extensions
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+            </Link>
+          </div>
         </Reveal>
+
+        <p className="mt-5 text-center text-sm text-slate-600">
+          Standard domain pricing. Taxes may apply. Mandatory registry fees are included in displayed prices. Premium domains may cost more.
+        </p>
       </div>
     </section>
   );

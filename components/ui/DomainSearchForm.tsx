@@ -6,7 +6,7 @@ import { Search } from "lucide-react";
 import clsx from "clsx";
 
 type Props = {
-  variant?: "hero" | "cta";
+  variant?: "hero" | "cta" | "light";
   placeholder?: string;
   buttonLabel?: string;
   className?: string;
@@ -22,6 +22,27 @@ export default function DomainSearchForm({ variant = "hero", placeholder = "Ente
     const name = q.trim().toLowerCase().replace(/\s+/g, "");
     router.push(name ? `/domain-search?q=${encodeURIComponent(name)}` : "/domain-search");
   };
+
+  if (variant === "light") {
+    return (
+      <form onSubmit={submit} className={clsx("flex flex-col gap-3 sm:flex-row", className)}>
+        <label className="sr-only" htmlFor="light-search">
+          Search for a domain
+        </label>
+        <input
+          id="light-search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={placeholder}
+          autoComplete="off"
+          className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-4 py-3.5 font-mono text-sm text-slate-900 transition placeholder:text-slate-500 focus:border-brand-600 focus:ring-4 focus:ring-brand-300/30 focus:outline-none"
+        />
+        <button type="submit" className="rounded-lg bg-brand-700 px-7 py-3.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-600">
+          {buttonLabel}
+        </button>
+      </form>
+    );
+  }
 
   if (variant === "cta") {
     return (

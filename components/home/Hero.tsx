@@ -2,202 +2,227 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
-import { useEffect, useState } from "react";
-import { Globe, Check, Mail, ArrowRight } from "lucide-react";
-import DomainSearchForm from "@/components/ui/DomainSearchForm";
+import { useState } from "react";
+import clsx from "clsx";
+import { Globe, ArrowLeftRight, Search, ArrowRight, ChevronRight, Tag, ShieldCheck, Layers, Mail, Laptop } from "lucide-react";
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const DOMAIN = "yourbrand.com";
 
-/** Types out the example domain once, then shows the check badge. */
-function useTyped(text: string, startDelay = 700, speed = 70) {
-  const [n, setN] = useState(0);
-  useEffect(() => {
-    let i = 0;
-    let interval: ReturnType<typeof setInterval>;
-    const start = setTimeout(() => {
-      interval = setInterval(() => {
-        i += 1;
-        setN(i);
-        if (i >= text.length) clearInterval(interval);
-      }, speed);
-    }, startDelay);
-    return () => {
-      clearTimeout(start);
-      clearInterval(interval);
-    };
-  }, [text, startDelay, speed]);
-  return { typed: text.slice(0, n), done: n >= text.length };
-}
+const tabs = {
+  register: {
+    label: "Register",
+    icon: Globe,
+    field: "Domain name",
+    placeholder: "e.g., youridea.com",
+    button: "Search domains",
+    action: (q: string) => (q ? `/domain-search?q=${encodeURIComponent(q)}` : "/domain-search"),
+  },
+  transfer: {
+    label: "Transfer",
+    icon: ArrowLeftRight,
+    field: "Domain to transfer",
+    placeholder: "e.g., yourdomain.com",
+    button: "Check transfer",
+    action: (q: string) => (q ? `/transfer-a-domain?domain=${encodeURIComponent(q)}` : "/transfer-a-domain"),
+  },
+} as const;
 
-function ConnectedCards() {
-  const { typed, done } = useTyped(DOMAIN);
+type TabKey = keyof typeof tabs;
+
+function SearchCard() {
+  const router = useRouter();
+  const [tab, setTab] = useState<TabKey>("register");
+  const [q, setQ] = useState("");
+  const t = tabs[tab];
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    router.push(t.action(q.trim().toLowerCase().replace(/\s+/g, "")));
+  };
+
   return (
-    <div className="relative w-full max-w-[330px]">
-      {/* Bracket line linking the domain to its services */}
-      <motion.svg aria-hidden viewBox="0 0 24 200" className="absolute top-[30px] -left-6 h-[calc(100%-60px)] w-6 overflow-visible" preserveAspectRatio="none">
-        <motion.path
-          d="M24 0 H8 V200 H24 M8 100 H24"
-          fill="none"
-          stroke="rgb(52 211 182 / 0.45)"
-          strokeWidth="1.5"
-          vectorEffect="non-scaling-stroke"
-          initial={{ pathLength: 0 }}
-          animate={{ pathLength: 1 }}
-          transition={{ duration: 1.1, delay: 1.9, ease: "easeInOut" }}
-        />
-      </motion.svg>
-
-      {/* Domain pill */}
-      <motion.div
-        initial={{ opacity: 0, y: 16, scale: 0.96 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: 0.6, delay: 0.4, ease }}
-        className="flex items-center gap-3 rounded-full border border-brand-300/60 bg-ink-900/70 py-2.5 pr-2.5 pl-4 shadow-[0_0_30px_-6px_rgba(52,211,182,0.55)] backdrop-blur-md"
-      >
-        <Globe className="h-4 w-4 shrink-0 text-white" />
-        <span className="flex-1 text-[15px] font-semibold text-white">
-          {typed}
-          {!done && <span className="ml-px inline-block h-4 w-px animate-pulse bg-brand-300 align-middle" />}
-        </span>
-        <motion.span
-          initial={{ scale: 0 }}
-          animate={done ? { scale: 1 } : { scale: 0 }}
-          transition={{ type: "spring", stiffness: 400, damping: 15 }}
-          className="grid h-6 w-6 place-items-center rounded-full bg-brand-400 text-ink-900"
-        >
-          <Check className="h-3.5 w-3.5" strokeWidth={3} />
-        </motion.span>
-      </motion.div>
-
-      {/* Service cards */}
-      <div className="mt-4 space-y-3">
-        <motion.div
-          initial={{ opacity: 0, x: 24 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 2.1, ease }}
-          className="flex items-center gap-3 rounded-xl border border-white/15 bg-ink-900/60 p-3 backdrop-blur-md"
-        >
-          <span className="relative h-10 w-14 shrink-0 overflow-hidden rounded-md border border-white/20 bg-gradient-to-br from-sky-300/70 to-brand-500/60">
-            <span className="absolute inset-x-0 top-0 h-2 bg-ink-900/60" />
-            <span className="absolute right-1.5 bottom-1.5 left-1.5 h-3 rounded-sm bg-white/50" />
-          </span>
-          <span>
-            <span className="block text-sm font-semibold text-white">Your website</span>
-            <span className="block text-xs text-slate-300">Build your online presence</span>
-          </span>
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0, x: 24 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 2.3, ease }}
-          className="flex items-center gap-3 rounded-xl border border-white/15 bg-ink-900/60 p-3 backdrop-blur-md"
-        >
-          <span className="grid h-10 w-10 shrink-0 place-items-center text-white">
-            <Mail className="h-5 w-5" />
-          </span>
-          <span>
-            <span className="block text-sm font-semibold text-white">Professional email</span>
-            <span className="block text-xs text-slate-300">hello@{DOMAIN}</span>
-          </span>
-        </motion.div>
+    <div className="overflow-hidden rounded-xl bg-white shadow-2xl shadow-black/30">
+      <div role="tablist" aria-label="Search type" className="flex border-b border-slate-200 px-3 sm:px-5">
+        {(Object.keys(tabs) as TabKey[]).map((key) => {
+          const Icon = tabs[key].icon;
+          const active = tab === key;
+          return (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={active}
+              onClick={() => setTab(key)}
+              className={clsx(
+                "relative inline-flex items-center gap-2.5 px-5 py-4 text-[15px] font-semibold transition-colors",
+                active ? "text-slate-900" : "font-medium text-slate-600 hover:text-slate-900",
+              )}
+            >
+              <Icon className={clsx("h-4 w-4", active ? "text-brand-700" : "text-slate-500")} />
+              {tabs[key].label}
+              {active && <motion.span layoutId="hero-tab" className="absolute inset-x-0 -bottom-px h-[3px] bg-brand-700" />}
+            </button>
+          );
+        })}
       </div>
+
+      <form onSubmit={submit} className="p-5 sm:px-6 sm:pt-5 sm:pb-6">
+        <label htmlFor="hero-search" className="text-sm font-medium text-slate-800">
+          {t.field}
+        </label>
+        <div className="mt-2.5 flex flex-col gap-2 rounded-lg sm:flex-row sm:gap-0 sm:border sm:border-slate-300 sm:p-0.5 sm:focus-within:border-brand-600">
+          <div className="flex flex-1 items-center gap-3 rounded-lg border border-slate-300 px-4 focus-within:border-brand-600 sm:border-0">
+            <Search className="h-[18px] w-[18px] shrink-0 text-slate-500" />
+            <input
+              id="hero-search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={t.placeholder}
+              autoComplete="off"
+              className="min-w-0 flex-1 bg-transparent py-3.5 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
+            />
+          </div>
+          <button
+            type="submit"
+            className="group inline-flex items-center justify-center gap-2.5 rounded-lg bg-brand-700 px-7 py-3.5 text-base font-semibold text-white transition hover:bg-brand-600"
+          >
+            {t.button}
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </button>
+        </div>
+
+        <div className="mt-4 flex flex-wrap items-center gap-y-2 text-[15px] font-semibold text-brand-700">
+          <Link href="/pricing" className="inline-flex items-center gap-1 hover:text-brand-600">
+            See domain pricing <ChevronRight className="h-4 w-4" />
+          </Link>
+          <span className="mx-5 h-8 w-px bg-slate-200" aria-hidden />
+          <Link href="/transfer-a-domain" className="inline-flex items-center gap-1 hover:text-brand-600">
+            Transfer a domain <ChevronRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </form>
     </div>
   );
 }
 
-const ticker = [
-  { t: ".com", c: "text-brand-300" },
-  { t: ".org", c: "text-slate-500" },
-  { t: ".net", c: "text-white" },
-  { t: ".co", c: "text-slate-500" },
-  { t: ".ai", c: "text-brand-300" },
-  { t: ".co.uk", c: "text-slate-500" },
-  { t: "Discover.", c: "text-white" },
-  { t: "Establish.", c: "text-brand-300" },
-  { t: "Connect.", c: "text-white" },
-  { t: "Protect.", c: "text-brand-300" },
+const points = [
+  { icon: Tag, text: "Clear registration and renewal pricing." },
+  { icon: ShieldCheck, text: "Included security where supported." },
+  { icon: Layers, text: "Connect to the provider you choose." },
 ];
 
-function Ticker() {
-  const row = (hidden?: boolean) => (
-    <ul aria-hidden={hidden} className="flex shrink-0 items-center gap-10 pr-10 sm:gap-14 sm:pr-14">
-      {ticker.map((x) => (
-        <li key={x.t} className={`font-mono text-xl whitespace-nowrap sm:text-2xl ${x.c}`}>
-          {x.t}
-        </li>
-      ))}
-    </ul>
-  );
-  return (
-    <div className="group relative overflow-hidden border-t border-white/10 bg-ink-950/90 py-4 backdrop-blur">
-      <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused]">
-        {row()}
-        {row(true)}
-      </div>
-    </div>
-  );
-}
+const services = [
+  { icon: Mail, title: "Business Email", text: "Professional email with your domain.", href: "/business-email" },
+  { icon: Laptop, title: "Websites & Hosting", text: "Build and launch your online presence.", href: "/website-and-hosting" },
+  { icon: ShieldCheck, title: "Domain Protection", text: "Keep your domain safe and in your control.", href: "/domain-security" },
+];
 
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#0b2135]">
-      {/* Photo: woman at laptop on the right, navy fade on the left */}
-      <motion.div initial={{ scale: 1.06, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 1.4, ease }} className="absolute inset-0 -z-10">
-        <Image src="/home/hero-professional-laptop.webp" alt="" fill priority sizes="100vw" className="object-cover object-[75%_center]" />
+    <section className="relative isolate overflow-hidden bg-[#02233e] xl:min-h-[min(59.8vw,861px)]">
+      {/*
+        Desktop (xl+): the artwork keeps its own 1440×861 shape, pinned top-right and never wider than 1440px,
+        so the globe and its labels always sit to the right of the copy, exactly as in the Figma.
+        Its left side is plain navy matching the section, and the edges fade into it on very wide screens.
+      */}
+      <motion.div
+        initial={{ opacity: 0, x: 30 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1.2, ease }}
+        className="absolute top-0 right-0 -z-10 hidden aspect-[1440/861] w-[min(100vw,1440px)] xl:block"
+        style={{
+          maskImage: "linear-gradient(to right, transparent, black 12%), linear-gradient(to bottom, black 85%, transparent)",
+          maskComposite: "intersect",
+          WebkitMaskImage: "linear-gradient(to right, transparent, black 12%), linear-gradient(to bottom, black 85%, transparent)",
+          WebkitMaskComposite: "source-in",
+        }}
+      >
+        <Image src="/home/hero-globe-connected-services.webp" alt="" fill priority sizes="(min-width: 1280px) 1440px, 0px" className="object-cover" />
       </motion.div>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0b2135] via-[#0b2135]/80 to-transparent max-lg:via-[#0b2135]/90 max-lg:to-[#0b2135]/50" />
 
-      <div className="container-x grid gap-10 pt-14 pb-14 sm:pt-20 lg:min-h-[600px] lg:grid-cols-[1.25fr_1fr] lg:items-center lg:pt-16 lg:pb-20">
-        <div>
+      <div className="mx-auto w-full max-w-[1440px] px-4 pt-14 pb-14 sm:px-8 sm:pt-16 xl:px-14 xl:pb-20">
+        {/* On xl the copy column ends just before the globe (which starts at ~49% of the artwork width). */}
+        <div className="max-w-[660px] xl:max-w-[min(660px,calc(49vw-72px))]">
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-mono text-xs font-medium tracking-[0.16em] text-brand-300 uppercase"
+            className="flex items-center gap-4 text-xs font-semibold tracking-[0.22em] text-amber-400 uppercase sm:text-sm"
           >
             Your identity starts here.
+            <motion.span
+              initial={{ scaleX: 0 }}
+              animate={{ scaleX: 1 }}
+              transition={{ duration: 0.8, delay: 0.3, ease }}
+              className="h-px w-24 origin-left bg-gradient-to-r from-amber-400/70 to-transparent sm:w-48"
+            />
           </motion.p>
+
           <motion.h1
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1, ease }}
-            className="mt-4 text-[2.4rem] leading-[1.08] font-extrabold !text-white sm:text-5xl lg:text-[3.6rem]"
+            className="mt-5 text-[2.5rem] leading-[1.05] font-extrabold tracking-[-0.03em] !text-white sm:text-6xl xl:text-[clamp(3.25rem,4.3vw,4rem)]"
           >
-            Find the domain that makes your idea real.
+            Find the domain that makes your idea <span className="text-brand-400">real.</span>
           </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.25 }} className="mt-5 max-w-xl text-base text-slate-200 sm:text-lg">
+
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.25 }}
+            className="mt-5 text-base text-slate-200 sm:text-xl sm:leading-relaxed"
+          >
             Search, register and manage your domain name. Connect it to your website or professional email when you are ready.
           </motion.p>
 
-          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 }} className="mt-7 flex flex-wrap gap-3">
-            <Link href="/domain-search" className="rounded-lg bg-brand-700 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-brand-600">
-              Register a domain
-            </Link>
-            <Link href="/transfer-a-domain" className="rounded-lg border border-white/25 bg-ink-900/40 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition hover:-translate-y-0.5 hover:border-white/60">
-              Transfer a domain
-            </Link>
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.35, ease }} className="mt-8">
+            <SearchCard />
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.45 }} className="mt-6 max-w-xl">
-            <DomainSearchForm />
-          </motion.div>
-
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }} className="mt-5">
-            <Link href="/pricing" className="group inline-flex items-center gap-2 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
-              See domain pricing
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          </motion.div>
+          <motion.ul initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }} className="mt-8 grid gap-5 sm:grid-cols-3 sm:gap-0">
+            {points.map((p, i) => (
+              <li key={p.text} className={clsx("flex items-center gap-4 sm:px-5", i === 0 && "sm:pl-0", i > 0 && "sm:border-l sm:border-white/20")}>
+                <p.icon className="h-7 w-7 shrink-0 text-brand-400" strokeWidth={1.6} />
+                <span className="text-sm leading-snug text-slate-200 sm:text-[15px]">{p.text}</span>
+              </li>
+            ))}
+          </motion.ul>
         </div>
 
-        <div className="flex pl-6 lg:-mt-24 lg:justify-start">
-          <ConnectedCards />
+        {/* Below xl there is no room beside the copy, so the globe artwork shows under it instead. */}
+        <div className="relative -mx-4 mt-10 aspect-[4/3] sm:-mx-8 sm:aspect-[16/10] md:aspect-[16/9] xl:hidden">
+          <Image
+            src="/home/hero-globe-connected-services.webp"
+            alt=""
+            fill
+            sizes="(max-width: 1279px) 100vw, 0px"
+            className="object-cover object-[82%_40%] md:object-[90%_45%]"
+          />
+        </div>
+
+        <div className="mt-4 grid gap-4 md:grid-cols-3 md:gap-7 xl:mt-12">
+          {services.map((s, i) => (
+            <motion.div key={s.title} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.65 + i * 0.1, ease }}>
+              <Link
+                href={s.href}
+                className="group flex h-full items-center gap-5 rounded-xl border border-white/15 bg-[#0b2135]/70 p-5 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-brand-400/50 sm:p-6"
+              >
+                <span className="grid h-16 w-16 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/5 text-amber-400">
+                  <s.icon className="h-7 w-7" strokeWidth={1.6} />
+                </span>
+                <span className="flex-1">
+                  <span className="block font-display text-xl font-bold text-white">{s.title}</span>
+                  <span className="mt-1.5 block text-sm text-slate-300 sm:text-[15px]">{s.text}</span>
+                </span>
+                <ChevronRight className="h-5 w-5 shrink-0 text-white transition-transform group-hover:translate-x-1" />
+              </Link>
+            </motion.div>
+          ))}
         </div>
       </div>
-
-      <Ticker />
     </section>
   );
 }

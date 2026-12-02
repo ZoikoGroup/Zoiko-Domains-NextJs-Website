@@ -6,6 +6,7 @@ import {
   Search,
   Layers,
   ArrowLeftRight,
+  Shield,
   ShieldCheck,
   Briefcase,
   Wrench,
@@ -14,7 +15,6 @@ import {
   Headphones,
   User,
   Building2,
-  BadgeCheck,
 } from "lucide-react";
 
 export type NavLink = {
@@ -33,10 +33,10 @@ export const footerGroups: FooterGroup[] = [
     title: "Discover Domains",
     icon: Search,
     links: [
-      { label: "Domain Search", href: "/domain-search" },
-      { label: "All Extensions", href: "/all-extensions" },
-      { label: "Domain Pricing", href: "/pricing" },
-      { label: "Domain Name Ideas", href: "/domain-name-ideas", external: true },
+      { label: "Domain Name Search", href: "/domain-search" },
+      { label: "International Domains", href: "/international-domains" },
+      { label: "Premium Domains", href: "/premium-domains" },
+      { label: "Domain Pricing", href: "/pricing", external: true },
     ],
   },
   {
@@ -45,8 +45,7 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "My Domains", href: "/my-domains" },
       { label: "Renew a Domain", href: "/renew-a-domain" },
-      { label: "Renewal & Expiry", href: "/renewal-and-expiry" },
-      { label: "Transfer Out", href: "/transfer-out" },
+      { label: "Domain Expiration & Recovery", href: "/renewal-and-expiry" },
     ],
   },
   {
@@ -54,54 +53,51 @@ export const footerGroups: FooterGroup[] = [
     icon: ArrowLeftRight,
     links: [
       { label: "Transfer a Domain", href: "/transfer-a-domain" },
-      { label: "Transfer Guide", href: "/transfer-guide" },
-      { label: "Track a Transfer", href: "/track-a-transfer" },
+      { label: "Transfer Requirements", href: "/transfer-requirements" },
+      { label: "Transfer Your Domain Out", href: "/transfer-out" },
+      { label: "Track My Transfer", href: "/track-a-transfer" },
+      { label: "Website & Email Continuity", href: "/website-and-email-continuity" },
       { label: "Transfer Pricing", href: "/transfer-pricing" },
-      { label: "Transfer FAQs", href: "/transfer-faqs" },
     ],
   },
   {
     title: "DNS & Security",
-    icon: ShieldCheck,
+    icon: Shield,
     links: [
       { label: "DNS Management", href: "/dns-management" },
-      { label: "Nameservers", href: "/nameservers" },
       { label: "DNSSEC", href: "/dnssec" },
       { label: "Domain Security", href: "/domain-security" },
-      { label: "Domain Privacy", href: "/domain-privacy" },
-      { label: "Account Security", href: "/account-security" },
+      { label: "Domain Protection", href: "/domain-protection" },
     ],
   },
   {
     title: "Solutions",
     icon: Briefcase,
     links: [
-      { label: "Start a Business", href: "/start-a-business" },
-      { label: "Creators & Professionals", href: "/creators-and-professionals" },
-      { label: "Agencies & Developers", href: "/agencies-and-developers" },
-      { label: "Enterprise", href: "/enterprise" },
+      { label: "Professional Email", href: "/business-email" },
+      { label: "Web Hosting", href: "/website-and-hosting" },
+      { label: "Website Builder", href: "/website-builder" },
+      { label: "Digital Presence Packages", href: "/digital-presence-packages" },
+      { label: "Connect to a Website", href: "/connect-to-a-website" },
+      { label: "Connect to Business Email", href: "/connect-to-business-email" },
+      { label: "Online Stores", href: "/online-stores" },
     ],
   },
   {
     title: "Domain Tools",
     icon: Wrench,
     links: [
-      { label: "Domain Tools Overview", href: "/domain-tools" },
-      { label: "Bulk Domain Search", href: "/bulk-domain-search" },
-      { label: "Domain Lookup", href: "/domain-lookup" },
-      { label: "Premium Domains", href: "/premium-domains" },
+      { label: "Registration Data Lookup", href: "/domain-lookup" },
+      { label: "Manage DNS Records", href: "/manage-dns-records" },
     ],
   },
   {
     title: "Zoiko Ecosystem",
     icon: Boxes,
     links: [
-      { label: "Zoiko Domains", href: "/" },
+      { label: "Zoiko Ecosystem", href: "/explore-the-zoiko-ecosystem" },
       { label: "Zoiko Mail", href: "/zoiko-mail", external: true },
       { label: "Zoiko Cloud", href: "/zoiko-cloud", external: true },
-      { label: "Explore the Zoiko Ecosystem", href: "/explore-the-zoiko-ecosystem" },
-      { label: "Business Email", href: "/business-email" },
-      { label: "Website & Hosting", href: "/website-and-hosting" },
     ],
   },
   {
@@ -109,8 +105,8 @@ export const footerGroups: FooterGroup[] = [
     icon: BookOpen,
     links: [
       { label: "Domain Guides", href: "/domain-guides", external: true },
-      { label: "Domain FAQs", href: "/domain-faqs", external: true },
-      { label: "Glossary", href: "/glossary" },
+      { label: "International Domain Guide", href: "/international-domain-guide" },
+      { label: "Registrant Rights & Responsibilities", href: "/registrant-rights" },
       { label: "Sitemap", href: "/sitemap" },
     ],
   },
@@ -119,9 +115,10 @@ export const footerGroups: FooterGroup[] = [
     icon: Headphones,
     links: [
       { label: "Help Center", href: "/help-center" },
-      { label: "Contact Support", href: "/contact-support" },
-      { label: "Report Abuse", href: "/report-abuse" },
+      { label: "Contact Us", href: "/contact-support" },
+      { label: "Account Recovery", href: "/account-recovery" },
       { label: "Service Status", href: "/service-status", status: true },
+      { label: "Report Abuse", href: "/report-abuse" },
     ],
   },
   {
@@ -129,32 +126,34 @@ export const footerGroups: FooterGroup[] = [
     icon: User,
     links: [
       { label: "Sign in", href: "/sign-in" },
-      { label: "My Domains", href: "/my-domains" },
-      { label: "Account Settings", href: "/account-settings" },
-      { label: "Cart", href: "/cart" },
-      { label: "Sign out", href: "/sign-out" },
+      { label: "Account Overview", href: "/account-overview" },
+      { label: "Orders", href: "/orders" },
+      { label: "Billing & Invoices", href: "/billing-and-invoices" },
+      { label: "Account Security", href: "/account-security" },
     ],
   },
   {
     title: "About Zoiko",
     icon: Building2,
     links: [
-      { label: "About Zoiko Domains", href: "/about-zoiko-domains" },
-      { label: "Zoiko Tech Inc.", href: "/zoiko-tech", external: true },
-      { label: "Contact", href: "/contact" },
-      { label: "Newsroom", href: "/newsroom", external: true },
-      { label: "Careers", href: "/careers", external: true },
+      { label: "About Us", href: "/about-us" },
+      { label: "Contact Zoiko", href: "/contact" },
+      { label: "Our Approach", href: "/about-us#our-approach" },
     ],
   },
   {
     title: "Trust & Compliance",
-    icon: BadgeCheck,
+    icon: ShieldCheck,
     links: [
       { label: "Trust Center", href: "/trust-center" },
-      { label: "Registrant Rights", href: "/registrant-rights" },
+      { label: "Registration Agreement", href: "/domain-registration-agreement" },
+      { label: "Renewal & Expiry Policy", href: "/renewal-and-expiry" },
+      { label: "Acceptable Use Policy", href: "/acceptable-use-policy" },
       { label: "Domain Disputes", href: "/domain-disputes" },
       { label: "Registration Data Requests", href: "/registration-data-requests" },
-      { label: "Report a Security Issue", href: "/report-a-security-issue" },
+      { label: "Identify Your Registrar", href: "/identify-your-registrar" },
+      { label: "Security Reporting", href: "/report-a-security-issue" },
+      { label: "Privacy Rights", href: "/your-privacy-choices" },
     ],
   },
 ];
@@ -189,10 +188,17 @@ export const regions = [
   { country: "Australia", currency: "AUD" },
 ];
 
+/** Routes linked from the header / footer bar that aren't in any link group. */
+const utilityLinks: NavLink[] = [
+  { label: "Cart", href: "/cart" },
+  { label: "Registrar Disclosures", href: "/registrar-disclosures" },
+];
+
 /** Flat label lookup used by placeholder pages. */
 export function findLabelForPath(path: string): string | undefined {
   for (const g of footerGroups) for (const l of g.links) if (l.href === path) return l.label;
   for (const l of legalLinks) if (l.href === path) return l.label;
+  for (const l of utilityLinks) if (l.href === path) return l.label;
   for (const n of mainNav)
     if ("columns" in n) {
       if (n.overview.href === path) return n.label;

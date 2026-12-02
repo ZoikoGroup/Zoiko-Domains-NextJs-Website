@@ -80,7 +80,7 @@ export function EcosystemMenu() {
   );
 }
 
-export function RegionMenu({ align = "right" }: { align?: "left" | "right" }) {
+export function RegionMenu({ align = "right", label, openUp = false }: { align?: "left" | "right"; /** Fixed button text instead of the selected region. */ label?: string; openUp?: boolean }) {
   const [open, setOpen] = useState(false);
   const [region, setRegion] = useState(regions[0]);
   const ref = useOutsideClose<HTMLDivElement>(open, () => setOpen(false));
@@ -92,9 +92,15 @@ export function RegionMenu({ align = "right" }: { align?: "left" | "right" }) {
         aria-expanded={open}
         className="flex items-center gap-2 px-1.5 py-1 text-[13px] text-slate-200 transition hover:text-white"
       >
-        <Globe className="h-4 w-4" />
-        {region.country}
-        <span className="font-semibold text-white">{region.currency}</span>
+        {label ? (
+          label
+        ) : (
+          <>
+            <Globe className="h-4 w-4" />
+            {region.country}
+            <span className="font-semibold text-white">{region.currency}</span>
+          </>
+        )}
         <ChevronDown className={clsx("h-3.5 w-3.5 transition-transform", open && "rotate-180")} />
       </button>
       <AnimatePresence>
@@ -104,7 +110,7 @@ export function RegionMenu({ align = "right" }: { align?: "left" | "right" }) {
             className={clsx(
               "absolute z-50 mt-2 w-60 rounded-xl border border-white/10 bg-ink-850/95 p-1.5 shadow-2xl shadow-black/40 backdrop-blur-xl",
               align === "right" ? "right-0 origin-top-right" : "left-0 origin-top-left",
-              "top-full",
+              openUp ? "bottom-full mb-2" : "top-full",
             )}
           >
             {regions.map((r) => (
