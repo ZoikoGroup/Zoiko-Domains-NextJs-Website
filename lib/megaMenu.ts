@@ -66,13 +66,13 @@ export const mainNav: MainNavItem[] = [
         items: [
           { label: "My Domains", href: "/my-domains", icon: Folder, description: "Sign in to manage your names" },
           { label: "Renew a Domain", href: "/renew-a-domain", icon: RefreshCw, description: "Keep your name active" },
-          { label: "Domain Name Ideas", href: "/domain-name-ideas", icon: Lightbulb, description: "Suggestions from your keywords" },
+          { label: "Domain Name Ideas", href: "/name-ideas", icon: Lightbulb, description: "Suggestions from your keywords" },
         ],
       },
       {
         title: "Advanced tools",
         items: [
-          { label: "Bulk Domain Search", href: "/bulk-domain-search", icon: Layers, description: "Check many names at once" },
+          { label: "Bulk Domain Search", href: "/bulk-search", icon: Layers, description: "Check many names at once" },
           { label: "Domain Lookup", href: "/domain-lookup", icon: FileText, description: "Public registration details" },
           { label: "Premium Domains", href: "/premium-domains", icon: Star, description: "Names priced by the registry" },
         ],
