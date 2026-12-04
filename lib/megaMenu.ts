@@ -73,7 +73,7 @@ export const mainNav: MainNavItem[] = [
         title: "Advanced tools",
         items: [
           { label: "Bulk Domain Search", href: "/bulk-search", icon: Layers, description: "Check many names at once" },
-          { label: "Domain Lookup", href: "/domain-lookup", icon: FileText, description: "Public registration details" },
+          { label: "Domain Lookup", href: "/lookup", icon: FileText, description: "Public registration details" },
           { label: "Premium Domains", href: "/premium-domains", icon: Star, description: "Names priced by the registry" },
         ],
       },

@@ -87,7 +87,7 @@ export const footerGroups: FooterGroup[] = [
     title: "Domain Tools",
     icon: Wrench,
     links: [
-      { label: "Registration Data Lookup", href: "/domain-lookup" },
+      { label: "Registration Data Lookup", href: "/lookup" },
       { label: "Manage DNS Records", href: "/manage-dns-records" },
     ],
   },
