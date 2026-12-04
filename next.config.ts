@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
       { source: "/about-zoiko-domains", destination: "/about-us", permanent: true },
       { source: "/domain-name-ideas", destination: "/name-ideas", permanent: true },
       { source: "/bulk-domain-search", destination: "/bulk-search", permanent: true },
+      { source: "/domain-lookup", destination: "/lookup", permanent: true },
     ];
   },
 };
