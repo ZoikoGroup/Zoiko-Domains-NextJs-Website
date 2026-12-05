@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ArrowLeft, Construction } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import { findLabelForPath } from "@/lib/navigation";
@@ -16,9 +16,57 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: findLabelForPath("/" + slug.join("/")) ?? "Page" };
 }
 
+const ALIAS_REDIRECTS: Record<string, string> = {
+  "/cart": "/shopping-cart",
+  "/login": "/sign-in",
+  "/signin": "/sign-in",
+};
+
+const CANONICAL_ROUTES = [
+  "/about-us",
+  "/account-settings",
+  "/bulk-search",
+  "/contacts-verification",
+  "/domain-search",
+  "/domain-workspace",
+  "/find-domain-dashboard",
+  "/help-support-dashboard",
+  "/ideas-searched",
+  "/lookup",
+  "/name-ideas",
+  "/premium-domains",
+  "/pricing",
+  "/shopping-cart",
+  "/sign-in",
+  "/websites-email-dashboard",
+];
+
+function resolveRedirectTarget(slug: string[]): string | null {
+  const raw = "/" + slug.join("/");
+  let decoded = raw;
+  try {
+    decoded = decodeURIComponent(raw);
+  } catch {
+    /* keep raw if malformed */
+  }
+  const normalized = decoded.trim().toLowerCase().replace(/\s+/g, "-");
+  if (ALIAS_REDIRECTS[normalized]) {
+    return ALIAS_REDIRECTS[normalized];
+  }
+  if (CANONICAL_ROUTES.includes(normalized) && raw !== normalized) {
+    return normalized;
+  }
+  return null;
+}
+
 export default async function PlaceholderPage({ params }: Props) {
   const { slug } = await params;
-  const label = findLabelForPath("/" + slug.join("/"));
+  const redirectTarget = resolveRedirectTarget(slug);
+  if (redirectTarget) {
+    redirect(redirectTarget);
+  }
+  const fullPath = "/" + slug.join("/");
+  const label = findLabelForPath(fullPath);
   if (!label) notFound();
 
   return (

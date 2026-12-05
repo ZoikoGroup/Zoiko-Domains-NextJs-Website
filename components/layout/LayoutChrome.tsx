@@ -16,7 +16,11 @@ export default function LayoutChrome({
     pathname.startsWith("/websites-email-dashboard") ||
     pathname.startsWith("/help-support-dashboard") ||
     pathname.startsWith("/contacts-verification") ||
-    pathname.startsWith("/account-settings");
+    pathname.startsWith("/account-settings") ||
+    pathname.startsWith("/find-domain-dashboard") ||
+    pathname.startsWith("/shopping-cart") ||
+    pathname.startsWith("/domain-workspace") ||
+    pathname.startsWith("/sign-in");
 
   if (isDashboard) {
     return <main id="main">{children}</main>;
