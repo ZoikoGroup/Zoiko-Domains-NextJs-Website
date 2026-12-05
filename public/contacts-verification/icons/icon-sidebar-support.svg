@@ -1,0 +1,18 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_200_4884" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<g clip-path="url(#clip0_200_4884)">
+<path d="M3.33203 11.6673V10.0007C3.33203 8.23254 4.03441 6.53685 5.28465 5.28661C6.5349 4.03636 8.23059 3.33398 9.9987 3.33398C11.7668 3.33398 13.4625 4.03636 14.7127 5.28661C15.963 6.53685 16.6654 8.23254 16.6654 10.0007V11.6673" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M4.16797 11.25H5.0013C5.69166 11.25 6.2513 11.8096 6.2513 12.5V15C6.2513 15.6904 5.69166 16.25 5.0013 16.25H4.16797C3.47761 16.25 2.91797 15.6904 2.91797 15V12.5C2.91797 11.8096 3.47761 11.25 4.16797 11.25Z" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M15 11.25H15.8333C16.5237 11.25 17.0833 11.8096 17.0833 12.5V15C17.0833 15.6904 16.5237 16.25 15.8333 16.25H15C14.3096 16.25 13.75 15.6904 13.75 15V12.5C13.75 11.8096 14.3096 11.25 15 11.25Z" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M15.4154 16.25C15.4154 17.25 14.1654 17.9167 12.082 17.9167" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+</g>
+</mask>
+<g mask="url(#mask0_200_4884)">
+<rect width="20" height="20" fill="#F1F3EB"/>
+</g>
+<defs>
+<clipPath id="clip0_200_4884">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
