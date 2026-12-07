@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
 import { motion } from "motion/react";
 import {
@@ -532,5 +532,32 @@ export default function IdeasSearchedExperience({
         </motion.div>
       </section>
     </>
+  );
+}
+
+const VALID_URL_STYLES = new Set<StyleOption["value"]>([
+  "any",
+  "seed",
+  "combined",
+  "extension",
+]);
+
+/** Reads query params on the client for static-export builds. */
+export function IdeasSearchedFromUrl() {
+  const sp = useSearchParams();
+  const q = (sp.get("q") ?? "").trim() || "netex";
+  const ext = sp.get("ext") || "any";
+  const rawStyle = sp.get("style") as StyleOption["value"];
+  const style: StyleOption["value"] = VALID_URL_STYLES.has(rawStyle)
+    ? rawStyle
+    : "any";
+
+  return (
+    <IdeasSearchedExperience
+      key={`${q}|${ext}|${style}`}
+      initialQuery={q}
+      initialExtension={ext}
+      initialStyle={style}
+    />
   );
 }

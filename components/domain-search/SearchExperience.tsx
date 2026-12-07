@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { parseQuery, type ParsedQuery } from "./data";
 import SearchHero from "./SearchHero";
@@ -116,5 +116,19 @@ export default function SearchExperience({ initialQuery, initialTld }: { initial
         )}
       </div>
     </>
+  );
+}
+
+/** Reads query params on the client for static-export builds. */
+export function SearchExperienceFromUrl() {
+  const sp = useSearchParams();
+  const q = (sp.get("q") ?? "").trim();
+  const tld = (sp.get("tld") ?? "").trim();
+  return (
+    <SearchExperience
+      key={`${q}|${tld}`}
+      initialQuery={q}
+      initialTld={tld.startsWith(".") ? tld : undefined}
+    />
   );
 }

@@ -3,9 +3,17 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowLeft, Construction } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
-import { findLabelForPath } from "@/lib/navigation";
+import {
+  ecosystemLinks,
+  findLabelForPath,
+  footerGroups,
+  legalLinks,
+  mainNav,
+} from "@/lib/navigation";
 
 type Props = { params: Promise<{ slug: string[] }> };
+
+export const dynamicParams = false;
 
 /**
  * Placeholder for nav/footer routes that don't have a dedicated page yet.
@@ -20,6 +28,10 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/cart": "/shopping-cart",
   "/login": "/sign-in",
   "/signin": "/sign-in",
+  "/manage-dns-records": "/dns-management",
+  "/track-a-transfer": "/track-transfer",
+  "/track-transfer_sign_in": "/track-transfer-sign-in",
+  "/track-transfer/sign-in": "/track-transfer-sign-in",
 };
 
 const CANONICAL_ROUTES = [
@@ -27,6 +39,7 @@ const CANONICAL_ROUTES = [
   "/account-settings",
   "/bulk-search",
   "/contacts-verification",
+  "/dns-management",
   "/domain-search",
   "/domain-workspace",
   "/find-domain-dashboard",
@@ -34,10 +47,15 @@ const CANONICAL_ROUTES = [
   "/ideas-searched",
   "/lookup",
   "/name-ideas",
+  "/nameservers",
   "/premium-domains",
   "/pricing",
   "/shopping-cart",
   "/sign-in",
+  "/track-transfer",
+  "/track-transfer-sign-in",
+  "/transfer-a-domain",
+  "/transfer-guide",
   "/websites-email-dashboard",
 ];
 
@@ -57,6 +75,45 @@ function resolveRedirectTarget(slug: string[]): string | null {
     return normalized;
   }
   return null;
+}
+
+const EXISTING_STATIC_ROUTES = new Set([
+  "/",
+  ...CANONICAL_ROUTES,
+]);
+
+export function generateStaticParams(): { slug: string[] }[] {
+  const paths = new Set<string>([
+    ...Object.keys(ALIAS_REDIRECTS).filter((p) => p !== "/track-transfer_sign_in"),
+    "/track-transfer_Sign_IN",
+    "/registrar-disclosures",
+  ]);
+
+  for (const g of footerGroups) {
+    for (const l of g.links) paths.add(l.href.split("#")[0]);
+  }
+  for (const l of legalLinks) paths.add(l.href.split("#")[0]);
+  for (const l of ecosystemLinks) paths.add(l.href.split("#")[0]);
+  for (const n of mainNav) {
+    if ("columns" in n) {
+      paths.add(n.overview.href.split("#")[0]);
+      for (const c of n.columns) {
+        for (const i of c.items) paths.add(i.href.split("#")[0]);
+      }
+    }
+  }
+
+  const paramsList: { slug: string[] }[] = [];
+  for (const rawPath of paths) {
+    if (!rawPath || !rawPath.startsWith("/") || EXISTING_STATIC_ROUTES.has(rawPath)) {
+      continue;
+    }
+    const slug = rawPath.slice(1).split("/").filter(Boolean);
+    if (slug.length > 0 && (resolveRedirectTarget(slug) || findLabelForPath("/" + slug.join("/")))) {
+      paramsList.push({ slug });
+    }
+  }
+  return paramsList;
 }
 
 export default async function PlaceholderPage({ params }: Props) {
