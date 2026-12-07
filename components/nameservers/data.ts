@@ -316,7 +316,7 @@ export const RELATED_GUIDES: RelatedGuideItem[] = [
     subtitle: "Moving registrars is different from moving DNS.",
     image: "/nameservers/guide-transfer.webp",
     imageAlt: "A lakeside village under mountains",
-    href: "/help-support-dashboard",
+    href: "/transfer-guide",
   },
 ];
 

@@ -13,6 +13,8 @@ import {
 
 type Props = { params: Promise<{ slug: string[] }> };
 
+export const dynamicParams = false;
+
 /**
  * Placeholder for nav/footer routes that don't have a dedicated page yet.
  * To build a real page: create app/<route>/page.tsx with components in components/<route>/.
@@ -27,6 +29,9 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/login": "/sign-in",
   "/signin": "/sign-in",
   "/manage-dns-records": "/dns-management",
+  "/track-a-transfer": "/track-transfer",
+  "/track-transfer_sign_in": "/track-transfer-sign-in",
+  "/track-transfer/sign-in": "/track-transfer-sign-in",
 };
 
 const CANONICAL_ROUTES = [
@@ -47,6 +52,10 @@ const CANONICAL_ROUTES = [
   "/pricing",
   "/shopping-cart",
   "/sign-in",
+  "/track-transfer",
+  "/track-transfer-sign-in",
+  "/transfer-a-domain",
+  "/transfer-guide",
   "/websites-email-dashboard",
 ];
 
@@ -75,7 +84,8 @@ const EXISTING_STATIC_ROUTES = new Set([
 
 export function generateStaticParams(): { slug: string[] }[] {
   const paths = new Set<string>([
-    ...Object.keys(ALIAS_REDIRECTS),
+    ...Object.keys(ALIAS_REDIRECTS).filter((p) => p !== "/track-transfer_sign_in"),
+    "/track-transfer_Sign_IN",
     "/registrar-disclosures",
   ]);
 
