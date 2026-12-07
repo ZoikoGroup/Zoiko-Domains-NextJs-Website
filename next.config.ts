@@ -1,16 +1,12 @@
 import type { NextConfig } from "next";
 
+// The redirects that used to live here are now handled by the web server
+// (Caddy), because static export does not support Next.js redirects().
+
 const nextConfig: NextConfig = {
+  output: "export",
+  images: { unoptimized: true },
   reactStrictMode: true,
-  async redirects() {
-    return [
-      // The About page moved from /about-zoiko-domains to /about-us.
-      { source: "/about-zoiko-domains", destination: "/about-us", permanent: true },
-      { source: "/domain-name-ideas", destination: "/name-ideas", permanent: true },
-      { source: "/bulk-domain-search", destination: "/bulk-search", permanent: true },
-      { source: "/domain-lookup", destination: "/lookup", permanent: true },
-    ];
-  },
 };
 
 export default nextConfig;
