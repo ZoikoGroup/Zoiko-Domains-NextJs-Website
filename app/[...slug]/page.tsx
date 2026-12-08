@@ -36,9 +36,13 @@ const ALIAS_REDIRECTS: Record<string, string> = {
 
 const CANONICAL_ROUTES = [
   "/about-us",
+  "/account-security",
   "/account-settings",
+  "/agencies-developers",
   "/bulk-search",
+  "/business-email",
   "/contacts-verification",
+  "/creators-professionals",
   "/dns-management",
   "/domain-search",
   "/domain-workspace",
@@ -52,6 +56,7 @@ const CANONICAL_ROUTES = [
   "/pricing",
   "/shopping-cart",
   "/sign-in",
+  "/start-a-business",
   "/track-transfer",
   "/track-transfer-sign-in",
   "/transfer-a-domain",
