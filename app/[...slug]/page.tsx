@@ -32,6 +32,7 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/track-a-transfer": "/track-transfer",
   "/track-transfer_sign_in": "/track-transfer-sign-in",
   "/track-transfer/sign-in": "/track-transfer-sign-in",
+  "/website-and-hosting": "/website-hosting",
 };
 
 const CANONICAL_ROUTES = [
@@ -44,9 +45,12 @@ const CANONICAL_ROUTES = [
   "/contacts-verification",
   "/creators-professionals",
   "/dns-management",
+  "/domain-faqs",
   "/domain-search",
   "/domain-workspace",
+  "/enterprise",
   "/find-domain-dashboard",
+  "/glossary",
   "/help-support-dashboard",
   "/ideas-searched",
   "/lookup",
@@ -61,6 +65,7 @@ const CANONICAL_ROUTES = [
   "/track-transfer-sign-in",
   "/transfer-a-domain",
   "/transfer-guide",
+  "/website-hosting",
   "/websites-email-dashboard",
 ];
 
