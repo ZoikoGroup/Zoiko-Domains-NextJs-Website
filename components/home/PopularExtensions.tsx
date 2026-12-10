@@ -36,14 +36,15 @@ type Extension = {
 
 // Standard first-term and renewal prices (USD) from the design.
 const extensions: Extension[] = [
-  { tld: ".com", tag: "Global Favorite", text: "A globally recognized choice for businesses and individuals.", register: "$12.99", renew: "$19.99", term: "year", icon: Globe, tile: "from-emerald-500 to-teal-700" },
-  { tld: ".co.uk", tag: "UK Presence", text: "A distinctive choice for your UK digital presence.", register: "$9.99", renew: "$12.99", term: "year", icon: UkFlag, tile: "from-indigo-600 to-violet-800" },
-  { tld: ".net", tag: "Technology", text: "Ideal for technology, networks and online services.", register: "$14.99", renew: "$19.99", term: "year", icon: Layers, tile: "from-sky-500 to-blue-700" },
-  { tld: ".org", tag: "Organizations", text: "A familiar home for nonprofits, communities and open projects.", register: "$12.99", renew: "$19.99", term: "year", icon: Users, tile: "from-violet-500 to-purple-700" },
-  { tld: ".ai", tag: "AI & Innovation", text: "For artificial intelligence and emerging technology.", register: "$69.99", renew: "$69.99", term: "2 years", icon: Cpu, tile: "from-emerald-500 to-teal-700" },
-  { tld: ".co", tag: "Entrepreneurs", text: "A short, versatile choice for startups and growing businesses.", register: "$24.99", renew: "$29.99", term: "year", icon: Rocket, tile: "from-orange-400 to-orange-600" },
-  { tld: ".io", tag: "Developers", text: "Popular with software teams, SaaS and developer tools.", register: "$39.99", renew: "$49.99", term: "year", icon: CodeXml, tile: "from-sky-500 to-blue-700" },
-  { tld: ".xyz", tag: "Modern Brands", text: "A modern choice for creative, innovative and digital-first brands.", register: "$12.99", renew: "$14.99", term: "year", icon: Layers, tile: "from-pink-500 to-rose-600" },
+  // Tile gradients are sampled from the Figma icon tiles.
+  { tld: ".com", tag: "Global Favorite", text: "A globally recognized choice for businesses and individuals.", register: "$12.99", renew: "$19.99", term: "year", icon: Globe, tile: "from-[#1fb48f] to-[#0e8c6d]" },
+  { tld: ".co.uk", tag: "UK Presence", text: "A distinctive choice for your UK digital presence.", register: "$9.99", renew: "$12.99", term: "year", icon: UkFlag, tile: "from-[#5b4fd6] to-[#3b2f9e]" },
+  { tld: ".net", tag: "Technology", text: "Ideal for technology, networks and online services.", register: "$14.99", renew: "$19.99", term: "year", icon: Layers, tile: "from-[#4b9af0] to-[#2363dc]" },
+  { tld: ".org", tag: "Organizations", text: "A familiar home for nonprofits, communities and open projects.", register: "$12.99", renew: "$19.99", term: "year", icon: Users, tile: "from-[#9479f2] to-[#7152e3]" },
+  { tld: ".ai", tag: "AI & Innovation", text: "For artificial intelligence and emerging technology.", register: "$69.99", renew: "$69.99", term: "2 years", icon: Cpu, tile: "from-[#1fb48f] to-[#0e8c6d]" },
+  { tld: ".co", tag: "Entrepreneurs", text: "A short, versatile choice for startups and growing businesses.", register: "$24.99", renew: "$29.99", term: "year", icon: Rocket, tile: "from-[#ffa64d] to-[#f5832a]" },
+  { tld: ".io", tag: "Developers", text: "Popular with software teams, SaaS and developer tools.", register: "$39.99", renew: "$49.99", term: "year", icon: CodeXml, tile: "from-[#4b8cf5] to-[#2363dc]" },
+  { tld: ".xyz", tag: "Modern Brands", text: "A modern choice for creative, innovative and digital-first brands.", register: "$12.99", renew: "$14.99", term: "year", icon: Layers, tile: "from-[#f2557f] to-[#d93466]" },
 ];
 
 const panelSteps = [
@@ -133,9 +134,9 @@ export default function PopularExtensions() {
                     transition={{ delay: 0.4 + i * 0.15 }}
                     className="flex items-center gap-4"
                   >
-                    <s.icon className="h-8 w-8 shrink-0 text-white" strokeWidth={1.4} />
+                    <s.icon className="h-8 w-8 shrink-0 text-[#D8F21C]" strokeWidth={1.4} />
                     <span>
-                      <span className="block font-display text-xl font-bold text-white">{s.title}</span>
+                      <span className="block font-display text-xl font-bold text-[#D8F21C]">{s.title}</span>
                       <span className="block text-sm text-slate-200 sm:text-[15px]">{s.text}</span>
                     </span>
                   </motion.li>

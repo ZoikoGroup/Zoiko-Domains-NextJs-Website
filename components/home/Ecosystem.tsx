@@ -3,82 +3,96 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { Mail, Laptop } from "lucide-react";
-import { Eyebrow } from "@/components/ui/Eyebrow";
-import Reveal from "@/components/ui/Reveal";
+import { ArrowRight, Check, Cloud, Mail } from "lucide-react";
+import { Highlight, LimeEyebrow, montserrat } from "./Accents";
+
+const ease = [0.22, 1, 0.36, 1] as const;
 
 const products = [
   {
-    icon: Mail,
+    Icon: Mail,
     name: "Zoiko Mail",
     image: "/home/zoiko-mail-professional-email.webp",
     alt: "A professional typing an email on a laptop",
-    chip: "hello@youridea.com",
-    title: "Use your domain for professional email.",
-    text: "Add business email when you are ready, or connect your existing mail provider.",
-    note: "Provided by Zoiko Mail, with its own terms. Cancel independently of your domain.",
-    cta: { label: "Explore business email", href: "/ecosystem/zoiko-mail" },
+    // The source photo is wide; keep the person in frame when it is cropped to a tall panel.
+    position: "object-[52%_center]",
+    text: "Professional email on your own domain.",
+    sample: true,
+    points: ["Works on phone and desktop", "Easy DNS setup"],
+    cta: { label: "Explore Business Email", href: "/ecosystem/zoiko-mail" },
   },
   {
-    icon: Laptop,
+    Icon: Cloud,
     name: "Zoiko Cloud",
     image: "/home/zoiko-cloud-developer-workspace.webp",
-    alt: "A developer working at a standing desk with several monitors",
-    chip: "youridea.com → live",
-    title: "Bring your website online.",
-    text: "Explore hosting and website options from Zoiko Cloud, or connect your existing host.",
-    note: "Provided by Zoiko Cloud, with its own terms. Point your domain at any host.",
-    cta: { label: "Explore hosting options", href: "/website-and-hosting" },
+    alt: "A developer working at a desk with several monitors",
+    position: "object-[78%_center]",
+    text: "Websites and hosting that connect to your domain.",
+    sample: false,
+    points: ["Connect in a few steps", "SSL for your site", "Room to grow"],
+    cta: { label: "Explore Website & Hosting", href: "/ecosystem/zoiko-cloud" },
   },
 ];
 
 export default function Ecosystem() {
   return (
-    <section className="bg-slate-50 py-16 sm:py-24">
-      <div className="container-x">
-        <Reveal className="max-w-3xl">
-          <Eyebrow>When you&apos;re ready</Eyebrow>
-          <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">Put your domain to work</h2>
-          <p className="mt-4 text-lg text-slate-600">You never need email or hosting to register a domain. Add a Zoiko service, or connect the provider you already use.</p>
-        </Reveal>
+    <section className="bg-[#F4F5F2] py-16 sm:py-[110px]">
+      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-20">
+        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.6, ease }}>
+          <LimeEyebrow>Zoiko ecosystem</LimeEyebrow>
+          <h2 className={`${montserrat} mt-4 text-[34px] leading-[1.15] font-extrabold tracking-[-0.02em] !text-[#141A16] sm:text-[46px]`}>
+            Your domain, <Highlight>ready to work.</Highlight>
+          </h2>
+          <p className="mt-4 max-w-[600px] text-[17px] leading-[1.6] text-[#4b524d] sm:text-[18px]">
+            Add email and a website when you&apos;re ready. Both are optional — your domain works with any provider.
+          </p>
+        </motion.div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-11 grid gap-5 lg:grid-cols-2">
           {products.map((p, i) => (
-            <Reveal key={p.name} delay={i * 0.12}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition duration-300 hover:shadow-xl">
-                <div className="relative aspect-[626/230] overflow-hidden">
-                  <Image src={p.image} alt={p.alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <motion.span
-                    initial={{ opacity: 0, y: 10 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.4 + i * 0.12 }}
-                    className="absolute bottom-4 left-4 rounded-lg bg-white px-3.5 py-2 font-mono text-sm text-slate-900 shadow-md"
-                  >
-                    {p.chip}
-                  </motion.span>
-                </div>
+            <motion.article
+              key={p.name}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.55, delay: i * 0.1, ease }}
+              className="group grid overflow-hidden rounded-[24px] border border-[#e3e5df] bg-white transition hover:shadow-[0_20px_44px_-28px_rgba(20,26,22,0.45)] sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]"
+            >
+              <div className="relative min-h-[240px] overflow-hidden sm:min-h-[380px]">
+                <Image src={p.image} alt={p.alt} fill sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw" className={`object-cover ${p.position} transition-transform duration-700 group-hover:scale-105`} />
+              </div>
 
-                <div className="flex flex-1 flex-col p-6 sm:p-7">
-                  <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-3">
-                      <p.icon className="h-5 w-5 text-brand-700" />
-                      <span className="font-display text-lg font-bold text-slate-900">{p.name}</span>
-                    </div>
-                    <span className="rounded-full border border-slate-300 px-3 py-1 text-xs font-medium text-slate-700">Optional service</span>
-                  </div>
-                  <h3 className="mt-4 text-2xl font-extrabold sm:text-[1.65rem]">{p.title}</h3>
-                  <p className="mt-3 text-base text-slate-600">{p.text}</p>
-                  <p className="mt-4 flex-1 text-sm text-slate-600">{p.note}</p>
-                  <Link
-                    href={p.cta.href}
-                    className="mt-5 self-start rounded-lg border border-ink-900 px-5 py-3 text-base font-semibold text-slate-900 transition hover:bg-ink-900 hover:text-white"
-                  >
-                    {p.cta.label}
-                  </Link>
+              <div className="flex flex-col p-6 sm:px-[30px] sm:py-8">
+                <span className="self-start rounded-full bg-[#EEF0EA] px-3 py-1 text-[11px] font-bold tracking-[0.08em] text-[#3c423e] uppercase">Optional add-on</span>
+                <div className="mt-4 flex items-center gap-3">
+                  <span className="grid h-10 w-10 place-items-center rounded-lg bg-[#141A16] text-[#D8F21C]">
+                    <p.Icon className="h-5 w-5" strokeWidth={1.8} />
+                  </span>
+                  <h3 className={`${montserrat} text-[26px] font-extrabold tracking-[-0.01em] !text-[#141A16]`}>{p.name}</h3>
                 </div>
-              </article>
-            </Reveal>
+                <p className="mt-3 text-[16px] leading-[1.55] text-[#4b524d]">{p.text}</p>
+
+                {p.sample && (
+                  <p className="mt-4 rounded-xl bg-[#F4F5F2] px-3.5 py-2.5 font-mono text-[14px] text-[#141A16]">
+                    you<span className="text-[#5c7a10]">@yourbrand.com</span>
+                  </p>
+                )}
+
+                <ul className="mt-4 space-y-2">
+                  {p.points.map((pt) => (
+                    <li key={pt} className="flex items-center gap-2.5 text-[15px] font-semibold text-[#141A16]">
+                      <Check className="h-4 w-4 text-[#6d8f12]" strokeWidth={2.6} />
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
+
+                <Link href={p.cta.href} className="group/link mt-auto inline-flex items-center gap-2 self-start border-b-2 border-[#D8F21C] pt-6 pb-1 text-[16px] font-bold text-[#141A16]">
+                  {p.cta.label}
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-1" strokeWidth={2.4} />
+                </Link>
+              </div>
+            </motion.article>
           ))}
         </div>
       </div>

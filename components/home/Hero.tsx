@@ -149,14 +149,14 @@ export default function Hero() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="flex items-center gap-4 text-xs font-semibold tracking-[0.22em] text-amber-400 uppercase sm:text-sm"
+            className="flex items-center gap-4 text-xs font-semibold tracking-[0.22em] text-[#D8F21C] uppercase sm:text-sm"
           >
             Your identity starts here.
             <motion.span
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.8, delay: 0.3, ease }}
-              className="h-px w-24 origin-left bg-gradient-to-r from-amber-400/70 to-transparent sm:w-48"
+              className="h-px w-24 origin-left bg-gradient-to-r from-[#D8F21C]/70 to-transparent sm:w-48"
             />
           </motion.p>
 
@@ -166,7 +166,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.1, ease }}
             className="mt-5 text-[2.5rem] leading-[1.05] font-extrabold tracking-[-0.03em] !text-white sm:text-6xl xl:text-[clamp(3.25rem,4.3vw,4rem)]"
           >
-            Find the domain that makes your idea <span className="text-brand-400">real.</span>
+            Find the domain that makes your idea <span className="text-[#D8F21C]">real.</span>
           </motion.h1>
 
           <motion.p
@@ -185,7 +185,7 @@ export default function Hero() {
           <motion.ul initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }} className="mt-8 grid gap-5 sm:grid-cols-3 sm:gap-0">
             {points.map((p, i) => (
               <li key={p.text} className={clsx("flex items-center gap-4 sm:px-5", i === 0 && "sm:pl-0", i > 0 && "sm:border-l sm:border-white/20")}>
-                <p.icon className="h-7 w-7 shrink-0 text-brand-400" strokeWidth={1.6} />
+                <p.icon className="h-7 w-7 shrink-0 text-[#D8F21C]" strokeWidth={1.6} />
                 <span className="text-sm leading-snug text-slate-200 sm:text-[15px]">{p.text}</span>
               </li>
             ))}
@@ -210,7 +210,7 @@ export default function Hero() {
                 href={s.href}
                 className="group flex h-full items-center gap-5 rounded-xl border border-white/15 bg-[#0b2135]/70 p-5 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-brand-400/50 sm:p-6"
               >
-                <span className="grid h-16 w-16 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/5 text-amber-400">
+                <span className="grid h-16 w-16 shrink-0 place-items-center rounded-lg border border-white/10 bg-[#16354A] text-[#D8F21C]">
                   <s.icon className="h-7 w-7" strokeWidth={1.6} />
                 </span>
                 <span className="flex-1">

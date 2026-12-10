@@ -9,10 +9,10 @@ import { footerGroups, type FooterGroup, type NavLink } from "@/lib/navigation";
 
 function FooterLink({ link }: { link: NavLink }) {
   return (
-    <Link href={link.href} className="group/link inline-flex items-center gap-2 text-[15px] leading-snug text-slate-200 transition-colors hover:text-brand-300">
+    <Link href={link.href} className="group/link inline-flex items-center gap-2 text-sm leading-[1.15] xl:text-[13px] 2xl:text-sm text-slate-200 transition-colors hover:text-lime-300">
       <span className="relative">
         {link.label}
-        <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-brand-300 transition-all duration-300 group-hover/link:w-full" />
+        <span className="absolute -bottom-0.5 left-0 h-px w-0 bg-lime-300 transition-all duration-300 group-hover/link:w-full" />
       </span>
       {link.external && <ArrowUpRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />}
       {link.status && <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-ring" aria-label="Operational" />}
@@ -22,7 +22,7 @@ function FooterLink({ link }: { link: NavLink }) {
 
 function GroupIcon({ group }: { group: FooterGroup }) {
   return (
-    <span className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-lg border border-brand-400/25 bg-white/[0.04] text-brand-300 transition-all duration-300 group-hover:border-brand-400/60 group-hover:bg-brand-400/15 group-hover:shadow-[0_0_20px_-4px_rgba(52,211,182,0.6)]">
+    <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] transition-all duration-300 group-hover:shadow-[0_0_20px_-4px_rgba(52,211,182,0.7)]">
       <group.icon className="h-5 w-5" strokeWidth={1.6} />
     </span>
   );
@@ -38,11 +38,11 @@ function GroupColumn({ group, index }: { group: FooterGroup; index: number }) {
       transition={{ duration: 0.55, delay: (index % 6) * 0.06 }}
       className="group"
     >
-      <div className="flex min-h-[42px] items-center gap-3.5">
+      <div className="flex min-h-10 items-center gap-2.5">
         <GroupIcon group={group} />
-        <h3 className="font-display text-base leading-tight font-bold !text-white">{group.title}</h3>
+        <h3 className="font-display text-base leading-tight font-bold !text-white xl:text-[15px] 2xl:text-base">{group.title}</h3>
       </div>
-      <ul className="mt-5 space-y-3">
+      <ul className="mt-4 space-y-2 pl-1.5">
         {group.links.map((l) => (
           <li key={l.label}>
             <FooterLink link={l} />
@@ -89,7 +89,7 @@ export default function FooterLinks() {
   const rows = [footerGroups.slice(0, 6), footerGroups.slice(6)];
 
   return (
-    <div className="container-x pt-10 pb-10 lg:pt-10 lg:pb-12">
+    <div>
       {/* Mobile */}
       <div className="sm:hidden">
         {footerGroups.map((g) => (
@@ -97,12 +97,12 @@ export default function FooterLinks() {
         ))}
       </div>
 
-      {/* Tablet & desktop: two rows of six columns, split by thin rules like the Figma */}
+      {/* Tablet & desktop: two rows of six columns, split by a thin rule like the design */}
       <div className="hidden sm:block">
         {rows.map((row, r) => (
-          <div key={r} className={clsx("grid grid-cols-2 gap-y-10 md:grid-cols-3 xl:grid-cols-6", r === 1 && "mt-5 border-t border-white/10 pt-7")}>
+          <div key={r} className={clsx("grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 xl:grid-cols-6 xl:gap-x-2", r === 1 && "mt-6 border-t border-white/10 pt-6 xl:border-t-0")}>
             {row.map((g, i) => (
-              <div key={g.title} className={clsx("pr-4 pb-2 xl:pb-6", i < row.length - 1 && "xl:border-r xl:border-white/10", i > 0 && "xl:pl-5")}>
+              <div key={g.title} className={clsx("min-w-0", r === 0 && "xl:border-b xl:border-white/15 xl:pb-5")}>
                 <GroupColumn group={g} index={i} />
               </div>
             ))}

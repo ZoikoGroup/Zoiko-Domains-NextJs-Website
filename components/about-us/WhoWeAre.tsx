@@ -66,7 +66,7 @@ function StageChain() {
 
 export default function WhoWeAre() {
   return (
-    <section className="bg-white pt-16 sm:pt-24">
+    <section id="our-purpose" className="scroll-mt-24 bg-white pt-16 sm:pt-24">
       <div className="container-x">
         <Reveal className="max-w-5xl">
           <Eyebrow>Who we are</Eyebrow>
