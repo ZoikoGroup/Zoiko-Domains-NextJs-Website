@@ -78,6 +78,11 @@
   @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
 }
 
+/* The footer follows the 1440px Figma frame so its six link columns fit on one row. */
+@utility footer-container {
+  @apply mx-auto w-full max-w-[1440px] px-4 sm:px-6;
+}
+
 @utility text-gradient {
   @apply bg-gradient-to-r from-brand-300 via-brand-400 to-emerald-300 bg-clip-text text-transparent;
 }

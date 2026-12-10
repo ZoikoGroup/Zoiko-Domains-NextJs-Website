@@ -78,15 +78,17 @@ export default function InternationalDomains() {
     <section className="bg-white py-16 sm:py-24">
       <div className="container-x">
         <Reveal>
-          <div className="relative isolate grid items-center gap-10 overflow-hidden rounded-[2rem] bg-[#0b2135] px-6 py-10 sm:px-14 sm:py-14 lg:grid-cols-2">
+          <div className="relative isolate grid items-center gap-10 overflow-hidden rounded-[2rem] bg-[#0E2A40] px-6 py-10 sm:px-14 sm:py-14 lg:grid-cols-2">
             <div className="absolute inset-0 -z-10 [background-image:radial-gradient(rgb(255_255_255/0.07)_1px,transparent_1px)] [background-size:10px_10px]" />
             <div>
-              <Eyebrow tone="dark">International domains</Eyebrow>
+              <Eyebrow tone="dark" className="!text-[#D8F21C]">
+                International domains
+              </Eyebrow>
               <h2 className="mt-4 text-3xl font-extrabold !text-white sm:text-5xl sm:leading-[1.08]">Explore international domains</h2>
               <p className="mt-4 max-w-lg text-lg text-slate-300">Find a country-code domain and understand its registration requirements before you buy.</p>
               <Link
                 href="/domains/extensions"
-                className="group mt-7 inline-flex items-center gap-3 rounded-lg bg-brand-400 px-6 py-3.5 text-base font-semibold text-ink-900 transition hover:-translate-y-0.5 hover:bg-brand-300"
+                className="group mt-7 inline-flex items-center gap-3 rounded-lg bg-[#D8F21C] px-6 py-3.5 text-base font-semibold text-[#141A16] transition hover:-translate-y-0.5 hover:bg-[#c6e00c]"
               >
                 Browse country-code domains
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

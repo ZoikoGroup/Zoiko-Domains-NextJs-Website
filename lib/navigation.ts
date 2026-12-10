@@ -10,11 +10,11 @@ import {
   ShieldCheck,
   Briefcase,
   Wrench,
-  Boxes,
+  LayoutGrid,
   BookOpen,
   Headphones,
   User,
-  Building2,
+  Info,
 } from "lucide-react";
 
 export type NavLink = {
@@ -30,13 +30,15 @@ export type FooterGroup = { title: string; icon: LucideIcon; links: NavLink[] };
 
 export const footerGroups: FooterGroup[] = [
   {
-    title: "Discover Domains",
+    title: "Domains",
     icon: Search,
     links: [
-      { label: "Domain Name Search", href: "/domains/search" },
+      { label: "Find a Domain", href: "/domains" },
+      { label: "Domain Search", href: "/domains/search" },
       { label: "International Domains", href: "/domains/extensions" },
       { label: "Premium Domains", href: "/domains/extensions" },
-      { label: "Domain Pricing", href: "/domains/pricing", external: true },
+      { label: "New Domain Extensions", href: "/domains/extensions" },
+      { label: "Domain Pricing", href: "/domains/pricing" },
     ],
   },
   {
@@ -45,18 +47,19 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "My Domains", href: "/account/domains" },
       { label: "Renew a Domain", href: "/domains/renew" },
+      { label: "Domain Settings", href: "/account/dns" },
       { label: "Domain Expiration & Recovery", href: "/domains/recover" },
+      { label: "Bulk Management", href: "/account/domains/bulk" },
     ],
   },
   {
-    title: "Domain Transfers",
+    title: "Transfers",
     icon: ArrowLeftRight,
     links: [
       { label: "Transfer a Domain", href: "/domains/transfer" },
       { label: "Transfer Requirements", href: "/legal/transfers" },
       { label: "Transfer Your Domain Out", href: "/domains/transfer-out" },
       { label: "Track My Transfer", href: "/account/transfers" },
-      { label: "Website & Email Continuity", href: "/ecosystem/third-party-services" },
       { label: "Transfer Pricing", href: "/domains/pricing" },
     ],
   },
@@ -68,6 +71,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "DNSSEC", href: "/dns/dnssec" },
       { label: "Domain Security", href: "/security" },
       { label: "Domain Protection", href: "/security/transfer-lock" },
+      { label: "Fraud & Abuse Reporting", href: "/abuse" },
     ],
   },
   {
@@ -80,7 +84,6 @@ export const footerGroups: FooterGroup[] = [
       { label: "Digital Presence Packages", href: "/solutions/small-businesses" },
       { label: "Connect to a Website", href: "/ecosystem/third-party-services" },
       { label: "Connect to Business Email", href: "/features/email-forwarding" },
-      { label: "Online Stores", href: "/solutions/small-businesses" },
     ],
   },
   {
@@ -89,24 +92,30 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "Registration Data Lookup", href: "/domains/lookup" },
       { label: "Manage DNS Records", href: "/dns/nameservers" },
+      { label: "WHOIS Lookup", href: "/domains/lookup" },
+      { label: "Domain Health Check", href: "/dns" },
+      { label: "Domain Valuation", href: "/domains/pricing" },
+      { label: "Bulk Search", href: "/domains/bulk-search" },
     ],
   },
   {
     title: "Zoiko Ecosystem",
-    icon: Boxes,
+    icon: LayoutGrid,
     links: [
       { label: "Zoiko Ecosystem", href: "/ecosystem" },
       { label: "Zoiko Mail", href: "/ecosystem/zoiko-mail", external: true },
       { label: "Zoiko Cloud", href: "/ecosystem/zoiko-cloud", external: true },
+      { label: "More Zoiko Products", href: "/ecosystem" },
     ],
   },
   {
     title: "Resources & Learning",
     icon: BookOpen,
     links: [
-      { label: "Domain Guides", href: "/resources/guides", external: true },
+      { label: "Domain Guides", href: "/resources/guides" },
       { label: "International Domain Guide", href: "/resources/guides" },
       { label: "Registrant Rights & Responsibilities", href: "/legal/registration" },
+      { label: "Glossary", href: "/resources/glossary" },
       { label: "Sitemap", href: "/sitemap.xml" },
     ],
   },
@@ -125,7 +134,8 @@ export const footerGroups: FooterGroup[] = [
     title: "My Account",
     icon: User,
     links: [
-      { label: "Sign in", href: "/login" },
+      { label: "Sign In", href: "/login" },
+      { label: "Create an Account", href: "/register" },
       { label: "Account Overview", href: "/account" },
       { label: "Orders", href: "/account/orders" },
       { label: "Billing & Invoices", href: "/account/billing" },
@@ -134,11 +144,15 @@ export const footerGroups: FooterGroup[] = [
   },
   {
     title: "About Zoiko",
-    icon: Building2,
+    icon: Info,
     links: [
       { label: "About Us", href: "/about" },
-      { label: "Contact Zoiko", href: "/contact" },
+      { label: "Our Purpose", href: "/about#our-purpose" },
       { label: "Our Approach", href: "/about#our-approach" },
+      // TODO: Leadership and Careers have no pages yet; point these at the real URLs once they exist.
+      { label: "Leadership", href: "/about" },
+      { label: "Careers", href: "/contact", external: true },
+      { label: "News & Updates", href: "/resources" },
     ],
   },
   {
@@ -149,11 +163,8 @@ export const footerGroups: FooterGroup[] = [
       { label: "Registration Agreement", href: "/legal/registration" },
       { label: "Renewal & Expiry Policy", href: "/legal/renewals" },
       { label: "Acceptable Use Policy", href: "/legal/acceptable-use" },
-      { label: "Domain Disputes", href: "/legal/domain-disputes" },
-      { label: "Registration Data Requests", href: "/legal/registration-data" },
-      { label: "Identify Your Registrar", href: "/legal/registrar-and-registry-terms" },
+      { label: "Privacy Rights", href: "/legal/us-privacy-rights" },
       { label: "Security Reporting", href: "/security/report" },
-      { label: "Privacy Rights", href: "/privacy-choices" },
     ],
   },
 ];
@@ -166,10 +177,6 @@ export const legalLinks: NavLink[] = [
   { label: "Cookie Preferences", href: "/privacy-choices" },
   { label: "Refund Policy", href: "/legal/refunds" },
   { label: "Accessibility", href: "/legal/accessibility" },
-  { label: "Registrant Rights", href: "/legal/registration" },
-  { label: "Renewal & Expiry", href: "/legal/renewals" },
-  { label: "Your Privacy Choices", href: "/privacy-choices" },
-  { label: "Report Abuse", href: "/abuse" },
 ];
 
 export const ecosystemLinks: (NavLink & { description: string })[] = [

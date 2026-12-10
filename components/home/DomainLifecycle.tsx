@@ -73,7 +73,7 @@ export default function DomainLifecycle() {
                 variants={staggerChild}
                 className="group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-0.5 hover:shadow-lg sm:p-7"
               >
-                <span className="grid h-12 w-12 place-items-center rounded-xl bg-ink-900 text-brand-300 transition-transform duration-300 group-hover:scale-105">
+                <span className="grid h-12 w-12 place-items-center rounded-xl bg-[#0B2236] text-[#D8F21C] transition-transform duration-300 group-hover:scale-105">
                   <s.icon className="h-5 w-5" />
                 </span>
                 <h3 className="mt-5 text-2xl font-bold">{s.title}</h3>

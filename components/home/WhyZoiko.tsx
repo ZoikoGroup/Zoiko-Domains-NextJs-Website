@@ -19,7 +19,7 @@ export default function WhyZoiko() {
       <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.25fr]">
         <Reveal direction="right" className="relative mr-10 mb-16 sm:mr-24">
           <div className="relative aspect-[398/378] overflow-hidden rounded-3xl">
-            <Image src="/home/why-zoiko-ceramicist.webp" alt="A ceramicist shaping a clay vase" fill sizes="(min-width: 1024px) 400px, 80vw" className="object-cover" />
+            <Image src="/home/why-zoiko-designer-at-monitor.webp" alt="A designer editing photos at a desktop monitor" fill sizes="(min-width: 1024px) 400px, 80vw" className="object-cover" />
             <span className="absolute bottom-6 left-5 rounded-lg bg-ink-900 px-3.5 py-2 font-mono text-sm text-white shadow-lg">youridea.com</span>
           </div>
           <motion.div
@@ -30,7 +30,7 @@ export default function WhyZoiko() {
             className="absolute -right-10 -bottom-16 w-[56%] overflow-hidden rounded-2xl border-4 border-white shadow-xl sm:-right-24"
           >
             <div className="relative aspect-[255/192]">
-              <Image src="/home/why-zoiko-flower-shop.webp" alt="A flower shop storefront full of plants" fill sizes="260px" className="object-cover" />
+              <Image src="/home/why-zoiko-entrepreneur-laptop.webp" alt="An entrepreneur working on a laptop at a desk" fill sizes="260px" className="object-cover" />
             </div>
           </motion.div>
         </Reveal>
@@ -44,7 +44,7 @@ export default function WhyZoiko() {
           <Stagger className="mt-8 space-y-6">
             {reasons.map((r) => (
               <motion.div key={r.title} variants={staggerChild} className="flex gap-4">
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[#EAF5F3] text-[#0A7C78]">
                   <r.icon className="h-5 w-5" />
                 </span>
                 <div>
