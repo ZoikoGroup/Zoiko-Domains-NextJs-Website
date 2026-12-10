@@ -65,7 +65,11 @@ const DOC_PLACEHOLDER_ROUTES: Record<string, RouteSpec> = {
 const ALIAS_REDIRECTS: Record<string, string> = {
   "/signin": "/login",
   "/sign-in": "/login",
-  "/shopping-cart": "/cart",
+  // Dashboard pages removed from this site: send old cart/settings URLs to sign-in.
+  "/shopping-cart": "/login",
+  "/cart": "/login",
+  "/account-settings": "/login",
+  "/account/settings": "/login",
   "/about-us": "/about",
   "/pricing": "/domains/pricing",
   "/domain-search": "/domains/search",

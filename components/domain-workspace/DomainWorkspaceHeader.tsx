@@ -205,7 +205,7 @@ export default function DomainWorkspaceHeader({
         </div>
 
         <Link
-          href="/cart"
+          href="/login"
           aria-label={`Cart, ${cartBadgeCount} item`}
           className="relative flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >
@@ -271,7 +271,7 @@ export default function DomainWorkspaceHeader({
                 Websites &amp; Email
               </Link>
               <Link
-                href="/account/settings"
+                href="/login"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings
@@ -309,13 +309,13 @@ export default function DomainWorkspaceHeader({
                 <p className="text-[11.5px] text-[#5B6053]">jordan@example.net</p>
               </div>
               <Link
-                href="/account/settings"
+                href="/login"
                 className="mt-1 block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings
               </Link>
               <Link
-                href="/cart"
+                href="/login"
                 className="block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Shopping Cart

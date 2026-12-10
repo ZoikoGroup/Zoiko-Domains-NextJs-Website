@@ -79,7 +79,7 @@ export function AddToCartButton({ domain, tld, years, className }: { domain: str
       <AnimatePresence>
         {inCart && (
           <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }} className="overflow-hidden text-center">
-            <Link href="/cart" className="inline-flex items-center gap-1 text-xs font-semibold text-brand-700 hover:underline">
+            <Link href="/login" className="inline-flex items-center gap-1 text-xs font-semibold text-brand-700 hover:underline">
               <ShoppingCart className="h-3.5 w-3.5" /> View cart
             </Link>
           </motion.div>

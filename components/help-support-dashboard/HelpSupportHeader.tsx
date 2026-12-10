@@ -186,7 +186,7 @@ export default function HelpSupportHeader({
         </div>
 
         <Link
-          href="/cart"
+          href="/login"
           aria-label="Shopping cart"
           className="relative flex h-[38px] w-[38px] items-center justify-center rounded-[10px] border border-[#DDE1D7] bg-white hover:bg-[#F4F5EF]"
         >

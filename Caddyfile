@@ -81,10 +81,12 @@ https://zoikodomains.com {
 	redir /your-privacy-choices /privacy-choices 301
 	redir /sign-in /login 301
 	redir /signin /login 301
-	redir /shopping-cart /cart 301
+	redir /shopping-cart /login 302
+	redir /cart /login 302
 	redir /account-overview /account 301
 	redir /domain-workspace /account/domains 301
-	redir /account-settings /account/settings 301
+	redir /account-settings /login 302
+	redir /account/settings /login 302
 	redir /help-support-dashboard /account/support 301
 	redir /websites-email-dashboard /account/connections 301
 	redir /track-transfer /account/transfers 301

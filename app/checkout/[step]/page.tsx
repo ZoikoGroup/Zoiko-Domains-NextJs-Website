@@ -129,7 +129,7 @@ const CHECKOUT_STEPS: Record<string, FormFlowProps> = {
     submitLabel: "Return to Cart",
     successTitle: "Cart ready",
     successMessage: "Review your cart anytime to resume checkout.",
-    nextAction: { label: "Back to Cart", href: "/cart" },
+    nextAction: { label: "Back to Cart", href: "/login" },
   },
 };
 
