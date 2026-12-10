@@ -203,7 +203,7 @@ export default function ContactsVerificationHeader({
         </div>
 
         <Link
-          href="/cart"
+          href="/login"
           aria-label="Shopping cart"
           className="relative flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >

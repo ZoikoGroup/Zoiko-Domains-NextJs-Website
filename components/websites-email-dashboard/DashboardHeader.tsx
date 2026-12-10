@@ -211,7 +211,7 @@ export default function DashboardHeader({
 
           {/* Cart */}
           <Link
-            href="/cart"
+            href="/login"
             aria-label={`Cart, ${cartCount} items`}
             className="relative grid h-11 w-11 place-items-center rounded-[12px] transition hover:bg-[#F4F5EF]"
           >

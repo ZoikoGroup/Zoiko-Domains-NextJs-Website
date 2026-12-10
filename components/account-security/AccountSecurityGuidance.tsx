@@ -147,7 +147,7 @@ export default function AccountSecurityGuidance() {
 
               <div className="mt-5 flex flex-wrap items-center gap-3.5">
                 <Link
-                  href="/account/settings"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
                 >
                   Review account security

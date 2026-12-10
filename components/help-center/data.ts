@@ -127,7 +127,7 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     image: "/help-center/topic-security.webp",
     links: [
       { label: "Domain security", href: "/security" },
-      { label: "Account security & recovery", href: "/account/settings" },
+      { label: "Account security & recovery", href: "/login" },
     ],
     buttonLabel: "Show all Security & account help",
   },

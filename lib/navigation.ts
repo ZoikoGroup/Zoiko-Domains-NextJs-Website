@@ -190,7 +190,7 @@ export const regions = [
 
 /** Routes linked from the header / footer bar that aren't in any link group. */
 const utilityLinks: NavLink[] = [
-  { label: "Cart", href: "/cart" },
+  { label: "Cart", href: "/login" },
   { label: "Registrar Disclosures", href: "/legal/registrar-and-registry-terms" },
 ];
 

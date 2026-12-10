@@ -11,7 +11,7 @@ export default function CheckoutEntryPage() {
   return (
     <FormFlowPage
       eyebrow="Checkout"
-      crumbs={[{ label: "Cart", href: "/cart" }, { label: "Checkout" }]}
+      crumbs={[{ label: "Cart", href: "/login" }, { label: "Checkout" }]}
       title="Domain checkout"
       description="Confirm your domain selection and proceed to registrant contact details."
       notice="Registration, renewal, transfer, and applicable recovery charges are shown clearly before commitment."
@@ -23,7 +23,7 @@ export default function CheckoutEntryPage() {
       successTitle="Order step saved"
       successMessage="Proceed to confirm your registrant contact information."
       nextAction={{ label: "Registrant Details", href: "/checkout/registrant" }}
-      secondaryLink={{ label: "Back to Cart", href: "/cart" }}
+      secondaryLink={{ label: "Back to Cart", href: "/login" }}
     />
   );
 }

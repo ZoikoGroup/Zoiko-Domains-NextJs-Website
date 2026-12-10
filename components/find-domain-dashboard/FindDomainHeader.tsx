@@ -204,7 +204,7 @@ export default function FindDomainHeader({
         </div>
 
         <Link
-          href="/cart"
+          href="/login"
           aria-label="Shopping cart"
           className="relative flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >
@@ -272,7 +272,7 @@ export default function FindDomainHeader({
                 Websites &amp; Email
               </Link>
               <Link
-                href="/account/settings"
+                href="/login"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings
@@ -310,7 +310,7 @@ export default function FindDomainHeader({
                 <p className="text-[11.5px] text-[#5B6053]">jordan@example.net</p>
               </div>
               <Link
-                href="/account/settings"
+                href="/login"
                 className="mt-1 block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings

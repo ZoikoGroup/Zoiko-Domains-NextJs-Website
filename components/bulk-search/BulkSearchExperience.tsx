@@ -861,7 +861,7 @@ export default function BulkSearchExperience() {
                     <p className="text-[13.5px] text-[#3FD3C2]">
                       Added {addedToCartCount}{" "}
                       {addedToCartCount === 1 ? "domain" : "domains"} to your cart.{" "}
-                      <Link href="/cart" className="font-bold underline underline-offset-2">
+                      <Link href="/login" className="font-bold underline underline-offset-2">
                         Review cart
                       </Link>
                     </p>

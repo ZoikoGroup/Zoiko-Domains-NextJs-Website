@@ -233,7 +233,7 @@ export default function FindDomainSidebar({
       {/* Bottom Footer Area */}
       <div className="border-t border-white/10 px-3.5 py-3">
         <Link
-          href="/account/settings"
+          href="/login"
           onClick={onCloseMobile}
           className="flex items-center justify-between rounded-[12px] px-2 py-2 text-[15px] font-medium text-[#F1F3EB] hover:bg-white/5"
         >

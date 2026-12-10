@@ -40,7 +40,7 @@ export default function AccountSecurityHero() {
 
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/account/settings"
+                  href="/login"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img

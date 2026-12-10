@@ -456,7 +456,7 @@ export default function PremiumDomainsExperience() {
                     {cartSet.has(quoteOutcome.domain) ||
                     addedDomain === quoteOutcome.domain ? (
                       <Link
-                        href="/cart"
+                        href="/login"
                         className="inline-flex items-center justify-center rounded-[12px] bg-[#0B2236] px-5 py-2.5 text-[15px] font-bold text-white transition hover:bg-[#133647]"
                       >
                         In cart · View cart

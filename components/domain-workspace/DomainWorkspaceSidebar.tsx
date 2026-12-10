@@ -204,7 +204,7 @@ export default function DomainWorkspaceSidebar({
           {!collapsed && billingOpen && (
             <div className="ml-7 mt-0.5 space-y-0.5 border-l border-white/10 pl-3">
               <Link
-                href="/cart"
+                href="/login"
                 onClick={onCloseMobile}
                 className="block rounded-[8px] px-2.5 py-1.5 text-[13px] text-[#C9CDBF] hover:bg-white/5 hover:text-white"
               >
@@ -288,7 +288,7 @@ export default function DomainWorkspaceSidebar({
       {/* Bottom Footer Area */}
       <div className="border-t border-white/10 px-3.5 py-3">
         <Link
-          href="/account/settings"
+          href="/login"
           onClick={onCloseMobile}
           className="flex items-center justify-between rounded-[12px] px-2 py-2 text-[15px] font-medium text-[#F1F3EB] hover:bg-white/5"
         >
