@@ -41,10 +41,10 @@ export default function ContactsVerificationHeader({
     e.preventDefault();
     const trimmed = query.trim();
     if (!trimmed) {
-      router.push("/domain-search");
+      router.push("/domains/search");
       return;
     }
-    router.push(`/domain-search?q=${encodeURIComponent(trimmed)}`);
+    router.push(`/domains/search?q=${encodeURIComponent(trimmed)}`);
   };
 
   return (
@@ -218,7 +218,7 @@ export default function ContactsVerificationHeader({
         </Link>
 
         <Link
-          href="/help-support-dashboard"
+          href="/account/support"
           aria-label="Help & Support"
           className="flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >
@@ -251,19 +251,19 @@ export default function ContactsVerificationHeader({
           {appsOpen && (
             <div className="absolute right-0 mt-2 w-52 rounded-[12px] border border-[#DDE1D7] bg-white p-2 shadow-lg">
               <Link
-                href="/account-overview"
+                href="/account"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Overview
               </Link>
               <Link
-                href="/websites-email-dashboard"
+                href="/account/connections"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Websites &amp; Email
               </Link>
               <Link
-                href="/help-support-dashboard"
+                href="/account/support"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Help &amp; Support
@@ -301,13 +301,13 @@ export default function ContactsVerificationHeader({
                 <p className="text-[11.5px] text-[#5B6053]">jordan@example.net</p>
               </div>
               <Link
-                href="/account-overview"
+                href="/account"
                 className="mt-1 block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Overview
               </Link>
               <Link
-                href="/billing"
+                href="/account/billing"
                 className="block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Billing &amp; Orders

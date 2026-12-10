@@ -23,7 +23,7 @@ export default function SearchFaq() {
         <Reveal>
           <Eyebrow>FAQs</Eyebrow>
           <h2 className="mt-3 text-3xl font-extrabold sm:text-[2.6rem] sm:leading-tight">Domain questions, answered.</h2>
-          <ArrowLink href="/pricing" className="mt-6">
+          <ArrowLink href="/domains/pricing" className="mt-6">
             See domain pricing
           </ArrowLink>
         </Reveal>

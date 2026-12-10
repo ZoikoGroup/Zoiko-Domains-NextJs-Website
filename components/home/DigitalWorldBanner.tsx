@@ -48,7 +48,7 @@ export default function DigitalWorldBanner() {
 
           <motion.div {...fadeUp(0.3)} className="mt-5 flex flex-col gap-3 sm:flex-row sm:gap-5 xl:mt-7">
             <Link
-              href="/domain-search"
+              href="/domains/search"
               className="group inline-flex items-center justify-center gap-3 rounded-lg bg-gradient-to-r from-brand-300 to-cyan-400 px-6 py-3.5 text-sm font-semibold text-ink-900 shadow-lg shadow-brand-500/30 transition hover:-translate-y-0.5 hover:shadow-brand-400/50 xl:px-7 xl:text-base"
             >
               <Search className="h-4 w-4" />
@@ -56,7 +56,7 @@ export default function DigitalWorldBanner() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
             <Link
-              href="/transfer-a-domain"
+              href="/domains/transfer"
               className="group inline-flex items-center justify-center gap-3 rounded-lg border border-white/70 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:-translate-y-0.5 hover:border-white hover:bg-white/10 xl:px-7 xl:text-base"
             >
               <ArrowLeftRight className="h-4 w-4" />

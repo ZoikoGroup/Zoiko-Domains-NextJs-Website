@@ -38,7 +38,7 @@ export default function DomainFaqsHelpSection() {
 
             <div className="flex flex-col gap-[8px]">
               <Link
-                href="/domain-guides"
+                href="/resources/guides"
                 className="flex items-center justify-between gap-3 rounded-[14px] bg-[#F4F8F9] px-[16px] py-[8px] transition-colors duration-150 hover:bg-[#E8F1F4]"
               >
                 <div className="flex flex-col">
@@ -60,7 +60,7 @@ export default function DomainFaqsHelpSection() {
               </Link>
 
               <Link
-                href="/transfer-faqs"
+                href="/help/categories/transfers"
                 className="flex items-center justify-between gap-3 rounded-[14px] bg-[#F4F8F9] px-[16px] py-[8px] transition-colors duration-150 hover:bg-[#E8F1F4]"
               >
                 <div className="flex flex-col">
@@ -118,13 +118,13 @@ export default function DomainFaqsHelpSection() {
 
               <div className="mt-[14px] flex flex-wrap items-center gap-[10px]">
                 <Link
-                  href="/help-center"
+                  href="/help"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] py-[11.5px] font-sans text-[16px] leading-[24.8px] font-extrabold text-white transition-colors duration-150 hover:bg-[#086764]"
                 >
                   Help Center
                 </Link>
                 <Link
-                  href="/contact-support"
+                  href="/contact"
                   className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-[20px] py-[10.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#0B2236] transition-colors duration-150 hover:bg-[#F4F8F9]"
                 >
                   Contact Support
@@ -136,14 +136,14 @@ export default function DomainFaqsHelpSection() {
               Suspect abuse or an unauthorized change?
               <br />
               <Link
-                href="/report-abuse"
+                href="/abuse"
                 className="font-bold text-[#0A6662] underline underline-offset-2 hover:text-[#08514e]"
               >
                 Report abuse
               </Link>{" "}
               ·{" "}
               <Link
-                href="/report-a-security-issue"
+                href="/security/report"
                 className="font-bold text-[#0A6662] underline underline-offset-2 hover:text-[#08514e]"
               >
                 Report a security issue

@@ -66,7 +66,7 @@ function SearchPill() {
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     const name = q.trim().toLowerCase().replace(/\s+/g, "");
-    router.push(name ? `/domain-search?q=${encodeURIComponent(name)}` : "/domain-search");
+    router.push(name ? `/domains/search?q=${encodeURIComponent(name)}` : "/domains/search");
   };
   return (
     <form
@@ -176,7 +176,7 @@ export default function PopularExtensions() {
                   </span>
                 </div>
                 <Link
-                  href={`/domain-search?tld=${encodeURIComponent(x.tld)}`}
+                  href={`/domains/search?tld=${encodeURIComponent(x.tld)}`}
                   className="mt-4 flex items-center justify-center gap-2.5 rounded-lg border border-brand-700 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-700 hover:text-white"
                 >
                   Search {x.tld}
@@ -216,7 +216,7 @@ export default function PopularExtensions() {
               ))}
             </ul>
             <Link
-              href="/all-extensions"
+              href="/domains/extensions"
               className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-brand-700 px-7 py-4 text-lg font-semibold whitespace-nowrap text-white shadow-lg shadow-brand-700/30 transition hover:bg-brand-600 md:gap-[calc(var(--s)*12)] md:px-[calc(var(--s)*28)] md:py-[calc(var(--s)*16)] md:text-[calc(var(--s)*18)]"
             >
               View All Domain Extensions

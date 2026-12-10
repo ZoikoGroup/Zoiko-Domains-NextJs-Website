@@ -78,7 +78,7 @@ export default function AgenciesHero() {
 
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img
@@ -90,7 +90,7 @@ export default function AgenciesHero() {
                 </Link>
 
                 <Link
-                  href="/domain-workspace"
+                  href="/account/domains"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[22px] py-[12.5px] text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Manage your domains

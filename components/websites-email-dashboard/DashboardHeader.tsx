@@ -228,7 +228,7 @@ export default function DashboardHeader({
 
           {/* Help */}
           <Link
-            href="/help-center"
+            href="/help"
             aria-label="Help"
             className="grid h-11 w-11 place-items-center rounded-[12px] transition hover:bg-[#F4F5EF]"
           >
@@ -268,13 +268,13 @@ export default function DashboardHeader({
                   Zoiko Domains
                 </Link>
                 <Link
-                  href="/zoiko-mail"
+                  href="/ecosystem/zoiko-mail"
                   className="block rounded-lg px-3 py-2 text-[13.5px] font-semibold text-[#252820] hover:bg-[#F4F5EF]"
                 >
                   Zoiko Mail
                 </Link>
                 <Link
-                  href="/zoiko-cloud"
+                  href="/ecosystem/zoiko-cloud"
                   className="block rounded-lg px-3 py-2 text-[13.5px] font-semibold text-[#252820] hover:bg-[#F4F5EF]"
                 >
                   Zoiko Cloud
@@ -316,13 +316,13 @@ export default function DashboardHeader({
                   </p>
                 </div>
                 <Link
-                  href="/account-overview"
+                  href="/account"
                   className="mt-1 block rounded-lg px-3 py-2 text-[13.5px] font-semibold text-[#252820] hover:bg-[#F4F5EF]"
                 >
                   Account Overview
                 </Link>
                 <Link
-                  href="/account-security"
+                  href="/security/account-protection"
                   className="block rounded-lg px-3 py-2 text-[13.5px] font-semibold text-[#252820] hover:bg-[#F4F5EF]"
                 >
                   Account Security

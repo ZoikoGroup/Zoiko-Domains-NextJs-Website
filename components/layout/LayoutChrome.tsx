@@ -13,14 +13,14 @@ export default function LayoutChrome({
 }) {
   const pathname = usePathname();
   const isDashboard =
-    pathname.startsWith("/websites-email-dashboard") ||
-    pathname.startsWith("/help-support-dashboard") ||
-    pathname.startsWith("/contacts-verification") ||
-    pathname.startsWith("/account-settings") ||
-    pathname.startsWith("/find-domain-dashboard") ||
-    pathname.startsWith("/shopping-cart") ||
-    pathname.startsWith("/domain-workspace") ||
-    pathname.startsWith("/sign-in");
+    pathname.startsWith("/account/connections") ||
+    pathname.startsWith("/account/support") ||
+    pathname.startsWith("/account/domains/example-com/verify-contact") ||
+    pathname.startsWith("/account/settings") ||
+    pathname.startsWith("/account") ||
+    pathname.startsWith("/cart") ||
+    pathname.startsWith("/account/domains") ||
+    pathname.startsWith("/login");
 
   if (isDashboard) {
     return <main id="main">{children}</main>;

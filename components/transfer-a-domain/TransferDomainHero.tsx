@@ -178,13 +178,13 @@ export default function TransferDomainHero() {
                     <div className="space-y-1">
                       <div className="flex flex-wrap gap-4">
                         <Link
-                          href="/sign-in"
+                          href="/login"
                           className="text-[13.5px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                         >
                           Create an account
                         </Link>
                         <Link
-                          href="/help-support-dashboard"
+                          href="/account/support"
                           className="text-[13.5px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                         >
                           Forgot password?
@@ -244,7 +244,7 @@ export default function TransferDomainHero() {
               {/* Bottom Hero Links */}
               <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#3FD3C2] underline hover:text-white"
                 >
                   <span>See transfer pricing</span>
@@ -256,7 +256,7 @@ export default function TransferDomainHero() {
                 </Link>
 
                 <Link
-                  href="/transfer-guide"
+                  href="/resources/guides/domain-transfer"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Read the Transfer Guide</span>
@@ -299,7 +299,7 @@ export default function TransferDomainHero() {
 
               <div className="mt-3">
                 <Link
-                  href="/track-transfer"
+                  href="/account/transfers"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Already started? Track a Transfer</span>

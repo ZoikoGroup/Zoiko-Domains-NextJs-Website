@@ -32,7 +32,7 @@ export default function NameIdeasStart() {
     params.set("q", check.keyword);
     if (ext !== "any") params.set("ext", ext);
     if (style !== "any") params.set("style", style);
-    router.push(`/ideas-searched?${params.toString()}`);
+    router.push(`/domains/search/results?${params.toString()}`);
   };
 
   const handleSubmit = (e: React.FormEvent) => {

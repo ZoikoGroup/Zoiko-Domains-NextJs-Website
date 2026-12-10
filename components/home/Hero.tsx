@@ -17,7 +17,7 @@ const tabs = {
     field: "Domain name",
     placeholder: "e.g., youridea.com",
     button: "Search domains",
-    action: (q: string) => (q ? `/domain-search?q=${encodeURIComponent(q)}` : "/domain-search"),
+    action: (q: string) => (q ? `/domains/search?q=${encodeURIComponent(q)}` : "/domains/search"),
   },
   transfer: {
     label: "Transfer",
@@ -25,7 +25,7 @@ const tabs = {
     field: "Domain to transfer",
     placeholder: "e.g., yourdomain.com",
     button: "Check transfer",
-    action: (q: string) => (q ? `/transfer-a-domain?domain=${encodeURIComponent(q)}` : "/transfer-a-domain"),
+    action: (q: string) => (q ? `/domains/transfer?domain=${encodeURIComponent(q)}` : "/domains/transfer"),
   },
 } as const;
 
@@ -94,11 +94,11 @@ function SearchCard() {
         </div>
 
         <div className="mt-4 flex flex-wrap items-center gap-y-2 text-[15px] font-semibold text-brand-700">
-          <Link href="/pricing" className="inline-flex items-center gap-1 hover:text-brand-600">
+          <Link href="/domains/pricing" className="inline-flex items-center gap-1 hover:text-brand-600">
             See domain pricing <ChevronRight className="h-4 w-4" />
           </Link>
           <span className="mx-5 h-8 w-px bg-slate-200" aria-hidden />
-          <Link href="/transfer-a-domain" className="inline-flex items-center gap-1 hover:text-brand-600">
+          <Link href="/domains/transfer" className="inline-flex items-center gap-1 hover:text-brand-600">
             Transfer a domain <ChevronRight className="h-4 w-4" />
           </Link>
         </div>
@@ -114,9 +114,9 @@ const points = [
 ];
 
 const services = [
-  { icon: Mail, title: "Business Email", text: "Professional email with your domain.", href: "/business-email" },
+  { icon: Mail, title: "Business Email", text: "Professional email with your domain.", href: "/ecosystem/zoiko-mail" },
   { icon: Laptop, title: "Websites & Hosting", text: "Build and launch your online presence.", href: "/website-and-hosting" },
-  { icon: ShieldCheck, title: "Domain Protection", text: "Keep your domain safe and in your control.", href: "/domain-security" },
+  { icon: ShieldCheck, title: "Domain Protection", text: "Keep your domain safe and in your control.", href: "/security" },
 ];
 
 export default function Hero() {

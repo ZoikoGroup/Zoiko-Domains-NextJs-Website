@@ -181,7 +181,7 @@ export default function StartBusinessFoundations() {
 
                 <div className="mt-6">
                   <Link
-                    href="/pricing"
+                    href="/domains/pricing"
                     className="inline-flex items-center gap-2 text-[15px] font-bold text-[#0A6662] transition hover:underline"
                   >
                     <span>Compare domain extensions</span>
@@ -262,7 +262,7 @@ export default function StartBusinessFoundations() {
 
               <div className="relative z-10 mt-8">
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-6 py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   View domain pricing

@@ -79,7 +79,7 @@ export const STARTING_POINTS: StartingPointCard[] = [
     title: "Find a new domain",
     description: "Check whether your name is available.",
     linkLabel: "Search domains",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/start-a-business/start-cupcakes.webp",
     imageAlt: "Freshly baked chocolate cupcakes with sprinkles",
   },
@@ -88,7 +88,7 @@ export const STARTING_POINTS: StartingPointCard[] = [
     title: "Compare domain costs",
     description: "Review registration and renewal prices.",
     linkLabel: "View domain pricing",
-    href: "/pricing",
+    href: "/domains/pricing",
     image: "/start-a-business/start-coffee-linen.webp",
     imageAlt: "Coffee beans and cinnamon sticks on linen",
   },
@@ -97,7 +97,7 @@ export const STARTING_POINTS: StartingPointCard[] = [
     title: "Already have a domain?",
     description: "Learn how transfers work and when you may not need one.",
     linkLabel: "Read the transfer guide",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     image: "/start-a-business/start-car-fender.webp",
     imageAlt: "The polished fender of a classic car",
   },
@@ -190,7 +190,7 @@ export const CONNECT_CARDS = [
     description:
       "DNS records point your domain to the website and email services you choose. Review changes before applying them.",
     linkLabel: "DNS Management",
-    href: "/dns-management",
+    href: "/dns",
     icon: "/start-a-business/icons/icon-connect-dns.svg",
   },
   {
@@ -198,16 +198,16 @@ export const CONNECT_CARDS = [
     description:
       "Use any compatible website or email provider. Connect it with DNS records when you’re ready.",
     linkLabel: "Learn about nameservers",
-    href: "/nameservers",
+    href: "/dns/nameservers",
     icon: "/start-a-business/icons/icon-connect-provider.svg",
   },
 ];
 
 export const CONTROL_LINKS = [
-  { label: "My Domains", href: "/my-domains" },
-  { label: "Renew a Domain", href: "/renew-a-domain" },
-  { label: "Domain Security", href: "/domain-security" },
-  { label: "Account Security", href: "/account-security" },
+  { label: "My Domains", href: "/account/domains" },
+  { label: "Renew a Domain", href: "/domains/renew" },
+  { label: "Domain Security", href: "/security" },
+  { label: "Account Security", href: "/security/account-protection" },
 ];
 
 export const LAUNCH_CHECKLIST: LaunchChecklistItem[] = [
@@ -221,31 +221,31 @@ export const LAUNCH_CHECKLIST: LaunchChecklistItem[] = [
     num: "02",
     text: "Compare extensions and total costs.",
     linkLabel: "Compare domain extensions →",
-    href: "/pricing",
+    href: "/domains/pricing",
   },
   {
     num: "03",
     text: "Check availability and register, or transfer an eligible domain.",
     linkLabel: "Search domains →",
-    href: "/domain-search",
+    href: "/domains/search",
   },
   {
     num: "04",
     text: "Confirm your registration and contact details through the secure account.",
     linkLabel: "My Domains →",
-    href: "/my-domains",
+    href: "/account/domains",
   },
   {
     num: "05",
     text: "Connect compatible website or email services if needed; review DNS changes before applying.",
     linkLabel: "DNS Management →",
-    href: "/dns-management",
+    href: "/dns",
   },
   {
     num: "06",
     text: "Review renewal preferences and account protection.",
     linkLabel: "Renew a Domain →",
-    href: "/renew-a-domain",
+    href: "/domains/renew",
   },
 ];
 

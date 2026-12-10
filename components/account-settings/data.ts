@@ -171,21 +171,21 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     label: "My Domains",
     icon: "/account-settings/icons/icon-sidebar-domains.svg",
     children: [
-      { label: "All Domains", href: "/account-overview" },
-      { label: "Contacts & Verification", href: "/contacts-verification" },
+      { label: "All Domains", href: "/account" },
+      { label: "Contacts & Verification", href: "/account/domains/example-com/verify-contact" },
     ],
   },
   {
     id: "renewals",
     label: "Renewals & Recovery",
     icon: "/account-settings/icons/icon-sidebar-renewals.svg",
-    children: [{ label: "Renew a Domain", href: "/renew-a-domain" }],
+    children: [{ label: "Renew a Domain", href: "/domains/renew" }],
   },
   {
     id: "transfers",
     label: "Transfers",
     icon: "/account-settings/icons/icon-sidebar-transfers.svg",
-    children: [{ label: "Transfer a Domain", href: "/transfer-a-domain" }],
+    children: [{ label: "Transfer a Domain", href: "/domains/transfer" }],
   },
   {
     id: "dns-security",
@@ -193,7 +193,7 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     icon: "/account-settings/icons/icon-sidebar-dns.svg",
     children: [
       { label: "Manage DNS Records", href: "/manage-dns-records" },
-      { label: "WHOIS Lookup", href: "/lookup" },
+      { label: "WHOIS Lookup", href: "/domains/lookup" },
     ],
   },
   {
@@ -201,7 +201,7 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     label: "Websites & Email",
     icon: "/account-settings/icons/icon-sidebar-websites.svg",
     children: [
-      { label: "Websites & Email", href: "/websites-email-dashboard" },
+      { label: "Websites & Email", href: "/account/connections" },
     ],
   },
 ];

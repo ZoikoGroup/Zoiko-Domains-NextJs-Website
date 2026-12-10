@@ -38,7 +38,7 @@ export default function SignInExperience() {
       type: "success",
       text: "Signing in to your Zoiko Domains workspace…",
     });
-    router.push("/domain-workspace");
+    router.push("/account/domains");
   };
 
   const handleRegisterSubmit = (e: React.FormEvent) => {
@@ -265,7 +265,7 @@ export default function SignInExperience() {
                 <div className="space-y-2.5">
                   <button
                     type="button"
-                    onClick={() => router.push("/domain-workspace")}
+                    onClick={() => router.push("/account/domains")}
                     className="flex h-[50px] w-full items-center gap-5 rounded-[6px] border border-[#D9DFEA] bg-white px-[18px] text-left transition hover:bg-[#F9FBFD]"
                   >
                     <img
@@ -283,7 +283,7 @@ export default function SignInExperience() {
 
                   <button
                     type="button"
-                    onClick={() => router.push("/domain-workspace")}
+                    onClick={() => router.push("/account/domains")}
                     className="flex h-[50px] w-full items-center gap-5 rounded-[6px] border border-[#D9DFEA] bg-white px-[18px] text-left transition hover:bg-[#F9FBFD]"
                   >
                     <img
@@ -476,19 +476,19 @@ export default function SignInExperience() {
           {/* Card Bottom Legal Footer */}
           <footer className="mt-2.5 flex flex-wrap items-center justify-between gap-2 px-1.5 pt-1 text-[12.5px] text-[#4B5563]">
             <nav aria-label="Legal" className="flex flex-wrap items-center">
-              <Link href="/privacy" className="hover:underline">
+              <Link href="/legal/privacy" className="hover:underline">
                 Privacy
               </Link>
               <span className="px-2 text-[#9CA3AF]">•</span>
-              <Link href="/terms" className="hover:underline">
+              <Link href="/legal/terms" className="hover:underline">
                 Terms
               </Link>
               <span className="px-2 text-[#9CA3AF]">•</span>
-              <Link href="/accessibility" className="hover:underline">
+              <Link href="/legal/accessibility" className="hover:underline">
                 Accessibility
               </Link>
               <span className="px-2 text-[#9CA3AF]">•</span>
-              <Link href="/help-support-dashboard" className="hover:underline">
+              <Link href="/account/support" className="hover:underline">
                 Help
               </Link>
             </nav>

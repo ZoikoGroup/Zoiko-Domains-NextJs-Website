@@ -143,7 +143,7 @@ export default function TransferDomainStepsAndFaq() {
             <p className="mt-4 text-[14.5px] leading-[1.55] text-[#4A5B6B]">
               We can’t guarantee uninterrupted service.{" "}
               <Link
-                href="/transfer-guide#continuity"
+                href="/resources/guides/domain-transfer#continuity"
                 className="font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
               >
                 Read the continuity checklist
@@ -205,13 +205,13 @@ export default function TransferDomainStepsAndFaq() {
                 authorization code by email or chat.
               </p>
               <Link
-                href="/help-support-dashboard"
+                href="/account/support"
                 className="mt-1 inline-flex w-full items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[16px] font-extrabold text-[#0B2236] transition hover:brightness-105"
               >
                 Contact Support
               </Link>
               <Link
-                href="/transfer-guide#questions"
+                href="/resources/guides/domain-transfer#questions"
                 className="inline-flex items-center gap-2 py-2.5 text-[16px] font-bold text-[#3FD3C2] underline hover:text-white"
               >
                 <span>All Transfer FAQs</span>
@@ -265,7 +265,7 @@ export default function TransferDomainStepsAndFaq() {
                   Check transfer eligibility
                 </a>
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-2.5 text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   See transfer pricing

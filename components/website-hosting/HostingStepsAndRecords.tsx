@@ -254,7 +254,7 @@ export default function HostingStepsAndRecords() {
               </p>
 
               <Link
-                href="/dns-management"
+                href="/dns"
                 className="mt-2.5 inline-flex items-center gap-2 text-[15px] font-bold text-[#0A6662] transition hover:underline"
               >
                 <span>Manage DNS</span>

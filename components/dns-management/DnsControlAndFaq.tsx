@@ -111,7 +111,7 @@ export default function DnsControlAndFaq() {
 
             <p className="text-[15px] leading-[1.55] text-[#4A5B6B]">
               <Link
-                href="/domain-security"
+                href="/security"
                 className="font-bold text-[#0A6662] underline"
               >
                 Domain Security
@@ -193,7 +193,7 @@ export default function DnsControlAndFaq() {
 
                 <div className="space-y-1 pt-1">
                   <Link
-                    href="/contact-support"
+                    href="/contact"
                     className="flex items-center gap-2 py-2 text-[16px] font-bold text-[#3FD3C2] underline"
                   >
                     <span>Contact Support</span>
@@ -204,7 +204,7 @@ export default function DnsControlAndFaq() {
                     />
                   </Link>
                   <Link
-                    href="/help-support-dashboard"
+                    href="/account/support"
                     className="flex items-center gap-2 py-2 text-[16px] font-bold text-white underline"
                   >
                     <span>Help Center</span>
@@ -251,13 +251,13 @@ export default function DnsControlAndFaq() {
 
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/domain-workspace"
+                href="/account/domains"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-7 py-3.5 text-[17px] font-extrabold text-[#0B2236] transition hover:brightness-105"
               >
                 Manage DNS
               </Link>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-3 text-[16px] font-bold text-white transition hover:bg-white/10"
               >
                 Contact Support

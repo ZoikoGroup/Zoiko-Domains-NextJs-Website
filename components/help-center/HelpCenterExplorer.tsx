@@ -214,7 +214,7 @@ export default function HelpCenterExplorer() {
                 </p>
 
                 <Link
-                  href="/contact-support"
+                  href="/contact"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] pt-[11.1px] pb-[11.9px] font-sans text-[16px] leading-[24.8px] font-extrabold text-white"
                 >
                   Contact Support
@@ -223,7 +223,7 @@ export default function HelpCenterExplorer() {
                 <p className="font-sans text-[14px] leading-[21.7px] font-normal text-[#4A5B6B]">
                   Locked out?{" "}
                   <Link
-                    href="/domain-security"
+                    href="/security"
                     className="font-bold text-[#0A6662] underline underline-offset-2"
                   >
                     Recovery help

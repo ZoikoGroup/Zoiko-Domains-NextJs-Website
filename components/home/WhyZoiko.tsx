@@ -56,10 +56,10 @@ export default function WhyZoiko() {
           </Stagger>
 
           <Reveal delay={0.2} className="mt-9 flex flex-wrap gap-x-8 gap-y-3">
-            <ArrowLink href="/about-us" className="text-base">
+            <ArrowLink href="/about" className="text-base">
               About Zoiko Domains
             </ArrowLink>
-            <ArrowLink href="/explore-the-zoiko-ecosystem" className="text-base">
+            <ArrowLink href="/ecosystem" className="text-base">
               Explore the Zoiko ecosystem
             </ArrowLink>
           </Reveal>

@@ -14,10 +14,10 @@ import clsx from "clsx";
 const HELP_IMAGE: string | null = null;
 
 const actions = [
-  { icon: CircleHelp, label: "Help Center", href: "/help-center", primary: true },
-  { icon: MessageCircle, label: "Contact Support", href: "/contact-support" },
-  { icon: RefreshCw, label: "Renew a Domain", href: "/renew-a-domain" },
-  { icon: ArrowLeftRight, label: "Transfer a Domain", href: "/transfer-a-domain" },
+  { icon: CircleHelp, label: "Help Center", href: "/help", primary: true },
+  { icon: MessageCircle, label: "Contact Support", href: "/contact" },
+  { icon: RefreshCw, label: "Renew a Domain", href: "/domains/renew" },
+  { icon: ArrowLeftRight, label: "Transfer a Domain", href: "/domains/transfer" },
 ];
 
 export default function HelpCta() {

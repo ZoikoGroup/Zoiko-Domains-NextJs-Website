@@ -50,7 +50,7 @@ export default function PrivacyManageAndFaq() {
             <ManagePrivacyButton variant="cta" />
 
             <Link
-              href="/domain-security"
+              href="/security"
               className="inline-flex items-center gap-[8px] pt-[9.09px] pb-[9.91px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors hover:text-[#6ae3d5]"
             >
               <span>Domain Security</span>

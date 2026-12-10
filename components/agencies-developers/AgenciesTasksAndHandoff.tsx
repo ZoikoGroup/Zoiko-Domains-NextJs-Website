@@ -139,7 +139,7 @@ export default function AgenciesTasksAndHandoff() {
 
             <div className="mt-5">
               <Link
-                href="/registrant-rights"
+                href="/legal/registration"
                 className="inline-flex items-center gap-2 text-[15px] font-bold text-[#0A6662] underline underline-offset-4 transition hover:text-[#0B2236]"
               >
                 <span>Registrant Rights</span>

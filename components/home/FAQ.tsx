@@ -51,7 +51,7 @@ export default function FAQ() {
           <Eyebrow>FAQs</Eyebrow>
           <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl sm:leading-[1.08]">Domain questions, answered</h2>
           <p className="mt-4 max-w-md text-lg text-slate-600">Short, direct answers. Our Help Center covers registration, transfers, DNS and billing in depth.</p>
-          <ArrowLink href="/help-center" className="mt-7 text-base">
+          <ArrowLink href="/help" className="mt-7 text-base">
             Visit the Help Center
           </ArrowLink>
         </Reveal>

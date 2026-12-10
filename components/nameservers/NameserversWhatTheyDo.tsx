@@ -214,7 +214,7 @@ export default function NameserversWhatTheyDo() {
 
             <div className="mt-3.5">
               <Link
-                href="/dns-management"
+                href="/dns"
                 className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
               >
                 <span>Read DNS Management</span>

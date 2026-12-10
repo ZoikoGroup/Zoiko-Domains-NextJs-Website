@@ -79,7 +79,7 @@ export default function LookupFaq() {
             <p className="relative z-10 text-[16px] font-semibold text-white">
               Plain answers, reviewed sources.{" "}
               <Link
-                href="/help-center"
+                href="/help"
                 className="text-[#3FD3C2] underline underline-offset-4 transition-colors hover:text-[#6fe3d5]"
               >
                 Help Center

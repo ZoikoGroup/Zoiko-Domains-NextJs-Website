@@ -87,7 +87,7 @@ export default function HostingContinuityCostsFaq() {
               </p>
 
               <Link
-                href="/nameservers"
+                href="/dns/nameservers"
                 className="mt-3 inline-flex items-center gap-2 text-[15px] font-bold text-[#0A6662] transition hover:underline"
               >
                 <span>Read the nameservers guide</span>
@@ -154,7 +154,7 @@ export default function HostingContinuityCostsFaq() {
 
                   <div className="mt-5">
                     <Link
-                      href="/pricing"
+                      href="/domains/pricing"
                       className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-2.5 text-[14.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                     >
                       See domain pricing
@@ -384,7 +384,7 @@ export default function HostingContinuityCostsFaq() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img

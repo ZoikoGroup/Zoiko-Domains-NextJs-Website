@@ -41,19 +41,19 @@ export default function LookupCta() {
 
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/help-center"
+                href="/help"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-[11.5px] text-[16px] leading-[24.8px] font-extrabold text-[#0B2236] transition hover:bg-[#5ae0d0]"
               >
                 Help Center
               </Link>
               <Link
-                href="/registration-data-requests"
+                href="/legal/registration-data"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-[10.5px] text-[16px] leading-[24.8px] font-bold text-white transition hover:bg-white/10"
               >
                 Registration data requests
               </Link>
               <Link
-                href="/report-abuse"
+                href="/abuse"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-[10.5px] text-[16px] leading-[24.8px] font-bold text-white transition hover:bg-white/10"
               >
                 Report abuse

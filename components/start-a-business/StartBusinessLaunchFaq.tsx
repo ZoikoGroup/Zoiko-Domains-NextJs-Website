@@ -61,7 +61,7 @@ export default function StartBusinessLaunchFaq() {
 
                 <div className="mt-5">
                   <Link
-                    href="/domain-search"
+                    href="/domains/search"
                     className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     <img
@@ -101,14 +101,14 @@ export default function StartBusinessLaunchFaq() {
 
                 <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
                   <Link
-                    href="/transfer-a-domain"
+                    href="/domains/transfer"
                     className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     Transfer a domain
                   </Link>
 
                   <Link
-                    href="/transfer-guide"
+                    href="/resources/guides/domain-transfer"
                     className="inline-flex items-center gap-2 text-[15px] font-bold text-[#3FD3C2] transition hover:underline"
                   >
                     <span>Read the transfer guide</span>
@@ -378,7 +378,7 @@ export default function StartBusinessLaunchFaq() {
           <p className="mt-6 text-[16px] text-[#33475A]">
             More questions? Visit the{" "}
             <Link
-              href="/help-center"
+              href="/help"
               className="font-bold text-[#0A6662] underline underline-offset-4 transition hover:text-[#0B2236]"
             >
               Help Center
@@ -417,7 +417,7 @@ export default function StartBusinessLaunchFaq() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img
@@ -429,7 +429,7 @@ export default function StartBusinessLaunchFaq() {
                 </Link>
 
                 <Link
-                  href="/help-center"
+                  href="/help"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-3 text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Help Center

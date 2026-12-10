@@ -502,7 +502,7 @@ export default function WebsitesEmailDashboard() {
                       </div>
 
                       <Link
-                        href="/connect-to-a-website"
+                        href="/ecosystem/third-party-services"
                         className="inline-flex shrink-0 items-center justify-center gap-2 rounded-[12px] border border-[#C9CEC1] bg-white px-4 py-2.5 text-[14.5px] font-bold text-[#252820] transition hover:border-[#252820]"
                       >
                         View Guide
@@ -537,7 +537,7 @@ export default function WebsitesEmailDashboard() {
                     </div>
                     <div className="flex flex-wrap gap-3">
                       <Link
-                        href="/connect-to-business-email"
+                        href="/features/email-forwarding"
                         className="inline-flex items-center gap-2 rounded-[12px] bg-[#D8EC36] px-4 py-2.5 text-[14.5px] font-bold text-[#252820] hover:bg-[#e1f254]"
                       >
                         Set up Zoiko Mail
@@ -784,7 +784,7 @@ export default function WebsitesEmailDashboard() {
                 <p className="text-[13px] leading-[19.5px] text-[#5B6053]">
                   Need DNS changes beyond these connections?{" "}
                   <Link
-                    href="/dns-management"
+                    href="/dns"
                     className="font-bold text-[#252820] underline underline-offset-2"
                   >
                     Open DNS & Security
@@ -810,7 +810,7 @@ export default function WebsitesEmailDashboard() {
             </p>
             <p>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="font-semibold text-[#252820] underline underline-offset-2"
               >
                 Contact support

@@ -132,7 +132,7 @@ export default function ManageProtect() {
             </p>
           </Reveal>
           <Reveal delay={0.1} className="lg:pb-6">
-            <ArrowLink href="/domain-security" tone="dark" className="text-base">
+            <ArrowLink href="/security" tone="dark" className="text-base">
               How we protect domains
             </ArrowLink>
           </Reveal>
@@ -171,7 +171,7 @@ export default function ManageProtect() {
               </div>
             </div>
             <Link
-              href="/domain-security"
+              href="/security"
               className="shrink-0 self-start rounded-lg border border-white/80 px-5 py-3 text-base font-semibold text-white transition hover:bg-white hover:text-ink-900 lg:self-center"
             >
               Learn about Domain Protection

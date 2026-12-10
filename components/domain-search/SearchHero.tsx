@@ -121,15 +121,15 @@ export default function SearchHero({ value, onChange, onSubmit, error, inputRef 
           </motion.form>
 
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-sm">
-            <Link href="/pricing" className="font-semibold text-white hover:text-brand-300">
+            <Link href="/domains/pricing" className="font-semibold text-white hover:text-brand-300">
               See domain pricing
             </Link>
-            <Link href="/all-extensions" className="font-semibold text-white hover:text-brand-300">
+            <Link href="/domains/extensions" className="font-semibold text-white hover:text-brand-300">
               View all domain extensions
             </Link>
             <span className="text-slate-300">
               Already have a domain?{" "}
-              <Link href="/transfer-a-domain" className="font-semibold text-white hover:text-brand-300">
+              <Link href="/domains/transfer" className="font-semibold text-white hover:text-brand-300">
                 Transfer a domain
               </Link>
             </span>
@@ -164,7 +164,7 @@ export default function SearchHero({ value, onChange, onSubmit, error, inputRef 
               </motion.li>
             ))}
           </ul>
-          <Link href="/pricing" className="group mt-5 hidden items-center gap-1.5 text-xs font-semibold text-brand-300 sm:inline-flex">
+          <Link href="/domains/pricing" className="group mt-5 hidden items-center gap-1.5 text-xs font-semibold text-brand-300 sm:inline-flex">
             How pricing works <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
           </Link>
         </motion.aside>

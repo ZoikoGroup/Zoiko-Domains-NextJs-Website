@@ -10,22 +10,22 @@ const exploreLinks = [
   {
     title: "Domain Search",
     description: "Check one name in detail.",
-    href: "/domain-search",
+    href: "/domains/search",
   },
   {
     title: "All Extensions",
     description: "Compare purposes and rules.",
-    href: "/all-extensions",
+    href: "/domains/extensions",
   },
   {
     title: "Domain Pricing",
     description: "Registration, renewal and transfer.",
-    href: "/pricing",
+    href: "/domains/pricing",
   },
   {
     title: "Help Center",
     description: "Answers and support.",
-    href: "/help-center",
+    href: "/help",
   },
 ];
 

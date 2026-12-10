@@ -115,13 +115,13 @@ export default function NamingGuidance() {
 
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
-              href="/all-extensions"
+              href="/domains/extensions"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[22px] py-3 text-[16px] font-extrabold text-white transition hover:bg-[#086764]"
             >
               Compare domain extensions
             </Link>
             <Link
-              href="/pricing"
+              href="/domains/pricing"
               className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-[22px] py-3 text-[16px] font-bold text-[#0B2236] transition hover:border-[#0B2236]"
             >
               View domain pricing

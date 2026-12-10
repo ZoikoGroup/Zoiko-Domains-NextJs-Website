@@ -17,11 +17,11 @@ const values = [
 ];
 
 const commitmentLinks = [
-  { label: "Explore domain pricing", href: "/pricing" },
-  { label: "Learn about domain security", href: "/domain-security" },
+  { label: "Explore domain pricing", href: "/domains/pricing" },
+  { label: "Learn about domain security", href: "/security" },
   { label: "Visit the Trust Center", href: "/trust-center" },
-  { label: "Read our Privacy Policy", href: "/privacy-policy" },
-  { label: "Report Abuse", href: "/report-abuse" },
+  { label: "Read our Privacy Policy", href: "/legal/privacy" },
+  { label: "Report Abuse", href: "/abuse" },
 ];
 
 export default function Values() {

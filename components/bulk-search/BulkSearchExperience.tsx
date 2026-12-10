@@ -561,7 +561,7 @@ export default function BulkSearchExperience() {
 
               <div className="flex flex-col gap-1 px-1.5">
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="group inline-flex items-center gap-2 py-1.5 text-[16px] leading-[24.8px] font-bold text-[#BFEDE6] underline underline-offset-4 transition-colors hover:text-white"
                 >
                   See domain pricing
@@ -574,7 +574,7 @@ export default function BulkSearchExperience() {
                   />
                 </Link>
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="group inline-flex items-center gap-2 py-1.5 text-[16px] leading-[24.8px] font-bold text-[#BFEDE6] underline underline-offset-4 transition-colors hover:text-white"
                 >
                   Search a single domain

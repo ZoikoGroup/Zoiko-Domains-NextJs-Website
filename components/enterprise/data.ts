@@ -84,7 +84,7 @@ export const GOAL_CARDS: GoalCard[] = [
     title: "Establish new domains",
     description: "Search names and review registration and renewal prices.",
     linkLabel: "Search domains",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/enterprise/goal-wheat-field.webp",
     imageAlt: "A wide field of green wheat",
   },
@@ -94,7 +94,7 @@ export const GOAL_CARDS: GoalCard[] = [
     title: "Transfer existing domains",
     description: "Check eligibility and bring domains you control.",
     linkLabel: "Transfer domains",
-    href: "/transfer-a-domain",
+    href: "/domains/transfer",
     image: "/enterprise/goal-horses-grassland.webp",
     imageAlt: "Two horses walking across open grassland",
   },
@@ -104,7 +104,7 @@ export const GOAL_CARDS: GoalCard[] = [
     title: "Manage existing domains",
     description: "Sign in to the domains you are authorized to manage.",
     linkLabel: "My Domains",
-    href: "/my-domains",
+    href: "/account/domains",
     image: "/enterprise/goal-sheep-heather.webp",
     imageAlt: "A flock of sheep grazing on heather",
   },
@@ -117,7 +117,7 @@ export const LIFECYCLE_CARDS: LifecycleCard[] = [
     description:
       "Secure new names once availability and terms are confirmed.",
     linkLabel: "Search domains",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/enterprise/lifecycle-register-fir.webp",
     imageAlt: "Fresh green fir branches",
   },
@@ -127,7 +127,7 @@ export const LIFECYCLE_CARDS: LifecycleCard[] = [
     description:
       "Move eligible domains you control, after checking locks and extension rules.",
     linkLabel: "Transfer guide",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     image: "/enterprise/lifecycle-transfer-swan.webp",
     imageAlt: "A swan spreading its wings on dark water",
   },
@@ -137,7 +137,7 @@ export const LIFECYCLE_CARDS: LifecycleCard[] = [
     description:
       "Keep names active by reviewing terms and renewal responsibility each cycle.",
     linkLabel: "Renew a domain",
-    href: "/renew-a-domain",
+    href: "/domains/renew",
     image: "/enterprise/lifecycle-renew-leaves.webp",
     imageAlt: "Fallen autumn leaves on dark ground",
   },
@@ -147,7 +147,7 @@ export const LIFECYCLE_CARDS: LifecycleCard[] = [
     description:
       "Point domains to the website, email and DNS services you choose.",
     linkLabel: "DNS Management",
-    href: "/dns-management",
+    href: "/dns",
     image: "/enterprise/lifecycle-connect-bee.webp",
     imageAlt: "A bee collecting pollen from pink blossoms",
   },
@@ -180,25 +180,25 @@ export const PROTECTION_OPTIONS: ProtectionOption[] = [
   {
     title: "Account security",
     description: "Sign-in methods, recovery and sessions.",
-    href: "/account-security",
+    href: "/security/account-protection",
     icon: "/enterprise/icons/icon-prot-account.svg",
   },
   {
     title: "Transfer locks",
     description: "Domain security controls and their limits.",
-    href: "/domain-security",
+    href: "/security",
     icon: "/enterprise/icons/icon-prot-locks.svg",
   },
   {
     title: "DNSSEC",
     description: "Signed DNS where supported.",
-    href: "/dnssec",
+    href: "/dns/dnssec",
     icon: "/enterprise/icons/icon-prot-dnssec.svg",
   },
   {
     title: "Domain privacy",
     description: "What registration data may be public.",
-    href: "/domain-privacy",
+    href: "/security/domain-privacy",
     icon: "/enterprise/icons/icon-prot-privacy.svg",
   },
 ];
@@ -209,7 +209,7 @@ export const CONNECTION_CARDS: ConnectionCard[] = [
     description:
       "Connect domains to the providers you already use, subject to their technical requirements.",
     linkLabel: "DNS Management",
-    href: "/dns-management",
+    href: "/dns",
     icon: "/enterprise/icons/icon-conn-providers.svg",
   },
   {
@@ -217,7 +217,7 @@ export const CONNECTION_CARDS: ConnectionCard[] = [
     description:
       "Use your organization’s domain with the email provider you choose.",
     linkLabel: "Business Email",
-    href: "/business-email",
+    href: "/ecosystem/zoiko-mail",
     icon: "/enterprise/icons/icon-conn-email.svg",
   },
   {
@@ -250,14 +250,14 @@ export const PROCUREMENT_CARDS: ProcurementCard[] = [
       "Registration, renewal and transfer prices by extension and term.",
     icon: "/enterprise/icons/icon-proc-costs.svg",
     linkLabel: "Domain Pricing",
-    href: "/pricing",
+    href: "/domains/pricing",
   },
   {
     title: "Eligibility",
     description: "Extension rules and requirements can differ by market.",
     icon: "/enterprise/icons/icon-proc-eligibility.svg",
     linkLabel: "All Extensions",
-    href: "/pricing",
+    href: "/domains/pricing",
   },
 ];
 
@@ -299,13 +299,13 @@ export const SUPPORT_LINKS = [
   {
     title: "My Domains",
     description: "Sign in to the domains you manage.",
-    href: "/my-domains",
+    href: "/account/domains",
     icon: "/enterprise/icons/icon-supp-domains.svg",
   },
   {
     title: "Contact Support",
     description: "Account, renewal and domain issues.",
-    href: "/contact-support",
+    href: "/contact",
     icon: "/enterprise/icons/icon-supp-contact.svg",
   },
 ];

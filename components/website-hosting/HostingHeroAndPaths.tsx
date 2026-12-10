@@ -41,7 +41,7 @@ export default function HostingHeroAndPaths() {
 
               <div className="mt-7 flex flex-wrap items-center gap-3.5">
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#0A7C78] px-[26px] py-[13.5px] text-[16.5px] font-extrabold text-white transition hover:bg-[#0A6662]"
                 >
                   <img
@@ -68,7 +68,7 @@ export default function HostingHeroAndPaths() {
               <p className="mt-5 text-[15px] text-[#4A5B6B]">
                 You don’t need to buy hosting to register a domain.{" "}
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="font-bold text-[#0A6662] underline underline-offset-4 transition hover:text-[#0B2236]"
                 >
                   See domain pricing
@@ -256,7 +256,7 @@ export default function HostingHeroAndPaths() {
                   type.
                 </p>
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="mt-4 inline-flex items-center gap-2 text-[15px] font-bold text-[#3FD3C2] transition hover:underline"
                 >
                   <span>Domain pricing</span>
@@ -366,7 +366,7 @@ export default function HostingHeroAndPaths() {
 
                 <div className="mt-6">
                   <Link
-                    href="/domain-search"
+                    href="/domains/search"
                     className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
                   >
                     <img

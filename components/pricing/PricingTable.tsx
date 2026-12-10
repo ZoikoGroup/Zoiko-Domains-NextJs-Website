@@ -101,7 +101,7 @@ export default function PricingTable() {
                   </div>
                   <p className="mt-1 text-xs text-slate-400">Renews at ${r.renew.toFixed(2)}/yr</p>
                   <Link
-                    href={mode === "transfer" ? "/transfer-a-domain" : "/domain-search"}
+                    href={mode === "transfer" ? "/domains/transfer" : "/domains/search"}
                     className="mt-5 block rounded-xl border border-slate-200 py-2.5 text-center text-sm font-semibold text-slate-900 transition group-hover:border-ink-900 group-hover:bg-ink-900 group-hover:text-white"
                   >
                     {modes.find((m) => m.id === mode)?.label} {r.tld}

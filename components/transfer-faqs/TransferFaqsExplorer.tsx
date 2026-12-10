@@ -182,7 +182,7 @@ export default function TransferFaqsExplorer() {
 
               <div className="mt-[22px] flex flex-wrap items-center gap-x-[26px] gap-y-[6px] pt-[4px]">
                 <Link
-                  href="/transfer-a-domain"
+                  href="/domains/transfer"
                   className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors duration-150 hover:text-[#6fe3d5]"
                 >
                   <span>Check transfer eligibility</span>
@@ -196,7 +196,7 @@ export default function TransferFaqsExplorer() {
                 </Link>
 
                 <Link
-                  href="/transfer-guide"
+                  href="/resources/guides/domain-transfer"
                   className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-white underline underline-offset-4 transition-colors duration-150 hover:text-[#BFEDE6]"
                 >
                   <span>Read the transfer guide</span>

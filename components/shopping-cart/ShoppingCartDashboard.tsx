@@ -293,7 +293,7 @@ export default function ShoppingCartDashboard() {
                       </p>
                       <div className="mt-4 flex flex-wrap justify-center gap-3">
                         <Link
-                          href="/find-domain-dashboard"
+                          href="/account"
                           className="rounded-[12px] bg-[#D8EC36] px-5 py-2.5 text-[14px] font-bold text-[#252820]"
                         >
                           Find a Domain
@@ -348,7 +348,7 @@ export default function ShoppingCartDashboard() {
                   </p>
                   <div className="mt-3.5">
                     <Link
-                      href="/websites-email-dashboard"
+                      href="/account/connections"
                       className="inline-flex h-[42px] items-center justify-center rounded-[12px] border border-[#C9CEC1] bg-white px-4 text-[14px] font-bold text-[#252820] transition hover:bg-[#F7F8F3]"
                     >
                       Connect a Website or Email
@@ -445,7 +445,7 @@ export default function ShoppingCartDashboard() {
 
                 <div className="mt-3 space-y-2 border-t border-[#EEF0E9] pt-3">
                   <Link
-                    href="/find-domain-dashboard"
+                    href="/account"
                     className="inline-block text-[15px] font-bold text-[#252820] underline"
                   >
                     Continue Searching
@@ -453,7 +453,7 @@ export default function ShoppingCartDashboard() {
                   <p className="text-[14px] text-[#252820]">
                     Need help?{" "}
                     <Link
-                      href="/contact-support"
+                      href="/contact"
                       className="font-bold text-[#252820] underline"
                     >
                       Contact Support

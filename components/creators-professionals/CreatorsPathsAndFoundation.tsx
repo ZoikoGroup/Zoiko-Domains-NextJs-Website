@@ -312,7 +312,7 @@ export default function CreatorsPathsAndFoundation() {
 
                 <div className="mt-4">
                   <Link
-                    href="/pricing"
+                    href="/domains/pricing"
                     className="inline-flex items-center gap-2 text-[15px] font-bold text-[#3FD3C2] transition hover:underline"
                   >
                     <span>Compare domain extensions</span>

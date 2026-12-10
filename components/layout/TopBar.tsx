@@ -144,17 +144,17 @@ export default function TopBar() {
       <div className="container-x flex h-10 items-center justify-between">
         <EcosystemMenu />
         <div className="flex items-center divide-x divide-white/10 text-[13px]">
-          <Link href="/help-center" className="px-4 text-slate-200 transition hover:text-white">
+          <Link href="/help" className="px-4 text-slate-200 transition hover:text-white">
             Help Center
           </Link>
-          <Link href="/service-status" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
+          <Link href="/status" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-ring" />
             Service Status
           </Link>
           <div className="px-3">
             <RegionMenu />
           </div>
-          <Link href="/sign-in" className="flex items-center gap-1.5 pl-4 font-semibold text-white transition hover:text-brand-300">
+          <Link href="/login" className="flex items-center gap-1.5 pl-4 font-semibold text-white transition hover:text-brand-300">
             <User className="h-4 w-4" />
             Sign in
           </Link>

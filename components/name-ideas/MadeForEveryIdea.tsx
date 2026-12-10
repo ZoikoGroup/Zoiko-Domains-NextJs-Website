@@ -58,7 +58,7 @@ export default function MadeForEveryIdea() {
           </motion.div>
 
           <Link
-            href="/domain-search"
+            href="/domains/search"
             className="group inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A7C78] underline underline-offset-4 transition-colors hover:text-[#08625f]"
           >
             Already have a name? Search it

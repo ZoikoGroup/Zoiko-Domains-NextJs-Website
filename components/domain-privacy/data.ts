@@ -270,18 +270,18 @@ export const DOMAIN_PRIVACY_FAQS: readonly PrivacyFaqItem[] = [
 ];
 
 export const POLICY_SUPPORT_LINKS = [
-  { label: "Privacy Policy", href: "/privacy-policy" },
-  { label: "Registrant Rights", href: "/registrant-rights" },
-  { label: "Registration Data Requests", href: "/registration-data-requests" },
-  { label: "Contact Support", href: "/help-support-dashboard" },
-  { label: "Report Abuse", href: "/report-abuse" },
+  { label: "Privacy Policy", href: "/legal/privacy" },
+  { label: "Registrant Rights", href: "/legal/registration" },
+  { label: "Registration Data Requests", href: "/legal/registration-data" },
+  { label: "Contact Support", href: "/account/support" },
+  { label: "Report Abuse", href: "/abuse" },
 ] as const;
 
 export const KEEP_EXPLORING_CARDS = [
   {
     title: "Domain Security",
     description: "Locks, account protection and help.",
-    href: "/domain-security",
+    href: "/security",
     image: "/domain-privacy/explore-security.webp",
     imageAlt: "Bare trees silhouetted against a sunset",
     arrow: "/domain-privacy/icons/explore-arrow-1.svg",
@@ -289,7 +289,7 @@ export const KEEP_EXPLORING_CARDS = [
   {
     title: "Domain Lookup",
     description: "See what a public record shows.",
-    href: "/lookup",
+    href: "/domains/lookup",
     image: "/domain-privacy/explore-lookup.webp",
     imageAlt: "A campervan under a starry sky",
     arrow: "/domain-privacy/icons/explore-arrow-2.svg",
@@ -297,7 +297,7 @@ export const KEEP_EXPLORING_CARDS = [
   {
     title: "Find your domain",
     description: "Search and register a new name.",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/domain-privacy/explore-search.webp",
     imageAlt: "Waves washing over dark coastal rocks",
     arrow: "/domain-privacy/icons/explore-arrow-3.svg",

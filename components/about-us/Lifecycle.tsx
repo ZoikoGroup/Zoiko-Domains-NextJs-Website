@@ -113,10 +113,10 @@ export default function Lifecycle() {
           </ol>
 
           <Reveal delay={0.1} className="mt-9 flex flex-wrap gap-x-6 gap-y-3">
-            <ArrowLink href="/pricing" className="text-base">
+            <ArrowLink href="/domains/pricing" className="text-base">
               Explore domain pricing
             </ArrowLink>
-            <ArrowLink href="/domain-security" className="text-base">
+            <ArrowLink href="/security" className="text-base">
               Learn about domain security
             </ArrowLink>
           </Reveal>

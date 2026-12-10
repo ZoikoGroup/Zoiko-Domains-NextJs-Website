@@ -33,7 +33,7 @@ export default function TransferQuoteCta() {
 
             <div className="mt-[20px]">
               <Link
-                href="/transfer-a-domain"
+                href="/domains/transfer"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-[20px] py-[11.5px] font-sans text-[16px] leading-[24.8px] font-extrabold text-[#0B2236] transition-colors duration-150 hover:bg-[#5ae0d0]"
               >
                 Check transfer eligibility
@@ -47,7 +47,7 @@ export default function TransferQuoteCta() {
             </p>
 
             <Link
-              href="/track-a-transfer"
+              href="/account/transfers"
               className="group flex items-center justify-between gap-2 border-b border-white/14 py-[11.5px]"
             >
               <span className="font-sans text-[16px] leading-[24.8px] font-bold text-white underline underline-offset-4">
@@ -68,7 +68,7 @@ export default function TransferQuoteCta() {
             </Link>
 
             <Link
-              href="/transfer-guide"
+              href="/resources/guides/domain-transfer"
               className="group flex items-center justify-between gap-2 border-b border-white/14 py-[11.5px]"
             >
               <span className="font-sans text-[16px] leading-[24.8px] font-bold text-white underline underline-offset-4">
@@ -84,7 +84,7 @@ export default function TransferQuoteCta() {
             </Link>
 
             <Link
-              href="/transfer-faqs"
+              href="/help/categories/transfers"
               className="group flex items-center justify-between gap-2 py-[11.5px]"
             >
               <span className="font-sans text-[16px] leading-[24.8px] font-bold text-white underline underline-offset-4">

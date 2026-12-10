@@ -68,7 +68,7 @@ export default function InternationalOutlook() {
                   Contact Us
                 </Link>
                 <Link
-                  href="/help-center"
+                  href="/help"
                   className="rounded-lg border border-ink-900 px-5 py-3.5 text-base font-semibold text-slate-900 transition hover:-translate-y-0.5 hover:bg-ink-900 hover:text-white"
                 >
                   Help Center

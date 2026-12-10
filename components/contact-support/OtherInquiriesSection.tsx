@@ -116,7 +116,7 @@ export default function OtherInquiriesSection() {
                 <br className="hidden xl:inline" /> listed here where
                 available. Learn more{" "}
                 <Link
-                  href="/about-us"
+                  href="/about"
                   className="font-bold text-[#0A6662] underline underline-offset-4 transition-colors hover:text-[#0A7C78]"
                 >
                   about

@@ -174,7 +174,7 @@ export default function HelpSupportDashboard() {
               </div>
 
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="inline-flex h-[52px] items-center gap-2.5 rounded-[12px] bg-[#D8EC36] px-[22px] text-[17px] font-bold text-[#252820] transition hover:brightness-95"
               >
                 <img
@@ -439,7 +439,7 @@ export default function HelpSupportDashboard() {
                       new request anytime.
                     </p>
                     <Link
-                      href="/contact-support"
+                      href="/contact"
                       className="mt-4 inline-flex items-center gap-2 rounded-[12px] bg-[#D8EC36] px-4 py-2.5 text-[14px] font-bold text-[#252820]"
                     >
                       Contact Support

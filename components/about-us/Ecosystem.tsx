@@ -84,7 +84,7 @@ export default function Ecosystem() {
               Our approach is to make these services work together where supported, <strong className="font-semibold text-brand-400">without requiring customers to purchase all three</strong>. Each service
               has its own offering, terms and availability. Connections should be deliberate, understandable and under the customer&apos;s control.
             </p>
-            <ArrowLink href="/explore-the-zoiko-ecosystem" tone="dark" className="mt-7 text-base">
+            <ArrowLink href="/ecosystem" tone="dark" className="mt-7 text-base">
               Explore the Zoiko Ecosystem
             </ArrowLink>
           </Reveal>

@@ -33,7 +33,7 @@ export default function PriceSidebar() {
             </li>
           ))}
         </ul>
-        <Link href="/pricing" className="group relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300 hover:text-brand-200">
+        <Link href="/domains/pricing" className="group relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300 hover:text-brand-200">
           See domain pricing <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </Link>
       </motion.div>
@@ -45,10 +45,10 @@ export default function PriceSidebar() {
         <h2 className="mt-4 text-lg font-bold">Already own this name?</h2>
         <p className="mt-1.5 text-sm text-slate-600">Move it here with the transfer journey, or renew a domain you already manage.</p>
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-          <Link href="/transfer-a-domain" className="text-brand-700 underline decoration-brand-700/40 underline-offset-4 hover:text-brand-600">
+          <Link href="/domains/transfer" className="text-brand-700 underline decoration-brand-700/40 underline-offset-4 hover:text-brand-600">
             Transfer a domain
           </Link>
-          <Link href="/renew-a-domain" className="text-brand-700 underline decoration-brand-700/40 underline-offset-4 hover:text-brand-600">
+          <Link href="/domains/renew" className="text-brand-700 underline decoration-brand-700/40 underline-offset-4 hover:text-brand-600">
             Renew a domain
           </Link>
         </div>

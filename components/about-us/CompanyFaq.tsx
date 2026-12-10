@@ -88,7 +88,7 @@ export default function CompanyFaq() {
 
         <p className="mt-10 text-center text-base text-slate-600">
           More questions?{" "}
-          <Link href="/help-center" className="font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-600">
+          <Link href="/help" className="font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-600">
             Visit the Help Center
           </Link>
         </p>

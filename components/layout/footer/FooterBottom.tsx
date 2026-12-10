@@ -30,7 +30,7 @@ export default function FooterBottom() {
         <div className="flex flex-col gap-2 border-t border-white/10 pt-5 pb-28 text-sm text-slate-300 sm:flex-row sm:items-center sm:gap-4 sm:pb-24">
           <p>© {new Date().getFullYear()} Zoiko Tech Inc. All rights reserved.</p>
           <span aria-hidden className="hidden sm:inline">•</span>
-          <Link href="/registrar-disclosures" className="transition-colors hover:text-brand-300">
+          <Link href="/legal/registrar-and-registry-terms" className="transition-colors hover:text-brand-300">
             Market-specific operator and sponsoring registrar disclosures
           </Link>
         </div>

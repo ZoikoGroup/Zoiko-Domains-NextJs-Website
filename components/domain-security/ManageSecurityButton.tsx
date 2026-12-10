@@ -117,13 +117,13 @@ export default function ManageSecurityButton({
 
             <div className="mt-5 flex flex-wrap gap-3">
               <Link
-                href="/sign-in"
+                href="/login"
                 className="inline-flex flex-1 items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 font-sans text-[15px] font-extrabold text-white transition-colors hover:bg-[#086764]"
               >
                 Sign in to continue
               </Link>
               <Link
-                href="/domain-workspace"
+                href="/account/domains"
                 className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-4 py-3 font-sans text-[15px] font-bold text-[#0B2236] hover:bg-[#F7FAFB]"
               >
                 Workspace preview

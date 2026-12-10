@@ -194,7 +194,7 @@ export default function NameserversPrepareAndChange() {
 
             <div className="mt-6">
               <Link
-                href="/domain-workspace"
+                href="/account/domains"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-7 py-3.5 text-[17px] font-extrabold text-white transition hover:bg-[#0A6662]"
               >
                 Manage nameservers

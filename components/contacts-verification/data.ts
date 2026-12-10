@@ -132,13 +132,13 @@ export const COLLAPSED_DOMAIN_GROUPS: SidebarNavGroup[] = [
     id: "renewals",
     label: "Renewals & Recovery",
     icon: "/contacts-verification/icons/icon-sidebar-renewals.svg",
-    children: [{ label: "Renew a Domain", href: "/renew-a-domain" }],
+    children: [{ label: "Renew a Domain", href: "/domains/renew" }],
   },
   {
     id: "transfers",
     label: "Transfers",
     icon: "/contacts-verification/icons/icon-sidebar-transfers.svg",
-    children: [{ label: "Transfer a Domain", href: "/transfer-a-domain" }],
+    children: [{ label: "Transfer a Domain", href: "/domains/transfer" }],
   },
   {
     id: "dns-security",
@@ -146,7 +146,7 @@ export const COLLAPSED_DOMAIN_GROUPS: SidebarNavGroup[] = [
     icon: "/contacts-verification/icons/icon-sidebar-dns.svg",
     children: [
       { label: "Manage DNS Records", href: "/manage-dns-records" },
-      { label: "WHOIS Lookup", href: "/lookup" },
+      { label: "WHOIS Lookup", href: "/domains/lookup" },
     ],
   },
   {
@@ -154,7 +154,7 @@ export const COLLAPSED_DOMAIN_GROUPS: SidebarNavGroup[] = [
     label: "Websites & Email",
     icon: "/contacts-verification/icons/icon-sidebar-websites.svg",
     children: [
-      { label: "Websites & Email", href: "/websites-email-dashboard" },
+      { label: "Websites & Email", href: "/account/connections" },
     ],
   },
 ];

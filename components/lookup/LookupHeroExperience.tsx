@@ -193,7 +193,7 @@ export default function LookupHeroExperience() {
                   <p className="text-[14.5px] leading-[22.48px] text-[#C3D2DE]">
                     Enter one domain name. Do not enter personal information.{" "}
                     <Link
-                      href="/privacy-policy"
+                      href="/legal/privacy"
                       className="font-semibold text-[#BFEDE6] underline underline-offset-2 transition-colors hover:text-white"
                     >
                       Privacy Policy
@@ -503,7 +503,7 @@ export default function LookupHeroExperience() {
                 )}
                 {outcome.kind === "no_record" && (
                   <Link
-                    href={`/domain-search?q=${encodeURIComponent(outcome.domain)}`}
+                    href={`/domains/search?q=${encodeURIComponent(outcome.domain)}`}
                     className="rounded-[12px] bg-[#0A7C78] px-4 py-2.5 text-[14.5px] font-extrabold text-white transition hover:bg-[#086764]"
                   >
                     Check availability in Domain Search

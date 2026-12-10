@@ -38,7 +38,7 @@ export default function TransferGuideSidebar() {
             Track it instead of starting again.
           </p>
           <Link
-            href="/track-transfer"
+            href="/account/transfers"
             className="mt-2.5 inline-flex items-center gap-2 rounded-[10px] px-1 py-2 text-[15px] font-bold text-[#3FD3C2] hover:underline"
           >
             <span>Track a Transfer</span>

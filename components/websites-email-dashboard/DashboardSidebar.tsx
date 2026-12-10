@@ -29,8 +29,8 @@ const MANAGEMENT_GROUPS: NavGroupItem[] = [
     label: "My Domains",
     icon: "/websites-email-dashboard/icons/icon-sidebar-domains.svg",
     sublinks: [
-      { label: "All Domains", href: "/my-domains" },
-      { label: "Domain Lookup", href: "/lookup" },
+      { label: "All Domains", href: "/account/domains" },
+      { label: "Domain Lookup", href: "/domains/lookup" },
     ],
   },
   {
@@ -38,8 +38,8 @@ const MANAGEMENT_GROUPS: NavGroupItem[] = [
     label: "Renewals & Recovery",
     icon: "/websites-email-dashboard/icons/icon-sidebar-renewals.svg",
     sublinks: [
-      { label: "Renew a Domain", href: "/renew-a-domain" },
-      { label: "Expiration & Recovery", href: "/renewal-and-expiry" },
+      { label: "Renew a Domain", href: "/domains/renew" },
+      { label: "Expiration & Recovery", href: "/legal/renewals" },
     ],
   },
   {
@@ -47,8 +47,8 @@ const MANAGEMENT_GROUPS: NavGroupItem[] = [
     label: "Transfers",
     icon: "/websites-email-dashboard/icons/icon-sidebar-transfers.svg",
     sublinks: [
-      { label: "Transfer a Domain", href: "/transfer-a-domain" },
-      { label: "Track a Transfer", href: "/track-a-transfer" },
+      { label: "Transfer a Domain", href: "/domains/transfer" },
+      { label: "Track a Transfer", href: "/account/transfers" },
     ],
   },
   {
@@ -56,8 +56,8 @@ const MANAGEMENT_GROUPS: NavGroupItem[] = [
     label: "DNS & Security",
     icon: "/websites-email-dashboard/icons/icon-sidebar-dns.svg",
     sublinks: [
-      { label: "DNS Management", href: "/dns-management" },
-      { label: "DNSSEC", href: "/dnssec" },
+      { label: "DNS Management", href: "/dns" },
+      { label: "DNSSEC", href: "/dns/dnssec" },
     ],
   },
 ];
@@ -106,7 +106,7 @@ export default function DashboardSidebar({
 
           {/* Find a Domain CTA */}
           <Link
-            href="/domain-search"
+            href="/domains/search"
             className={`mb-1.5 flex items-center justify-center gap-2 rounded-[12px] bg-[#D8EC36] py-[12.3px] font-bold text-[#252820] transition hover:bg-[#e1f254] ${
               isRail ? "px-2" : "px-4"
             }`}
@@ -132,7 +132,7 @@ export default function DashboardSidebar({
             </p>
           )}
           <Link
-            href="/account-overview"
+            href="/account"
             className="flex items-center gap-3 rounded-[12px] px-3 py-[10.75px] text-[15px] leading-[22.5px] font-medium text-[#F1F3EB] transition hover:bg-white/6"
           >
             <Image
@@ -273,7 +273,7 @@ export default function DashboardSidebar({
             </p>
           )}
           <Link
-            href="/orders"
+            href="/account/orders"
             className="flex items-center gap-3 rounded-[12px] px-3 py-[10.75px] text-[15px] leading-[22.5px] font-medium text-[#F1F3EB] transition hover:bg-white/6"
           >
             <Image
@@ -306,7 +306,7 @@ export default function DashboardSidebar({
             </p>
           )}
           <Link
-            href="/help-center"
+            href="/help"
             className="flex items-center gap-3 rounded-[12px] px-3 py-[10.75px] text-[15px] leading-[22.5px] font-medium text-[#F1F3EB] transition hover:bg-white/6"
           >
             <Image
@@ -330,7 +330,7 @@ export default function DashboardSidebar({
             )}
           </Link>
           <Link
-            href="/service-status"
+            href="/status"
             className="flex items-center gap-3 rounded-[12px] px-3 py-[10.75px] text-[15px] leading-[22.5px] font-medium text-[#F1F3EB] transition hover:bg-white/6"
           >
             <Image
@@ -358,7 +358,7 @@ export default function DashboardSidebar({
         {/* Bottom Account + Collapse */}
         <div className="mt-5 border-t border-white/10 pt-3">
           <Link
-            href="/account-overview"
+            href="/account"
             className="flex items-center gap-3 rounded-[12px] px-3 py-2.5 text-[15px] leading-[22.5px] font-medium text-[#F1F3EB] transition hover:bg-white/6"
           >
             <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-[#D8EC36] text-[13px] font-extrabold text-[#252820]">

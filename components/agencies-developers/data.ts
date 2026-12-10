@@ -70,7 +70,7 @@ export const TASK_PATHWAYS: TaskPathway[] = [
     label: "FIND",
     title: "Find a domain",
     description: "Check names and compare extensions.",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/agencies-developers/task-find-car.webp",
     imageAlt: "Car driving along an open road illustrating starting a domain search",
     featured: true,
@@ -80,7 +80,7 @@ export const TASK_PATHWAYS: TaskPathway[] = [
     label: "TRANSFER",
     title: "Transfer a domain",
     description: "Review eligibility before moving a name.",
-    href: "/transfer-a-domain",
+    href: "/domains/transfer",
     image: "/agencies-developers/task-transfer-wave.webp",
     imageAlt: "Ocean wave representing moving a domain between registrars",
   },
@@ -89,7 +89,7 @@ export const TASK_PATHWAYS: TaskPathway[] = [
     label: "MANAGE",
     title: "Manage domains",
     description: "Access domains you are authorized to manage.",
-    href: "/domain-workspace",
+    href: "/account/domains",
     image: "/agencies-developers/task-manage-model.webp",
     imageAlt: "Architectural workspace model representing ongoing domain management",
   },
@@ -123,7 +123,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Decide together who will own the domain and what it’s for, before anything is registered.",
     linkLabel: "Find a client domain",
-    linkHref: "/domain-search",
+    linkHref: "/domains/search",
   },
   {
     num: "02",
@@ -132,7 +132,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Confirm whether the preferred name is available or already registered, and review any registry eligibility rules.",
     linkLabel: "Search extensions",
-    linkHref: "/domain-search",
+    linkHref: "/domains/search",
   },
   {
     num: "03",
@@ -141,7 +141,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Share first-term, renewal, and transfer pricing upfront so the client knows what ongoing ownership costs.",
     linkLabel: "See domain pricing",
-    linkHref: "/pricing",
+    linkHref: "/domains/pricing",
   },
   {
     num: "04",
@@ -150,7 +150,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "For an existing domain, confirm registrant email access, domain lock state, and transfer eligibility before changes begin.",
     linkLabel: "Review transfer guide",
-    linkHref: "/transfer-guide",
+    linkHref: "/resources/guides/domain-transfer",
   },
   {
     num: "05",
@@ -159,7 +159,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Document where authoritative DNS is hosted and preserve existing mail or web records when launching updates.",
     linkLabel: "Explore DNS management",
-    linkHref: "/dns-management",
+    linkHref: "/dns",
   },
   {
     num: "06",
@@ -168,7 +168,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Confirm the client holds direct account access, recovery methods, renewal dates, and a summary of DNS and provider links.",
     linkLabel: "Review domain workspace",
-    linkHref: "/domain-workspace",
+    linkHref: "/account/domains",
   },
 ];
 
@@ -189,19 +189,19 @@ export const LIFECYCLE_CARDS: LifecycleCard[] = [
   {
     title: "Domain Security",
     description: "Transfer locks and supported domain protections.",
-    href: "/domain-security",
+    href: "/security",
     icon: "/agencies-developers/icons/icon-lifecycle-security.svg",
   },
   {
     title: "Renew a Domain",
     description: "Renewal settings and who is responsible.",
-    href: "/renew-a-domain",
+    href: "/domains/renew",
     icon: "/agencies-developers/icons/icon-lifecycle-renew.svg",
   },
   {
     title: "Account Security",
     description: "Sign-in methods, recovery and sessions.",
-    href: "/account-security",
+    href: "/security/account-protection",
     icon: "/agencies-developers/icons/icon-lifecycle-account.svg",
   },
 ];
@@ -210,13 +210,13 @@ export const TOOL_CARDS = [
   {
     title: "All Extensions",
     description: "Compare extensions and their rules.",
-    href: "/pricing",
+    href: "/domains/pricing",
     icon: "/agencies-developers/icons/icon-tools-extensions.svg",
   },
   {
     title: "Help Center",
     description: "Guides for registration and management.",
-    href: "/help-center",
+    href: "/help",
     icon: "/agencies-developers/icons/icon-tools-help.svg",
   },
 ];

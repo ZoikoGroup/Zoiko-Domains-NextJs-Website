@@ -212,7 +212,7 @@ export default function TransferPricingExplorer() {
 
               <div className="mt-[20px] flex flex-wrap items-center gap-x-[26px] gap-y-[6px]">
                 <Link
-                  href="/transfer-a-domain"
+                  href="/domains/transfer"
                   className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors duration-150 hover:text-[#6fe3d5]"
                 >
                   <span>Check transfer eligibility</span>
@@ -808,7 +808,7 @@ export default function TransferPricingExplorer() {
                               </button>
                               {row.canCheckEligibility && (
                                 <Link
-                                  href={`/transfer-a-domain?tld=${encodeURIComponent(row.tld)}`}
+                                  href={`/domains/transfer?tld=${encodeURIComponent(row.tld)}`}
                                   className="inline-flex h-[44px] items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] font-sans text-[15px] leading-[23.25px] font-extrabold text-white transition-colors duration-150 hover:bg-[#086764]"
                                 >
                                   Check eligibility
@@ -926,7 +926,7 @@ export default function TransferPricingExplorer() {
                         </button>
                         {row.canCheckEligibility && (
                           <Link
-                            href={`/transfer-a-domain?tld=${encodeURIComponent(row.tld)}`}
+                            href={`/domains/transfer?tld=${encodeURIComponent(row.tld)}`}
                             className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-4 py-2 font-sans text-[14px] font-extrabold text-white"
                           >
                             Check eligibility
@@ -1117,7 +1117,7 @@ export default function TransferPricingExplorer() {
               </button>
               {detailRow.canCheckEligibility && (
                 <Link
-                  href={`/transfer-a-domain?tld=${encodeURIComponent(detailRow.tld)}`}
+                  href={`/domains/transfer?tld=${encodeURIComponent(detailRow.tld)}`}
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-2.5 font-sans text-[15px] font-extrabold text-white hover:bg-[#086764]"
                 >
                   Check eligibility

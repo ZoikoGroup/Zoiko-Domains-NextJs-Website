@@ -41,7 +41,7 @@ export default function IdeasSearchedCta() {
 
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/domain-search"
+                href="/domains/search"
                 className="group inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[22px] py-3.5 text-[17px] font-extrabold text-[#0B2236] transition hover:bg-[#5ae0d0]"
               >
                 Search domains
@@ -55,7 +55,7 @@ export default function IdeasSearchedCta() {
               </Link>
 
               <Link
-                href="/all-extensions"
+                href="/domains/extensions"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/50 px-[22px] py-3.5 text-[16px] font-bold text-white transition hover:bg-white/10"
               >
                 Compare domain extensions

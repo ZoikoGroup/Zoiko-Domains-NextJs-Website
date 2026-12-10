@@ -20,7 +20,7 @@ export default function DomainSearchForm({ variant = "hero", placeholder = "Ente
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     const name = q.trim().toLowerCase().replace(/\s+/g, "");
-    router.push(name ? `/domain-search?q=${encodeURIComponent(name)}` : "/domain-search");
+    router.push(name ? `/domains/search?q=${encodeURIComponent(name)}` : "/domains/search");
   };
 
   if (variant === "light") {
