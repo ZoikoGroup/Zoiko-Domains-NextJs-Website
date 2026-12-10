@@ -35,7 +35,13 @@ import {
 
 export type MegaItem = { label: string; href: string; description: string; icon: LucideIcon };
 
-export type MegaFeature = { eyebrow: string; text: string; cta: { label: string; href: string } };
+export type MegaFeature = {
+  eyebrow: string;
+  text: string;
+  cta: { label: string; href: string };
+  /** Background photo for the feature card (served from /public). */
+  image: string;
+};
 
 export type MainNavItem =
   | { label: string; href: string }
@@ -82,6 +88,7 @@ export const mainNav: MainNavItem[] = [
       eyebrow: "New to domains?",
       text: "Learn how registration works, from search to renewal.",
       cta: { label: "Read the guide", href: "/domain-guides" },
+      image: "/dropdowns/domains-server-room.png",
     },
   },
   {
@@ -107,8 +114,9 @@ export const mainNav: MainNavItem[] = [
     ],
     feature: {
       eyebrow: "Moving a live website?",
-      text: "A registrar transfer doesn’t change your nameservers unless you choose to.",
-      cta: { label: "Protect your email and website", href: "/transfer-guide" },
+      text: "Register and bring your domain with you.",
+      cta: { label: "Sign up now", href: "/sign-in" },
+      image: "/dropdowns/transfers-designer-desk.png",
     },
   },
   {
@@ -136,7 +144,8 @@ export const mainNav: MainNavItem[] = [
     feature: {
       eyebrow: "Good to know",
       text: "Available protections depend on the extension and provider.",
-      cta: { label: "Compare protection options", href: "/domain-security" },
+      cta: { label: "View protection options", href: "/domain-security" },
+      image: "/dropdowns/dns-security-globe-lock.png",
     },
   },
   {
@@ -164,6 +173,12 @@ export const mainNav: MainNavItem[] = [
         items: [{ label: "Enterprise", href: "/enterprise", icon: Landmark, description: "Portfolios and continuity" }],
       },
     ],
+    feature: {
+      eyebrow: "New to domains?",
+      text: "Get solutions for all your business needs.",
+      cta: { label: "Read the guide", href: "/domain-guides" },
+      image: "/dropdowns/solutions-business-laptop.png",
+    },
   },
   {
     label: "Resources",
@@ -188,6 +203,12 @@ export const mainNav: MainNavItem[] = [
         ],
       },
     ],
+    feature: {
+      eyebrow: "Need assistance?",
+      text: "Find answers and get help for all your hurdles.",
+      cta: { label: "Contact Support", href: "/contact-support" },
+      image: "/dropdowns/resources-help-desk.png",
+    },
   },
   { label: "Pricing", href: "/pricing" },
 ];

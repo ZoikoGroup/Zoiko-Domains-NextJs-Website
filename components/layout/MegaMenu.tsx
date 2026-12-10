@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
@@ -102,21 +103,32 @@ export default function MegaMenu({ item, onEnter }: { item: MegaNavItem | undefi
                         initial={{ opacity: 0, x: 16 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.4, delay: 0.1, ease }}
-                        className="w-[300px] shrink-0"
+                        className="w-65 shrink-0"
                       >
                         <Link
                           href={item.feature.cta.href}
-                          className="group relative flex h-full min-h-[210px] flex-col overflow-hidden rounded-xl bg-ink-900 p-6 transition-shadow hover:shadow-xl hover:shadow-ink-900/30"
+                          className="group relative flex h-full min-h-67.5 flex-col justify-end overflow-hidden rounded-xl bg-ink-900 p-6 transition-shadow hover:shadow-xl hover:shadow-ink-900/30"
                         >
+                          <Image
+                            src={item.feature.image}
+                            alt=""
+                            fill
+                            sizes="260px"
+                            className="object-cover transition-transform duration-700 group-hover:scale-105"
+                          />
+                          {/* Darken the lower half so the copy stays legible */}
                           <span
                             aria-hidden
-                            className="pointer-events-none absolute -right-2 -bottom-12 font-display text-[180px] leading-none font-black text-white/[0.06] transition-transform duration-500 select-none group-hover:-translate-x-2 group-hover:-translate-y-2"
-                          >
-                            Z
-                          </span>
+                            className="pointer-events-none absolute inset-0 bg-linear-to-t from-ink-950 via-ink-950/70 to-ink-950/10"
+                          />
+                          {/* Diagonal teal accent, bottom-right */}
+                          <span
+                            aria-hidden
+                            className="pointer-events-none absolute -right-10 -bottom-10 h-32 w-32 rotate-45 bg-brand-500/15"
+                          />
                           <span className="relative font-mono text-[11px] tracking-[0.14em] text-brand-300 uppercase">{item.feature.eyebrow}</span>
-                          <span className="relative mt-3 font-display text-lg leading-snug font-bold text-white">{item.feature.text}</span>
-                          <span className="relative mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold text-brand-300">
+                          <span className="relative mt-2 font-display text-lg leading-snug font-bold text-white">{item.feature.text}</span>
+                          <span className="relative mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300">
                             {item.feature.cta.label}
                             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                           </span>
