@@ -61,7 +61,7 @@ export const CONNECTION_STEPS = [
     description:
       "Keep existing mail and other service records intact. Sign in when editing is required.",
     linkLabel: "Manage DNS",
-    href: "/dns-management",
+    href: "/dns",
   },
   {
     num: "4",
@@ -78,7 +78,7 @@ export const DNS_MANAGEMENT_OPTIONS: DnsManagementOption[] = [
     description:
       "Your domain uses Zoiko Domains nameservers. Sign in and use DNS Management to add the records your host supplies.",
     linkLabel: "Manage DNS",
-    href: "/dns-management",
+    href: "/dns",
   },
   {
     id: "external",
@@ -86,7 +86,7 @@ export const DNS_MANAGEMENT_OPTIONS: DnsManagementOption[] = [
     description:
       "If your domain points to external nameservers, update DNS records in that provider’s dashboard—or switch nameservers if your plan requires it.",
     linkLabel: "Read nameservers guide",
-    href: "/nameservers",
+    href: "/dns/nameservers",
   },
   {
     id: "unsure",
@@ -94,7 +94,7 @@ export const DNS_MANAGEMENT_OPTIONS: DnsManagementOption[] = [
     description:
       "Sign in to My Domains to view which nameservers are currently authoritative before making changes.",
     linkLabel: "Check My Domains",
-    href: "/my-domains",
+    href: "/account/domains",
   },
 ];
 
@@ -149,15 +149,15 @@ export const CONTINUITY_STEPS: ContinuityStep[] = [
 ];
 
 export const CONTROL_LINKS = [
-  { label: "My Domains", href: "/my-domains" },
-  { label: "Renew a domain", href: "/renew-a-domain" },
-  { label: "Domain security", href: "/domain-security" },
+  { label: "My Domains", href: "/account/domains" },
+  { label: "Renew a domain", href: "/domains/renew" },
+  { label: "Domain security", href: "/security" },
 ];
 
 export const HELP_LINKS = [
-  { label: "Help Center", href: "/help-center" },
-  { label: "Contact Support", href: "/contact-support" },
-  { label: "DNS Management guide", href: "/dns-management" },
+  { label: "Help Center", href: "/help" },
+  { label: "Contact Support", href: "/contact" },
+  { label: "DNS Management guide", href: "/dns" },
 ];
 
 export const FAQ_ITEMS: FaqItem[] = [

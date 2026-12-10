@@ -172,7 +172,7 @@ export const DNS_PROVIDER_OPTIONS: ProviderOption[] = [
     calloutText:
       "Only change away from Zoiko nameservers if you intend to manage your DNS zone elsewhere. Otherwise, edit DNS records directly.",
     linkLabel: "Read DNS Management",
-    linkHref: "/dns-management",
+    linkHref: "/dns",
   },
   {
     id: "another",
@@ -185,7 +185,7 @@ export const DNS_PROVIDER_OPTIONS: ProviderOption[] = [
     calloutText:
       "You can keep a third-party DNS provider. Prepare your records with them first, then change nameservers at your registrar.",
     linkLabel: "Help Center",
-    linkHref: "/help-support-dashboard",
+    linkHref: "/account/support",
   },
   {
     id: "notsure",
@@ -198,7 +198,7 @@ export const DNS_PROVIDER_OPTIONS: ProviderOption[] = [
     calloutText:
       "Never switch nameservers before checking who currently hosts your live website, email, and verification TXT records.",
     linkLabel: "Registration Data Lookup",
-    linkHref: "/lookup",
+    linkHref: "/domains/lookup",
   },
 ];
 
@@ -302,21 +302,21 @@ export const RELATED_GUIDES: RelatedGuideItem[] = [
     subtitle: "Understand records and manage them safely.",
     image: "/nameservers/guide-dns-management.webp",
     imageAlt: "A city at night glowing with teal lights",
-    href: "/dns-management",
+    href: "/dns",
   },
   {
     title: "Domain Security",
     subtitle: "Locks, account security and protection.",
     image: "/nameservers/guide-domain-security.webp",
     imageAlt: "A natural limestone arch over a beach and clear sea",
-    href: "/domain-workspace",
+    href: "/account/domains",
   },
   {
     title: "Transfer Guide",
     subtitle: "Moving registrars is different from moving DNS.",
     image: "/nameservers/guide-transfer.webp",
     imageAlt: "A lakeside village under mountains",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
   },
 ];
 

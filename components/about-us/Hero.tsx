@@ -44,7 +44,7 @@ export default function Hero() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
-              href="/domain-search"
+              href="/domains/search"
               className="group inline-flex items-center gap-2.5 rounded-lg bg-brand-400 px-6 py-3.5 text-base font-semibold text-ink-900 transition hover:-translate-y-0.5 hover:bg-brand-300"
             >
               Find your domain

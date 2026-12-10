@@ -32,7 +32,7 @@ export default function HowItWorks() {
             <p className="mt-1.5 text-sm text-slate-600">
               Try another name or extension, and check each result before choosing. We only show alternatives that have actually been checked.
             </p>
-            <ArrowLink href="/all-extensions" className="mt-4">
+            <ArrowLink href="/domains/extensions" className="mt-4">
               View all domain extensions
             </ArrowLink>
           </Reveal>

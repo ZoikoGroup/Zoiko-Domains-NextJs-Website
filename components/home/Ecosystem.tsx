@@ -17,7 +17,7 @@ const products = [
     title: "Use your domain for professional email.",
     text: "Add business email when you are ready, or connect your existing mail provider.",
     note: "Provided by Zoiko Mail, with its own terms. Cancel independently of your domain.",
-    cta: { label: "Explore business email", href: "/business-email" },
+    cta: { label: "Explore business email", href: "/ecosystem/zoiko-mail" },
   },
   {
     icon: Laptop,

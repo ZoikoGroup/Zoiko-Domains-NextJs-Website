@@ -103,8 +103,8 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     imageAlt: "Coastal landscape overlooking calm water",
     featuredOrder: "01",
     nextLinkLabel: "Next: Search domains",
-    nextLinkHref: "/domain-search",
-    actionHref: "/domain-search",
+    nextLinkHref: "/domains/search",
+    actionHref: "/domains/search",
     actionLabel: "Search domain names",
     keyTakeaways: [
       "Keep the name short, easy to spell aloud, and free of ambiguous hyphens.",
@@ -130,8 +130,8 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     imageAlt: "Autumn forest path under warm sunlight",
     featuredOrder: "02",
     nextLinkLabel: "Next: Transfer a domain",
-    nextLinkHref: "/transfer-a-domain",
-    actionHref: "/transfer-guide",
+    nextLinkHref: "/domains/transfer",
+    actionHref: "/resources/guides/domain-transfer",
     actionLabel: "Open step-by-step transfer guide",
     keyTakeaways: [
       "Verify the domain is older than 60 days from registration or its last transfer and unlocked.",
@@ -156,8 +156,8 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     imageAlt: "Connected network pathways over dark terrain",
     featuredOrder: "03",
     nextLinkLabel: "Next: DNS Management",
-    nextLinkHref: "/dns-management",
-    actionHref: "/dns-management",
+    nextLinkHref: "/dns",
+    actionHref: "/dns",
     actionLabel: "Explore DNS management",
     keyTakeaways: [
       "A/AAAA records map hostnames to IPv4/IPv6 web servers; CNAME aliases point subdomains to another hostname.",
@@ -179,7 +179,7 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     image: "/domain-guides/lib-nameservers.webp",
     libraryImage: "/domain-guides/lib-nameservers.webp",
     imageAlt: "Mountain peaks under clear daylight",
-    actionHref: "/nameservers",
+    actionHref: "/dns/nameservers",
     actionLabel: "Open nameservers guide",
     keyTakeaways: [
       "Nameservers determine which DNS provider answers authoritative queries for your zone.",
@@ -201,7 +201,7 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     image: "/domain-guides/lib-renewal.webp",
     libraryImage: "/domain-guides/lib-renewal.webp",
     imageAlt: "Coastal cliffs catching early daylight",
-    actionHref: "/pricing",
+    actionHref: "/domains/pricing",
     actionLabel: "Compare domain renewal pricing",
     keyTakeaways: [
       "Track renewal dates early and keep your billing method and contact email verified.",
@@ -223,7 +223,7 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     image: "/domain-guides/lib-connect-website.webp",
     libraryImage: "/domain-guides/lib-connect-website.webp",
     imageAlt: "Architectural glass facade reflecting daylight",
-    actionHref: "/dns-management",
+    actionHref: "/dns",
     actionLabel: "Manage website DNS records",
     keyTakeaways: [
       "Follow your host's verified A, AAAA, or ALIAS/CNAME instructions rather than guessing IP addresses.",
@@ -245,7 +245,7 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     image: "/domain-guides/lib-business-email.webp",
     libraryImage: "/domain-guides/lib-business-email.webp",
     imageAlt: "Clean studio desk workspace",
-    actionHref: "/websites-email-dashboard",
+    actionHref: "/account/connections",
     actionLabel: "Explore website & email options",
     keyTakeaways: [
       "MX records tell sending mail servers where to deliver messages for @yourdomain.",
@@ -259,11 +259,11 @@ export const KEEP_LEARNING_LINKS = [
   {
     title: "Transfer guide",
     subtitle: "Step-by-step transfer preparation",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
   },
   {
     title: "Nameservers guide",
     subtitle: "How delegation works",
-    href: "/nameservers",
+    href: "/dns/nameservers",
   },
 ] as const;

@@ -56,7 +56,7 @@ export const HERO_SUMMARY_STEPS: HeroSummaryStep[] = [
   { num: "1", label: "Prepare at your current registrar", href: "#before-you-transfer" },
   { num: "2", label: "Check eligibility and start securely", href: "#four-steps" },
   { num: "3", label: "Confirm the request if asked", href: "#four-steps" },
-  { num: "4", label: "Track until it’s confirmed", href: "/track-transfer" },
+  { num: "4", label: "Track until it’s confirmed", href: "/account/transfers" },
 ];
 
 export const BRIDGE_CARDS: BridgeHighlightCard[] = [

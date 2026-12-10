@@ -235,7 +235,7 @@ export default function PremiumDomainsExperience() {
                   <p className="text-[14.5px] leading-[22.48px] text-[#C3D2DE]">
                     Enter the full name, including the extension.{" "}
                     <Link
-                      href="/pricing"
+                      href="/domains/pricing"
                       className="font-bold text-[#FFE2A6] underline underline-offset-2 transition-colors hover:text-white"
                     >
                       See domain pricing →
@@ -341,7 +341,7 @@ export default function PremiumDomainsExperience() {
                 </ul>
 
                 <Link
-                  href="/renewal-and-expiry"
+                  href="/legal/renewals"
                   className="group inline-flex w-fit items-center gap-2 py-2 text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors hover:text-white"
                 >
                   Registration and renewal terms explained

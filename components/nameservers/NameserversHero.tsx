@@ -56,14 +56,14 @@ export default function NameserversHero() {
 
               <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
                 <Link
-                  href="/domain-workspace"
+                  href="/account/domains"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-7 py-3.5 text-[17px] font-extrabold text-white transition hover:bg-[#0A6662]"
                 >
                   Manage nameservers
                 </Link>
 
                 <Link
-                  href="/find-domain-dashboard"
+                  href="/account"
                   className="inline-flex items-center gap-2 py-2.5 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                 >
                   <span>Find your domain</span>

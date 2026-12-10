@@ -171,7 +171,7 @@ export default function ContactsVerificationDashboard() {
 
               <div className="flex flex-wrap items-center gap-[10px]">
                 <Link
-                  href="/transfer-a-domain"
+                  href="/domains/transfer"
                   className="inline-flex h-[44px] items-center justify-center gap-2 rounded-[12px] border border-[#C9CEC1] bg-white px-4 text-[14.5px] font-bold text-[#252820] transition hover:bg-[#F7F8F3]"
                 >
                   <img
@@ -182,7 +182,7 @@ export default function ContactsVerificationDashboard() {
                   <span>Transfer a Domain</span>
                 </Link>
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex h-[44px] items-center justify-center gap-2 rounded-[12px] bg-[#D8EC36] px-4 text-[14.5px] font-bold text-[#252820] transition hover:brightness-95"
                 >
                   <img
@@ -201,7 +201,7 @@ export default function ContactsVerificationDashboard() {
               className="flex flex-wrap items-stretch gap-[10px]"
             >
               <Link
-                href="/account-overview"
+                href="/account"
                 className="inline-flex h-[44px] items-center gap-2 rounded-[12px] border border-[#DDE1D7] bg-white px-[17.8px] text-[15px] font-extrabold text-[#252820] transition hover:border-[#252820]"
               >
                 <span>All Domains</span>
@@ -211,7 +211,7 @@ export default function ContactsVerificationDashboard() {
               </Link>
 
               <Link
-                href="/contacts-verification"
+                href="/account/domains/example-com/verify-contact"
                 className="inline-flex h-[44px] items-center gap-2 rounded-[12px] border border-[#D8EC36] bg-[#D8EC36] px-[17.8px] text-[15px] font-extrabold text-[#252820]"
               >
                 <span>Contacts &amp; Verification</span>
@@ -484,7 +484,7 @@ export default function ContactsVerificationDashboard() {
             </span>
             <div>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="font-semibold text-[#252820] underline"
               >
                 Contact support

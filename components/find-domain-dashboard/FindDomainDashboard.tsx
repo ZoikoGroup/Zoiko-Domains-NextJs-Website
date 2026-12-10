@@ -176,7 +176,7 @@ export default function FindDomainDashboard() {
                     <span className="underline">{activeSearchTerm}</span>
                   </p>
                   <Link
-                    href={`/domain-search?q=${encodeURIComponent(
+                    href={`/domains/search?q=${encodeURIComponent(
                       activeSearchTerm ?? ""
                     )}`}
                     className="text-[13px] font-bold text-[#252820] underline"
@@ -242,7 +242,7 @@ export default function FindDomainDashboard() {
                             </button>
                           ) : (
                             <Link
-                              href={`/lookup?domain=${encodeURIComponent(
+                              href={`/domains/lookup?domain=${encodeURIComponent(
                                 item.domain
                               )}`}
                               className="rounded-[12px] border border-[#C9CEC1] bg-white px-4 py-2 text-[13.5px] font-bold text-[#252820] hover:bg-[#F7F8F3]"
@@ -372,7 +372,7 @@ export default function FindDomainDashboard() {
                 </div>
 
                 <Link
-                  href="/transfer-a-domain"
+                  href="/domains/transfer"
                   className="inline-flex items-center justify-center gap-2 rounded-[12px] border border-[#C9CEC1] bg-white px-4 py-2.5 text-[14.5px] font-bold text-[#252820] transition hover:bg-[#F7F8F3]"
                 >
                   <img

@@ -13,21 +13,21 @@ const stages = [
     title: "Register a domain",
     text: "Search for a name and review the first-term and renewal price before you decide.",
     link: "Search domains",
-    href: "/domain-search",
+    href: "/domains/search",
   },
   {
     icon: ArrowLeftRight,
     title: "Transfer a domain",
     text: "Check whether your domain can move, then follow each step. Your DNS stays as it is unless you change it.",
     link: "Check transfer options",
-    href: "/transfer-a-domain",
+    href: "/domains/transfer",
   },
   {
     icon: RotateCw,
     title: "Renew & manage",
     text: "Sign in to renew, update DNS and review renewal reminders for the domains you already have.",
     link: "Sign in to manage",
-    href: "/sign-in",
+    href: "/login",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function DomainLifecycle() {
             <p className="mt-6 flex flex-wrap items-center gap-2 text-base text-slate-600">
               <ExternalLink className="h-4 w-4 text-brand-700" />
               Want to move a domain away later?
-              <Link href="/transfer-out" className="font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-600">
+              <Link href="/domains/transfer-out" className="font-semibold text-brand-700 underline underline-offset-4 hover:text-brand-600">
                 Transfer your domain out
               </Link>
             </p>

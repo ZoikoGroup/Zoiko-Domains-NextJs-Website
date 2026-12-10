@@ -45,7 +45,7 @@ export default function BusinessEmailHero() {
                 </a>
 
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] border border-[#C9D5DE] bg-white px-6 py-[12.5px] text-[16px] font-bold text-[#0B2236] transition hover:bg-[#F7FAFB]"
                 >
                   <img

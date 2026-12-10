@@ -98,7 +98,7 @@ export default function ManagePrivacyButton({
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
-                href="/sign-in"
+                href="/login"
                 onClick={() => setOpen(false)}
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 font-sans text-[15px] leading-[22px] font-extrabold text-white transition-colors hover:bg-[#086764]"
               >

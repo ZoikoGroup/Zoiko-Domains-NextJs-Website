@@ -33,7 +33,7 @@ export default function FindDomainSidebar({
     >
       <div className="flex-1 overflow-y-auto px-3.5 pb-4 pt-4">
         <Link
-          href="/find-domain-dashboard"
+          href="/account"
           onClick={onCloseMobile}
           className={`flex h-[48px] items-center justify-center gap-2 rounded-[12px] bg-[#D8EC36] font-bold text-[#252820] shadow-[0_0_0_3px_#252820,0_0_0_5px_#D8EC36] transition hover:brightness-95 ${
             collapsed ? "px-2" : "px-4"
@@ -55,7 +55,7 @@ export default function FindDomainSidebar({
             </p>
           )}
           <Link
-            href="/account-overview"
+            href="/account"
             onClick={onCloseMobile}
             className="flex items-center gap-3 rounded-[12px] px-3 py-2.5 text-[15px] font-medium text-[#F1F3EB] transition hover:bg-white/5"
           >
@@ -156,7 +156,7 @@ export default function FindDomainSidebar({
           {!collapsed && billingOpen && (
             <div className="ml-7 mt-0.5 space-y-0.5 border-l border-white/10 pl-3">
               <Link
-                href="/billing"
+                href="/account/billing"
                 onClick={onCloseMobile}
                 className="block rounded-[8px] px-2.5 py-1.5 text-[13px] text-[#C9CDBF] hover:bg-white/5 hover:text-white"
               >
@@ -199,14 +199,14 @@ export default function FindDomainSidebar({
           {!collapsed && supportOpen && (
             <div className="ml-7 mt-0.5 space-y-0.5 border-l border-white/10 pl-3">
               <Link
-                href="/help-support-dashboard"
+                href="/account/support"
                 onClick={onCloseMobile}
                 className="block rounded-[8px] px-2.5 py-1.5 text-[13px] text-[#C9CDBF] hover:bg-white/5 hover:text-white"
               >
                 Help Center
               </Link>
               <Link
-                href="/contact-support"
+                href="/contact"
                 onClick={onCloseMobile}
                 className="block rounded-[8px] px-2.5 py-1.5 text-[13px] text-[#C9CDBF] hover:bg-white/5 hover:text-white"
               >
@@ -216,7 +216,7 @@ export default function FindDomainSidebar({
           )}
 
           <Link
-            href="/service-status"
+            href="/status"
             onClick={onCloseMobile}
             className="mt-0.5 flex items-center gap-3 rounded-[12px] px-3 py-2.5 text-[15px] font-medium text-[#F1F3EB] transition hover:bg-white/5"
           >
@@ -233,7 +233,7 @@ export default function FindDomainSidebar({
       {/* Bottom Footer Area */}
       <div className="border-t border-white/10 px-3.5 py-3">
         <Link
-          href="/account-settings"
+          href="/account/settings"
           onClick={onCloseMobile}
           className="flex items-center justify-between rounded-[12px] px-2 py-2 text-[15px] font-medium text-[#F1F3EB] hover:bg-white/5"
         >

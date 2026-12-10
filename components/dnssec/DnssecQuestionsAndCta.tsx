@@ -111,7 +111,7 @@ export default function DnssecQuestionsAndCta() {
             <div className="flex flex-wrap items-center gap-[12px]">
               <ManageDnssecButton />
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[20px] py-[10.5px] font-sans text-[16px] leading-[24.8px] font-bold text-white transition-colors duration-150 hover:bg-white/10"
               >
                 Contact Support

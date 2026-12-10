@@ -90,7 +90,7 @@ export default function IdeasSearchedExperience({
     params.set("q", generated.keyword);
     if (extensionPref !== "any") params.set("ext", extensionPref);
     if (stylePref !== "any") params.set("style", stylePref);
-    router.replace(`/ideas-searched?${params.toString()}`, { scroll: false });
+    router.replace(`/domains/search/results?${params.toString()}`, { scroll: false });
 
     requestAnimationFrame(() => {
       resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -98,7 +98,7 @@ export default function IdeasSearchedExperience({
   };
 
   const handleReset = () => {
-    router.push("/name-ideas");
+    router.push("/domains/search");
   };
 
   const handleRefine = () => {
@@ -486,7 +486,7 @@ export default function IdeasSearchedExperience({
                 </div>
 
                 <Link
-                  href={`/domain-search?q=${encodeURIComponent(idea.domain)}`}
+                  href={`/domains/search?q=${encodeURIComponent(idea.domain)}`}
                   aria-label={`Check availability for ${idea.domain}`}
                   className="group mt-4 inline-flex w-full items-center justify-center gap-2.5 rounded-[12px] border border-[#0A7C78] bg-white px-[22px] py-2.5 text-[16px] font-bold text-[#0A6662] transition hover:bg-[#EAF5F4]"
                 >

@@ -1,0 +1,127 @@
+# Caddyfile for Zoiko Domains (static export from Next.js `out/`)
+# Implements URL normalization, redirects, privacy headers, and error handling
+# per Zoiko_Domains_URL_Path_Architecture_V1.0.docx.
+
+# 1. Redirect www and HTTP variants to canonical HTTPS apex host
+http://zoikodomains.com,
+http://www.zoikodomains.com,
+https://www.zoikodomains.com {
+	redir https://zoikodomains.com{uri} 301
+}
+
+https://zoikodomains.com {
+	root * /srv/zoikodomains/out
+	encode zstd gzip
+
+	# 2. Strip trailing slashes on non-root GET/HEAD requests
+	@trailingSlash {
+		method GET HEAD
+		path_regexp slash ^/(.+)/$
+	}
+	redir @trailingSlash /{re.slash.1} 308
+
+	# 3. Strip explicit /en-us prefix to root US canonical
+	@enUsRoot {
+		method GET HEAD
+		path /en-us /en-us/
+	}
+	redir @enUsRoot / 308
+
+	@enUsPath {
+		method GET HEAD
+		path_regexp enus ^/en-us/(.+)$
+	}
+	redir @enUsPath /{re.enus.1} 308
+
+	# 4. Legacy route 301 redirects (one-hop)
+	redir /about-us /about 301
+	redir /pricing /domains/pricing 301
+	redir /transfer-pricing /domains/pricing 301
+	redir /domain-search /domains/search 301
+	redir /bulk-search /domains/bulk-search 301
+	redir /lookup /domains/lookup 301
+	redir /transfer-a-domain /domains/transfer 301
+	redir /transfer-out /domains/transfer-out 301
+	redir /renew-a-domain /domains/renew 301
+	redir /dns-management /dns 301
+	redir /manage-dns-records /dns 301
+	redir /dnssec /dns/dnssec 301
+	redir /nameservers /dns/nameservers 301
+	redir /domain-security /security 301
+	redir /domain-privacy /security/domain-privacy 301
+	redir /account-security /security/account-protection 301
+	redir /creators-professionals /solutions/individuals-and-creators 301
+	redir /start-a-business /solutions/small-businesses 301
+	redir /agencies-developers /solutions/agencies-and-developers 301
+	redir /enterprise /solutions/organizations 301
+	redir /zoiko-mail /ecosystem/zoiko-mail 301
+	redir /zoiko-cloud /ecosystem/zoiko-cloud 301
+	redir /explore-the-zoiko-ecosystem /ecosystem 301
+	redir /domain-guides /resources/guides 301
+	redir /transfer-guide /resources/guides/domain-transfer 301
+	redir /glossary /resources/glossary 301
+	redir /help-center /help 301
+	redir /domain-faqs /help/categories/domains 301
+	redir /transfer-faqs /help/categories/transfers 301
+	redir /contact-support /contact 301
+	redir /trust-center /trust 301
+	redir /service-status /status 301
+	redir /report-abuse /abuse 301
+	redir /report-a-security-issue /security/report 301
+	redir /terms-of-service /legal/terms 301
+	redir /domain-registration-agreement /legal/registration 301
+	redir /privacy-policy /legal/privacy 301
+	redir /cookie-notice /legal/cookies 301
+	redir /refund-policy /legal/refunds 301
+	redir /renewal-and-expiry /legal/renewals 301
+	redir /acceptable-use-policy /legal/acceptable-use 301
+	redir /domain-disputes /legal/domain-disputes 301
+	redir /registration-data-requests /legal/registration-data 301
+	redir /registrar-disclosures /legal/registrar-and-registry-terms 301
+	redir /your-privacy-choices /privacy-choices 301
+	redir /sign-in /login 301
+	redir /signin /login 301
+	redir /shopping-cart /cart 301
+	redir /account-overview /account 301
+	redir /domain-workspace /account/domains 301
+	redir /account-settings /account/settings 301
+	redir /help-support-dashboard /account/support 301
+	redir /websites-email-dashboard /account/connections 301
+	redir /track-transfer /account/transfers 301
+	redir /track-a-transfer /account/transfers 301
+	redir /account-recovery /auth/recovery 301
+
+	# 5. Private, transactional, and noindex response headers
+	@privateNoStore {
+		path /account* /auth* /checkout* /cart /login /register /privacy-choices /domains/search/results* /domains/bulk-search/results* /domains/lookup/results* /domains/pricing/compare* /help/search* /resources/search*
+	}
+	header @privateNoStore {
+		Cache-Control "no-store, no-cache, must-revalidate"
+		X-Robots-Tag "noindex, nofollow"
+		Referrer-Policy "strict-origin"
+	}
+
+	# 6. Static file serving (Next.js static export)
+	file_server {
+		index index.html
+	}
+
+	# 7. Error handlers (serve static error pages with proper HTTP status codes)
+	handle_errors {
+		@403 expression {http.error.status_code} == 403
+		handle @403 {
+			rewrite * /403.html
+			file_server
+		}
+
+		@503 expression {http.error.status_code} == 503
+		handle @503 {
+			header Retry-After "3600"
+			rewrite * /maintenance.html
+			file_server
+		}
+
+		rewrite * /404.html
+		file_server
+	}
+}

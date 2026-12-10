@@ -25,7 +25,7 @@ const questionCards = [
     description:
       "A separate, current availability check — with registration and renewal prices.",
     ctaLabel: "Check availability",
-    href: "/domain-search",
+    href: "/domains/search",
   },
   {
     highlighted: false,
@@ -35,7 +35,7 @@ const questionCards = [
     description:
       "Sign in to see and manage domains you hold with us. Lookup can’t establish ownership.",
     ctaLabel: "Go to My Domains",
-    href: "/my-domains",
+    href: "/account/domains",
   },
 ];
 

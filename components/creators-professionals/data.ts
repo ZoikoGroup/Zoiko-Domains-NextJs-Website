@@ -114,7 +114,7 @@ export const PATH_CARDS: PathCard[] = [
     description:
       "Give your portfolio, creative projects or publications a recognizable address.",
     ctaLabel: "Find a domain",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/creators-professionals/path-show-work.webp",
     imageAlt: "A sunflower resting on sheet music",
   },
@@ -124,7 +124,7 @@ export const PATH_CARDS: PathCard[] = [
     description:
       "Choose a name that fits your practice, freelance work or personal brand.",
     ctaLabel: "Compare domain prices",
-    href: "/pricing",
+    href: "/domains/pricing",
     image: "/creators-professionals/path-professional-identity.webp",
     imageAlt: "A portrait of a woman in a headscarf in warm light",
   },
@@ -134,7 +134,7 @@ export const PATH_CARDS: PathCard[] = [
     description:
       "Connect your current name to a new site, or explore a transfer if you want to change registrar.",
     ctaLabel: "Read the transfer guide",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     image: "/creators-professionals/path-existing-domain.webp",
     imageAlt: "A man reading in a weathered blue doorway",
     tealCta: true,
@@ -235,7 +235,7 @@ export const CONNECT_CARDS = [
     description:
       "Point your domain to the portfolio platform, website builder or host you already use.",
     linkLabel: "Nameservers guide",
-    href: "/nameservers",
+    href: "/dns/nameservers",
     icon: "/creators-professionals/icons/icon-connect-platform.svg",
   },
   {
@@ -243,7 +243,7 @@ export const CONNECT_CARDS = [
     description:
       "Records tell the internet where your website and email live. Review each change before applying it.",
     linkLabel: "DNS Management",
-    href: "/dns-management",
+    href: "/dns",
     icon: "/creators-professionals/icons/icon-connect-dns.svg",
   },
 ];
@@ -253,21 +253,21 @@ export const CONTROL_CARDS: ControlCard[] = [
     title: "Stay on top of renewals",
     description: "Review renewal settings and applicable expiry rules.",
     icon: "/creators-professionals/icons/icon-control-renewals.svg",
-    links: [{ label: "Renew a domain", href: "/renew-a-domain" }],
+    links: [{ label: "Renew a domain", href: "/domains/renew" }],
   },
   {
     title: "Manage your domain",
     description: "View domain and DNS settings in your account.",
     icon: "/creators-professionals/icons/icon-control-manage.svg",
-    links: [{ label: "My Domains", href: "/my-domains" }],
+    links: [{ label: "My Domains", href: "/account/domains" }],
   },
   {
     title: "Protect your access",
     description: "Use account security and supported domain protection.",
     icon: "/creators-professionals/icons/icon-control-security.svg",
     links: [
-      { label: "Domain Security", href: "/domain-security" },
-      { label: "Account Security", href: "/account-security" },
+      { label: "Domain Security", href: "/security" },
+      { label: "Account Security", href: "/security/account-protection" },
     ],
   },
   {
@@ -275,7 +275,7 @@ export const CONTROL_CARDS: ControlCard[] = [
     description:
       "See what registration data may be shown publicly and what protection is available for your extension. Not a guarantee of anonymity.",
     icon: "/creators-professionals/icons/icon-control-privacy.svg",
-    links: [{ label: "Domain Privacy", href: "/domain-privacy" }],
+    links: [{ label: "Domain Privacy", href: "/security/domain-privacy" }],
   },
 ];
 
@@ -284,25 +284,25 @@ export const CHECKLIST_ITEMS: ChecklistItem[] = [
     num: "1",
     title: "Choose a name and check availability.",
     linkLabel: "Search domains",
-    href: "/domain-search",
+    href: "/domains/search",
   },
   {
     num: "2",
     title: "Review registration and renewal terms.",
     linkLabel: "Domain Pricing",
-    href: "/pricing",
+    href: "/domains/pricing",
   },
   {
     num: "3",
     title: "Connect your website or email if needed.",
     linkLabel: "DNS Management",
-    href: "/dns-management",
+    href: "/dns",
   },
   {
     num: "4",
     title: "Review account security and renewal settings.",
     linkLabel: "Account Security",
-    href: "/account-security",
+    href: "/security/account-protection",
   },
 ];
 
@@ -350,9 +350,9 @@ export const FAQ_ITEMS: FaqItem[] = [
 ];
 
 export const MORE_HELP_LINKS = [
-  { label: "Pricing", href: "/pricing" },
-  { label: "DNS", href: "/dns-management" },
-  { label: "Transfer guide", href: "/transfer-guide" },
-  { label: "Renewals", href: "/renew-a-domain" },
-  { label: "Help Center", href: "/help-center" },
+  { label: "Pricing", href: "/domains/pricing" },
+  { label: "DNS", href: "/dns" },
+  { label: "Transfer guide", href: "/resources/guides/domain-transfer" },
+  { label: "Renewals", href: "/domains/renew" },
+  { label: "Help Center", href: "/help" },
 ];

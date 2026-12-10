@@ -10,12 +10,16 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", displa
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://zoikodomains.com"),
   title: {
     default: "Zoiko Domains — Your place in the digital world",
     template: "%s | Zoiko Domains",
   },
   description:
     "Discover, register, transfer and protect domain names with Zoiko Domains — a Zoiko Tech Inc. brand. Transparent pricing, free privacy and fast DNS.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export const viewport: Viewport = {
@@ -24,7 +28,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${manrope.variable} ${mono.variable}`}>
+    <html lang="en-US" className={`${inter.variable} ${manrope.variable} ${mono.variable}`}>
       <body className="min-h-dvh overflow-x-clip">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-brand-400 focus:px-4 focus:py-2 focus:text-ink-900">
           Skip to content

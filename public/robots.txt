@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+Disallow: /account/
+Disallow: /auth/
+Disallow: /checkout/
+Disallow: /cart
+Disallow: /login
+Disallow: /register
+Disallow: /domains/search/results
+Disallow: /domains/bulk-search/results
+Disallow: /domains/lookup/results
+Disallow: /domains/pricing/compare
+Disallow: /help/search
+Disallow: /resources/search
+Disallow: /privacy-choices
+Disallow: /403
+Disallow: /500
+Disallow: /maintenance
+
+Sitemap: https://zoikodomains.com/sitemap.xml

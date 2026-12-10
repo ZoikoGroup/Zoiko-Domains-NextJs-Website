@@ -18,7 +18,7 @@ export const QUICK_HELP_TASKS = [
   {
     title: "Find a domain",
     description: "Check availability and compare\nprices before you buy.",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/help-center/task-find-domain.webp",
     imageAlt: "A small bird perched among red poppies",
     icon: "/help-center/icons/task-find.svg",
@@ -27,7 +27,7 @@ export const QUICK_HELP_TASKS = [
   {
     title: "Renew a domain",
     description: "Review the term and price, then\nrenew securely.",
-    href: "/sign-in",
+    href: "/login",
     image: "/help-center/task-renew-domain.webp",
     imageAlt: "A vivid red flower in full bloom",
     icon: "/help-center/icons/task-renew.svg",
@@ -36,7 +36,7 @@ export const QUICK_HELP_TASKS = [
   {
     title: "Track a transfer",
     description: "See the status of a transfer you\nstarted.",
-    href: "/track-transfer",
+    href: "/account/transfers",
     image: "/help-center/task-track-transfer.webp",
     imageAlt: "A goose walking through a meadow of daisies",
     icon: "/help-center/icons/task-transfer.svg",
@@ -45,7 +45,7 @@ export const QUICK_HELP_TASKS = [
   {
     title: "Manage DNS",
     description: "Understand records, then make\nauthorized changes.",
-    href: "/dns-management",
+    href: "/dns",
     image: "/help-center/task-manage-dns.webp",
     imageAlt: "Dew-covered blades of grass in neat lines",
     icon: "/help-center/icons/task-dns.svg",
@@ -71,8 +71,8 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Guides, FAQs and terms for your first steps.",
     image: "/help-center/topic-getting-started.webp",
     links: [
-      { label: "Domain Guides", href: "/domain-guides" },
-      { label: "Domain FAQs", href: "/transfer-faqs" },
+      { label: "Domain Guides", href: "/resources/guides" },
+      { label: "Domain FAQs", href: "/help/categories/transfers" },
     ],
     buttonLabel: "Show all Getting started help",
   },
@@ -81,9 +81,9 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Find a name, compare extensions and prices.",
     image: "/help-center/topic-registration.webp",
     links: [
-      { label: "Search for a domain", href: "/domain-search" },
-      { label: "Compare domain extensions", href: "/pricing" },
-      { label: "Domain pricing", href: "/pricing" },
+      { label: "Search for a domain", href: "/domains/search" },
+      { label: "Compare domain extensions", href: "/domains/pricing" },
+      { label: "Domain pricing", href: "/domains/pricing" },
     ],
     buttonLabel: "Show all Registration & pricing help",
   },
@@ -92,10 +92,10 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Move eligible domains and follow progress.",
     image: "/help-center/topic-transfers.webp",
     links: [
-      { label: "Transfer guide", href: "/transfer-guide" },
-      { label: "Transfer FAQs", href: "/transfer-faqs" },
-      { label: "Transfer a domain", href: "/transfer-a-domain" },
-      { label: "Track a transfer", href: "/track-transfer", signInBadge: true },
+      { label: "Transfer guide", href: "/resources/guides/domain-transfer" },
+      { label: "Transfer FAQs", href: "/help/categories/transfers" },
+      { label: "Transfer a domain", href: "/domains/transfer" },
+      { label: "Track a transfer", href: "/account/transfers", signInBadge: true },
     ],
     buttonLabel: "Show all Transfers help",
   },
@@ -104,10 +104,10 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Renewals, expiry, refunds and your account.",
     image: "/help-center/topic-renewal.webp",
     links: [
-      { label: "Renew a domain", href: "/sign-in", signInBadge: true },
+      { label: "Renew a domain", href: "/login", signInBadge: true },
       { label: "Renewal & expiry policy", href: "/renewal-expiry-policy" },
       { label: "Refund policy", href: "/refund-policy" },
-      { label: "My Domains", href: "/domain-workspace", signInBadge: true },
+      { label: "My Domains", href: "/account/domains", signInBadge: true },
     ],
     buttonLabel: "Show all Renewal & billing help",
   },
@@ -116,8 +116,8 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Records, nameservers, website and email.",
     image: "/help-center/topic-dns.webp",
     links: [
-      { label: "DNS management", href: "/dns-management" },
-      { label: "Nameservers guide", href: "/nameservers" },
+      { label: "DNS management", href: "/dns" },
+      { label: "Nameservers guide", href: "/dns/nameservers" },
     ],
     buttonLabel: "Show all DNS & connections help",
   },
@@ -126,8 +126,8 @@ export const BROWSE_TOPIC_AREAS: readonly TopicAreaCard[] = [
     description: "Protect your domains and your sign-in.",
     image: "/help-center/topic-security.webp",
     links: [
-      { label: "Domain security", href: "/domain-security" },
-      { label: "Account security & recovery", href: "/account-settings" },
+      { label: "Domain security", href: "/security" },
+      { label: "Account security & recovery", href: "/account/settings" },
     ],
     buttonLabel: "Show all Security & account help",
   },
@@ -166,7 +166,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Check whether a name is available and review\nregistration and renewal prices before buying.",
     reviewedDate: "November 22, 2026",
     reviewedIso: "2026-11-22",
-    href: "/domain-search",
+    href: "/domains/search",
     keywords: "search domain availability prices extensions",
   },
   {
@@ -178,7 +178,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Prepare an eligible domain, check locks and\nauthorization, and understand what moves.",
     reviewedDate: "November 24, 2026",
     reviewedIso: "2026-11-24",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     keywords: "transfer epp authorization lock track move",
   },
   {
@@ -190,7 +190,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Review the renewal term and price, then confirm\nthrough the secure account journey.",
     reviewedDate: "November 20, 2026",
     reviewedIso: "2026-11-20",
-    href: "/sign-in",
+    href: "/login",
     signInRequired: true,
     keywords: "renew a domain renewal billing price expiry term",
   },
@@ -203,7 +203,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Understand DNS records and where authorized\nchanges are made for your domain.",
     reviewedDate: "November 3, 2026",
     reviewedIso: "2026-11-03",
-    href: "/dns-management",
+    href: "/dns",
     keywords: "dns nameservers records mx cname aaaa website email",
   },
   {
@@ -215,7 +215,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Sign-in methods, recovery when you are locked out,\nand keeping sessions safe.",
     reviewedDate: "November 21, 2026",
     reviewedIso: "2026-11-21",
-    href: "/domain-security",
+    href: "/security",
     keywords: "locked out recovery sign-in two factor mfa security",
   },
   {
@@ -227,7 +227,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
       "Short answers to common questions about domain\nnames, costs, renewals, DNS and protection.",
     reviewedDate: "November 20, 2026",
     reviewedIso: "2026-11-20",
-    href: "/transfer-faqs",
+    href: "/help/categories/transfers",
     keywords: "faq questions getting started domain names costs renewals",
   },
 ];
@@ -235,7 +235,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
 export const SAFETY_AND_SERVICE_LINKS = [
   {
     label: "Report Abuse",
-    href: "/report-abuse",
+    href: "/abuse",
     icon: "/help-center/icons/safety-abuse.svg",
   },
   {

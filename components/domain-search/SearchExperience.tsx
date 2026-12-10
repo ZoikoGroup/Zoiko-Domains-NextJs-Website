@@ -58,7 +58,7 @@ export default function SearchExperience({ initialQuery, initialTld }: { initial
       inputRef.current?.focus();
       return;
     }
-    router.replace(`/domain-search?q=${encodeURIComponent(draft.trim())}`, { scroll: false });
+    router.replace(`/domains/search?q=${encodeURIComponent(draft.trim())}`, { scroll: false });
     showResults(parsed);
   };
 

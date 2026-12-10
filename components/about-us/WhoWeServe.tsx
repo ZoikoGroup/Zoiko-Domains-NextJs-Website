@@ -23,7 +23,7 @@ const audiences = [
     alt: "A flower shop full of potted plants",
     title: "Entrepreneurs and growing businesses",
     text: "Create a foundation for your brand, website and business email, with room to adapt as your needs change.",
-    href: "/start-a-business",
+    href: "/solutions/small-businesses",
     span: "",
   },
   {
@@ -39,7 +39,7 @@ const audiences = [
     alt: "Colleagues meeting around a conference table",
     title: "Established organizations",
     text: "Protect the continuity of critical domain assets and make informed decisions about their management as requirements grow.",
-    href: "/enterprise",
+    href: "/solutions/organizations",
     span: "sm:col-span-2",
   },
 ];

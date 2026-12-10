@@ -56,13 +56,13 @@ export default function PremiumCta() {
                 Check a premium name
               </button>
               <Link
-                href="/domain-search"
+                href="/domains/search"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-[10.5px] text-[16px] leading-[24.8px] font-bold text-white transition hover:bg-white/10"
               >
                 Domain Search
               </Link>
               <Link
-                href="/help-center"
+                href="/help"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-[10.5px] text-[16px] leading-[24.8px] font-bold text-white transition hover:bg-white/10"
               >
                 Help Center

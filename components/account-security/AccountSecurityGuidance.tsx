@@ -38,13 +38,13 @@ export default function AccountSecurityGuidance() {
 
             <div className="flex shrink-0 flex-wrap items-center gap-2.5">
               <Link
-                href="/account-recovery"
+                href="/auth/recovery"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
               >
                 Recover access
               </Link>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-5 py-3 text-[15px] font-bold text-[#0B2236] transition hover:bg-[#F7FAFB]"
               >
                 Contact Support
@@ -147,7 +147,7 @@ export default function AccountSecurityGuidance() {
 
               <div className="mt-5 flex flex-wrap items-center gap-3.5">
                 <Link
-                  href="/account-settings"
+                  href="/account/settings"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
                 >
                   Review account security

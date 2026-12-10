@@ -38,7 +38,7 @@ export default function TransferPricingFaq() {
               <p className="relative z-10 font-sans text-[16px] leading-[24.8px] font-semibold text-white">
                 More questions?{" "}
                 <Link
-                  href="/transfer-faqs"
+                  href="/help/categories/transfers"
                   className="text-[#3FD3C2] underline underline-offset-4 transition-colors duration-150 hover:text-[#6fe3d5]"
                 >
                   See all Transfer FAQs
@@ -114,7 +114,7 @@ export default function TransferPricingFaq() {
           </div>
 
           <Link
-            href="/renewal-and-expiry"
+            href="/legal/renewals"
             className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-[20px] py-[10.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#0B2236] transition-colors duration-150 hover:bg-[#F7FAFB]"
           >
             Renewal &amp; expiry policy

@@ -121,7 +121,7 @@ export default function DomainWorkspaceDashboard() {
             {/* Back Button + Breadcrumb */}
             <div className="flex flex-wrap items-center gap-x-[18px] gap-y-2.5">
               <Link
-                href="/account-overview"
+                href="/account"
                 className="inline-flex items-center justify-center rounded-[12px] border border-[#C9CEC1] bg-white px-4 py-2 text-[14.5px] font-bold text-[#252820] transition hover:bg-[#F7F8F3]"
               >
                 ← Back to My Domains
@@ -131,7 +131,7 @@ export default function DomainWorkspaceDashboard() {
                 <ol className="flex flex-wrap items-center gap-2 text-[14px]">
                   <li>
                     <Link
-                      href="/account-overview"
+                      href="/account"
                       className="text-[#5B6053] underline hover:text-[#252820]"
                     >
                       My Domains
@@ -437,7 +437,7 @@ export default function DomainWorkspaceDashboard() {
                         Manage DNS
                       </button>
                       <Link
-                        href="/websites-email-dashboard"
+                        href="/account/connections"
                         className="rounded-[12px] border border-[#C9CEC1] bg-white px-4 py-2.5 text-[14.5px] font-bold text-[#252820] transition hover:bg-[#F7F8F3]"
                       >
                         Connect Email
@@ -561,7 +561,7 @@ export default function DomainWorkspaceDashboard() {
             </span>
             <div>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="font-bold text-[#252820] underline"
               >
                 Contact support

@@ -40,7 +40,7 @@ export default function HelpSupportSidebar({
     >
       <div className="flex-1 overflow-y-auto px-3.5 pb-4 pt-4">
         <Link
-          href="/domain-search"
+          href="/domains/search"
           onClick={onCloseMobile}
           className={`flex h-[44px] items-center justify-center gap-2.5 rounded-[12px] bg-[#D8EC36] font-bold text-[#252820] transition hover:brightness-95 ${
             collapsed ? "px-2" : "px-4"
@@ -61,7 +61,7 @@ export default function HelpSupportSidebar({
             </p>
           )}
           <Link
-            href="/account-overview"
+            href="/account"
             onClick={onCloseMobile}
             className="flex h-[38px] items-center gap-3 rounded-[10px] px-2.5 text-[13.5px] font-medium text-[#D7DBD0] transition hover:bg-white/5 hover:text-white"
           >
@@ -160,7 +160,7 @@ export default function HelpSupportSidebar({
           {!collapsed && billingOpen && (
             <div className="ml-7 mt-0.5 space-y-0.5 border-l border-white/10 pl-3">
               <Link
-                href="/billing"
+                href="/account/billing"
                 onClick={onCloseMobile}
                 className="block rounded-[8px] px-2.5 py-1.5 text-[12.5px] text-[#C9CDBF] hover:bg-white/5 hover:text-white"
               >
@@ -258,7 +258,7 @@ export default function HelpSupportSidebar({
           )}
 
           <Link
-            href="/service-status"
+            href="/status"
             onClick={onCloseMobile}
             className="mt-1.5 flex h-[38px] items-center justify-between rounded-[10px] px-2.5 text-[13.5px] font-medium text-[#D7DBD0] transition hover:bg-white/5 hover:text-white"
           >
@@ -283,7 +283,7 @@ export default function HelpSupportSidebar({
 
       <div className="border-t border-white/10 px-3.5 py-3">
         <Link
-          href="/account-overview"
+          href="/account"
           onClick={onCloseMobile}
           className="flex h-[38px] items-center gap-3 rounded-[10px] px-2 text-[13.5px] font-medium text-[#E6E8E1] hover:bg-white/5"
         >

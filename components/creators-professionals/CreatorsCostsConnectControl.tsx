@@ -39,7 +39,7 @@ export default function CreatorsCostsConnectControl() {
 
                 <div className="mt-6">
                   <Link
-                    href="/pricing"
+                    href="/domains/pricing"
                     className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-6 py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     View domain pricing
@@ -116,7 +116,7 @@ export default function CreatorsCostsConnectControl() {
 
                 <div className="mt-5">
                   <Link
-                    href="/domain-search"
+                    href="/domains/search"
                     className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     <img
@@ -157,14 +157,14 @@ export default function CreatorsCostsConnectControl() {
 
                 <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
                   <Link
-                    href="/transfer-guide"
+                    href="/resources/guides/domain-transfer"
                     className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[15.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     Read the transfer guide
                   </Link>
 
                   <Link
-                    href="/transfer-a-domain"
+                    href="/domains/transfer"
                     className="inline-flex items-center gap-2 text-[15px] font-bold text-[#3FD3C2] transition hover:underline"
                   >
                     <span>Transfer a domain</span>

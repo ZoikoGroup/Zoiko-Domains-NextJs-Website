@@ -314,7 +314,7 @@ export default function EnterpriseInquiryFaq() {
                     We use your details to respond to this inquiry, as described
                     in our{" "}
                     <Link
-                      href="/privacy-policy"
+                      href="/legal/privacy"
                       className="font-bold text-[#0A6662] underline underline-offset-4"
                     >
                       Privacy Policy
@@ -376,7 +376,7 @@ export default function EnterpriseInquiryFaq() {
                   Lost access or a suspected compromise? That’s a support issue,
                   not an inquiry.{" "}
                   <Link
-                    href="/contact-support"
+                    href="/contact"
                     className="font-bold text-[#3FD3C2] underline underline-offset-4"
                   >
                     Get support

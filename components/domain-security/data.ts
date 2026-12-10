@@ -41,8 +41,8 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     alt: "A heavy chain holding a boat",
     icon: "/domain-security/icons/icon-control-lock.svg",
     links: [
-      { label: "Transfer guide", href: "/transfer-guide" },
-      { label: "Manage domain security", href: "/sign-in", isDialog: true },
+      { label: "Transfer guide", href: "/resources/guides/domain-transfer" },
+      { label: "Manage domain security", href: "/login", isDialog: true },
     ],
   },
   {
@@ -53,7 +53,7 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     image: "/domain-security/control-account-security-48bcd0.webp",
     alt: "A metal mesh barrier in front of an open landscape",
     icon: "/domain-security/icons/icon-control-account.svg",
-    links: [{ label: "Help Center", href: "/help-center" }],
+    links: [{ label: "Help Center", href: "/help" }],
   },
   {
     id: "dns-integrity",
@@ -64,8 +64,8 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     alt: "Terraced green fields with a winding road",
     icon: "/domain-security/icons/icon-control-dns.svg",
     links: [
-      { label: "About DNSSEC", href: "/dnssec" },
-      { label: "DNS Management", href: "/dns-management" },
+      { label: "About DNSSEC", href: "/dns/dnssec" },
+      { label: "DNS Management", href: "/dns" },
     ],
   },
   {
@@ -76,7 +76,7 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     image: "/domain-security/control-renewal-continuity-48bcd0.webp",
     alt: "A bench by a lake at sunset in winter",
     icon: "/domain-security/icons/icon-control-renewal.svg",
-    links: [{ label: "Renew a domain", href: "/renew-a-domain" }],
+    links: [{ label: "Renew a domain", href: "/domains/renew" }],
   },
   {
     id: "registration-privacy",
@@ -86,7 +86,7 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     image: "/domain-security/control-registration-privacy-48bcd0.webp",
     alt: "A quiet colonnade with arches",
     icon: "/domain-security/icons/icon-control-privacy.svg",
-    links: [{ label: "Help Center", href: "/help-center" }],
+    links: [{ label: "Help Center", href: "/help" }],
   },
   {
     id: "dns-changes",
@@ -97,8 +97,8 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     alt: "An aerial view of a beach where forest meets the sea",
     icon: "/domain-security/icons/icon-control-changes.svg",
     links: [
-      { label: "DNS Management", href: "/dns-management" },
-      { label: "Nameservers", href: "/nameservers" },
+      { label: "DNS Management", href: "/dns" },
+      { label: "Nameservers", href: "/dns/nameservers" },
     ],
   },
 ];
@@ -224,21 +224,21 @@ export const SUPPORTING_GUIDES = [
   {
     title: "Transfer Guide",
     description: "Locks, codes and moving registrars.",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     image: "/domain-security/guide-transfer-2debc5.webp",
     alt: "A village church beneath rocky mountains",
   },
   {
     title: "DNSSEC",
     description: "How signed DNS builds a chain of trust.",
-    href: "/dnssec",
+    href: "/dns/dnssec",
     image: "/domain-security/guide-dnssec-7be38d.webp",
     alt: "A hiker on a summit above the clouds",
   },
   {
     title: "Nameservers",
     description: "Change DNS providers safely.",
-    href: "/nameservers",
+    href: "/dns/nameservers",
     image: "/domain-security/guide-nameservers-172d8e.webp",
     alt: "A road winding through a green valley",
   },

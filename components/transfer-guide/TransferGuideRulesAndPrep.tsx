@@ -301,7 +301,7 @@ export default function TransferGuideRulesAndPrep() {
             </p>
             <div className="mt-auto pt-4">
               <Link
-                href="/transfer-a-domain"
+                href="/domains/transfer"
                 className="inline-flex items-center gap-2 text-[16px] font-bold text-[#3FD3C2] underline hover:text-white"
               >
                 <span>Check transfer eligibility</span>
@@ -343,7 +343,7 @@ export default function TransferGuideRulesAndPrep() {
             </p>
             <div className="mt-auto pt-4">
               <Link
-                href="/track-transfer"
+                href="/account/transfers"
                 className="inline-flex items-center gap-2 text-[16px] font-extrabold text-[#0B2236] underline hover:opacity-80"
               >
                 <span>Track a Transfer</span>

@@ -196,13 +196,13 @@ export default function AccountSecurityFaqSupport() {
               <div className="flex flex-col items-start gap-3.5 lg:items-end">
                 <div className="flex flex-wrap items-center gap-3">
                   <Link
-                    href="/help-center"
+                    href="/help"
                     className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[15px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                   >
                     Help Center
                   </Link>
                   <Link
-                    href="/contact-support"
+                    href="/contact"
                     className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-3 text-[15px] font-bold text-white transition hover:bg-white/10"
                   >
                     Contact Support
@@ -210,7 +210,7 @@ export default function AccountSecurityFaqSupport() {
                 </div>
 
                 <Link
-                  href="/report-abuse"
+                  href="/abuse"
                   className="inline-flex items-center gap-2 text-[16px] font-bold text-[#3FD3C2] underline underline-offset-4 transition hover:text-[#5BE0D1]"
                 >
                   <span>Report Abuse</span>
@@ -227,7 +227,7 @@ export default function AccountSecurityFaqSupport() {
           <p className="mt-5 text-[15px] text-[#4A5B6B]">
             Looking for a new domain?{" "}
             <Link
-              href="/domain-search"
+              href="/domains/search"
               className="font-bold text-[#0A6662] underline underline-offset-4 transition hover:text-[#0B2236]"
             >
               Search domains

@@ -69,7 +69,7 @@ export const POPULAR_TOPICS: PopularTopic[] = [
     title: "Domains & Contacts",
     description: "Registration, contact details, verification and eligibility.",
     icon: "/help-support-dashboard/icons/icon-topic-domains.svg",
-    href: "/registrant-rights",
+    href: "/legal/registration",
     keywords: ["domain", "contact", "whois", "verification", "eligibility", "registration"],
   },
   {
@@ -77,7 +77,7 @@ export const POPULAR_TOPICS: PopularTopic[] = [
     title: "Renewals & Recovery",
     description: "Renew your domains, auto-renewal and restore expired domains.",
     icon: "/help-support-dashboard/icons/icon-topic-renewals.svg",
-    href: "/renew-a-domain",
+    href: "/domains/renew",
     keywords: ["renew", "renewal", "auto-renewal", "expired", "restore", "recovery"],
   },
   {
@@ -85,7 +85,7 @@ export const POPULAR_TOPICS: PopularTopic[] = [
     title: "Transfers",
     description: "Transfer a domain to or from Zoiko and check transfer status.",
     icon: "/help-support-dashboard/icons/icon-topic-transfers.svg",
-    href: "/transfer-a-domain",
+    href: "/domains/transfer",
     keywords: ["transfer", "epp", "auth code", "registrar", "move"],
   },
   {
@@ -101,7 +101,7 @@ export const POPULAR_TOPICS: PopularTopic[] = [
     title: "Websites & Email",
     description: "Connect your domain to a website, email, or forwarding service.",
     icon: "/help-support-dashboard/icons/icon-topic-websites.svg",
-    href: "/websites-email-dashboard",
+    href: "/account/connections",
     keywords: ["website", "email", "forwarding", "hosting", "workspace"],
   },
   {
@@ -109,7 +109,7 @@ export const POPULAR_TOPICS: PopularTopic[] = [
     title: "Billing & Account",
     description: "Orders, invoices, payments, taxes, refunds and account settings.",
     icon: "/help-support-dashboard/icons/icon-topic-billing.svg",
-    href: "/billing",
+    href: "/account/billing",
     keywords: ["billing", "invoice", "payment", "refund", "tax", "order", "account"],
   },
 ];
@@ -119,14 +119,14 @@ export const RECOMMENDED_GUIDES: RecommendedGuide[] = [
     id: "how-to-renew",
     title: "How to renew a domain",
     icon: "/help-support-dashboard/icons/icon-guide-renew.svg",
-    href: "/renew-a-domain",
+    href: "/domains/renew",
     keywords: ["renew", "expiration", "auto-renew"],
   },
   {
     id: "verify-contact",
     title: "Verify domain contact details",
     icon: "/help-support-dashboard/icons/icon-guide-verify.svg",
-    href: "/registrant-rights",
+    href: "/legal/registration",
     keywords: ["verify", "contact", "icann", "whois"],
   },
   {
@@ -140,7 +140,7 @@ export const RECOMMENDED_GUIDES: RecommendedGuide[] = [
     id: "transfer-domain",
     title: "Transfer a domain",
     icon: "/help-support-dashboard/icons/icon-guide-transfer.svg",
-    href: "/transfer-a-domain",
+    href: "/domains/transfer",
     keywords: ["transfer", "auth", "lock", "epp"],
   },
 ];
@@ -195,7 +195,7 @@ export const BOTTOM_HELP_CARDS: HelpActionCard[] = [
     description: "Get help from our support team.",
     icon: "/help-support-dashboard/icons/icon-action-contact.svg",
     buttonLabel: "Contact Support",
-    href: "/contact-support",
+    href: "/contact",
   },
   {
     id: "service-status",
@@ -203,7 +203,7 @@ export const BOTTOM_HELP_CARDS: HelpActionCard[] = [
     description: "Check the status of Zoiko Domains services.",
     icon: "/help-support-dashboard/icons/icon-action-status.svg",
     buttonLabel: "Service Status",
-    href: "/service-status",
+    href: "/status",
   },
   {
     id: "report-abuse",
@@ -211,7 +211,7 @@ export const BOTTOM_HELP_CARDS: HelpActionCard[] = [
     description: "Report domain abuse or policy violations.",
     icon: "/help-support-dashboard/icons/icon-action-abuse.svg",
     buttonLabel: "Report Abuse",
-    href: "/report-abuse",
+    href: "/abuse",
     external: true,
   },
 ];
@@ -222,22 +222,22 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     label: "My Domains",
     icon: "/help-support-dashboard/icons/icon-sidebar-domains.svg",
     children: [
-      { label: "Domain Portfolio", href: "/account-overview" },
-      { label: "Bulk Search", href: "/bulk-search" },
-      { label: "Premium Domains", href: "/premium-domains" },
+      { label: "Domain Portfolio", href: "/account" },
+      { label: "Bulk Search", href: "/domains/bulk-search" },
+      { label: "Premium Domains", href: "/domains/extensions" },
     ],
   },
   {
     id: "renewals",
     label: "Renewals & Recovery",
     icon: "/help-support-dashboard/icons/icon-sidebar-renewals.svg",
-    children: [{ label: "Renew a Domain", href: "/renew-a-domain" }],
+    children: [{ label: "Renew a Domain", href: "/domains/renew" }],
   },
   {
     id: "transfers",
     label: "Transfers",
     icon: "/help-support-dashboard/icons/icon-sidebar-transfers.svg",
-    children: [{ label: "Transfer a Domain", href: "/transfer-a-domain" }],
+    children: [{ label: "Transfer a Domain", href: "/domains/transfer" }],
   },
   {
     id: "dns-security",
@@ -245,7 +245,7 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     icon: "/help-support-dashboard/icons/icon-sidebar-dns.svg",
     children: [
       { label: "Manage DNS Records", href: "/manage-dns-records" },
-      { label: "WHOIS Lookup", href: "/lookup" },
+      { label: "WHOIS Lookup", href: "/domains/lookup" },
     ],
   },
   {
@@ -253,14 +253,14 @@ export const DOMAIN_MANAGEMENT_GROUPS: SidebarNavGroup[] = [
     label: "Websites & Email",
     icon: "/help-support-dashboard/icons/icon-sidebar-websites.svg",
     children: [
-      { label: "Websites & Email Overview", href: "/websites-email-dashboard" },
+      { label: "Websites & Email Overview", href: "/account/connections" },
     ],
   },
 ];
 
 export const HELP_SUPPORT_SUBITEMS = [
-  { id: "help-center", label: "Help Center", href: "/help-support-dashboard" },
-  { id: "contact-support", label: "Contact Support", href: "/contact-support" },
+  { id: "help-center", label: "Help Center", href: "/account/support" },
+  { id: "contact-support", label: "Contact Support", href: "/contact" },
   { id: "my-requests", label: "My Support Requests", href: "#support-requests" },
-  { id: "report-abuse", label: "Report Abuse", href: "/report-abuse", external: true },
+  { id: "report-abuse", label: "Report Abuse", href: "/abuse", external: true },
 ];

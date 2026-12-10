@@ -63,7 +63,7 @@ export default function StayReachable() {
 
           <div className="flex flex-wrap items-center gap-x-[22px] gap-y-[6px]">
             <Link
-              href="/nameservers"
+              href="/dns/nameservers"
               className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#0A6662] underline underline-offset-4 transition-colors hover:text-[#0A7C78]"
             >
               <span>Nameserver guidance</span>
@@ -76,7 +76,7 @@ export default function StayReachable() {
             </Link>
 
             <Link
-              href="/help-center"
+              href="/help"
               className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#0A6662] underline underline-offset-4 transition-colors hover:text-[#0A7C78]"
             >
               <span>Help Center</span>

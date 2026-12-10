@@ -40,19 +40,19 @@ export default function AlternativesSplit() {
 
             <div className="mt-1 flex flex-wrap gap-3">
               <Link
-                href="/domain-search"
+                href="/domains/search"
                 className="inline-flex h-12 items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 text-[16px] font-extrabold text-[#0B2236] transition hover:bg-[#5ae0d0]"
               >
                 Search standard domains
               </Link>
               <Link
-                href="/name-ideas"
+                href="/domains/search"
                 className="inline-flex h-12 items-center justify-center rounded-[12px] border border-white/45 px-5 text-[16px] font-bold text-white transition hover:bg-white/10"
               >
                 Get name ideas
               </Link>
               <Link
-                href="/all-extensions"
+                href="/domains/extensions"
                 className="inline-flex h-12 items-center justify-center rounded-[12px] border border-white/45 px-5 text-[16px] font-bold text-white transition hover:bg-white/10"
               >
                 Compare extensions

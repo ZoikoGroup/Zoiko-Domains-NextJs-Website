@@ -375,7 +375,7 @@ export default function SupportRequestSection() {
                   We use your details to respond to this request, as described
                   in our{" "}
                   <Link
-                    href="/privacy-policy"
+                    href="/legal/privacy"
                     className="font-bold text-[#0A6662] underline underline-offset-2 hover:text-[#0A7C78]"
                   >
                     Privacy Policy
@@ -573,7 +573,7 @@ export default function SupportRequestSection() {
             </p>
 
             <Link
-              href="/sign-in"
+              href="/login"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-[20px] pt-[10.1px] pb-[10.9px] font-sans text-[16px] leading-[24.8px] font-extrabold text-[#0B2236] transition-colors hover:bg-[#5ae0d0]"
             >
               Sign in

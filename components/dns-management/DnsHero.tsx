@@ -58,14 +58,14 @@ export default function DnsHero() {
 
               <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
                 <Link
-                  href="/domain-workspace"
+                  href="/account/domains"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-7 py-3.5 text-[17px] font-extrabold text-[#0B2236] transition hover:brightness-105"
                 >
                   Manage DNS
                 </Link>
 
                 <Link
-                  href="/find-domain-dashboard"
+                  href="/account"
                   className="inline-flex items-center gap-2 py-2.5 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Find your domain</span>

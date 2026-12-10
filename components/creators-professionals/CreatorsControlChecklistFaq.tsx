@@ -251,7 +251,7 @@ export default function CreatorsControlChecklistFaq() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img
@@ -263,7 +263,7 @@ export default function CreatorsControlChecklistFaq() {
                 </Link>
 
                 <Link
-                  href="/transfer-a-domain"
+                  href="/domains/transfer"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-3 text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Transfer a domain

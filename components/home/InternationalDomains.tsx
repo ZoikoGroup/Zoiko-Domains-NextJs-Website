@@ -49,7 +49,7 @@ function CcTldSearch() {
           {results.map((c) => (
             <motion.li key={c.tld} layout initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
               <Link
-                href={`/domain-search?tld=${encodeURIComponent(c.tld)}`}
+                href={`/domains/search?tld=${encodeURIComponent(c.tld)}`}
                 className={clsx(
                   "flex flex-wrap items-center justify-between gap-2 rounded-lg px-4 py-3 transition hover:brightness-[0.97]",
                   c.open ? "bg-slate-100" : "bg-amber-50",
@@ -85,7 +85,7 @@ export default function InternationalDomains() {
               <h2 className="mt-4 text-3xl font-extrabold !text-white sm:text-5xl sm:leading-[1.08]">Explore international domains</h2>
               <p className="mt-4 max-w-lg text-lg text-slate-300">Find a country-code domain and understand its registration requirements before you buy.</p>
               <Link
-                href="/international-domains"
+                href="/domains/extensions"
                 className="group mt-7 inline-flex items-center gap-3 rounded-lg bg-brand-400 px-6 py-3.5 text-base font-semibold text-ink-900 transition hover:-translate-y-0.5 hover:bg-brand-300"
               >
                 Browse country-code domains

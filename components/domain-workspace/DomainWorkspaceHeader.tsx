@@ -41,10 +41,10 @@ export default function DomainWorkspaceHeader({
     e.preventDefault();
     const trimmed = query.trim();
     if (!trimmed) {
-      router.push("/find-domain-dashboard");
+      router.push("/account");
       return;
     }
-    router.push(`/domain-search?q=${encodeURIComponent(trimmed)}`);
+    router.push(`/domains/search?q=${encodeURIComponent(trimmed)}`);
   };
 
   return (
@@ -205,7 +205,7 @@ export default function DomainWorkspaceHeader({
         </div>
 
         <Link
-          href="/shopping-cart"
+          href="/cart"
           aria-label={`Cart, ${cartBadgeCount} item`}
           className="relative flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >
@@ -220,7 +220,7 @@ export default function DomainWorkspaceHeader({
         </Link>
 
         <Link
-          href="/help-support-dashboard"
+          href="/account/support"
           aria-label="Help & Support"
           className="flex h-[44px] w-[44px] items-center justify-center rounded-[12px] hover:bg-[#F4F5EF]"
         >
@@ -253,25 +253,25 @@ export default function DomainWorkspaceHeader({
           {appsOpen && (
             <div className="absolute right-0 mt-2 w-52 rounded-[12px] border border-[#DDE1D7] bg-white p-2 shadow-lg">
               <Link
-                href="/find-domain-dashboard"
+                href="/account"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Find a Domain
               </Link>
               <Link
-                href="/contacts-verification"
+                href="/account/domains/example-com/verify-contact"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Contacts &amp; Verification
               </Link>
               <Link
-                href="/websites-email-dashboard"
+                href="/account/connections"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Websites &amp; Email
               </Link>
               <Link
-                href="/account-settings"
+                href="/account/settings"
                 className="block rounded-[8px] px-3 py-2 text-[13px] font-medium text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings
@@ -309,13 +309,13 @@ export default function DomainWorkspaceHeader({
                 <p className="text-[11.5px] text-[#5B6053]">jordan@example.net</p>
               </div>
               <Link
-                href="/account-settings"
+                href="/account/settings"
                 className="mt-1 block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Account Settings
               </Link>
               <Link
-                href="/shopping-cart"
+                href="/cart"
                 className="block rounded-[8px] px-3 py-2 text-[13px] text-[#252820] hover:bg-[#F4F5EF]"
               >
                 Shopping Cart

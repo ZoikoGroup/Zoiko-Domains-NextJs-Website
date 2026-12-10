@@ -71,7 +71,7 @@ export default function BusinessEmailSecurityPricingFaq() {
 
               <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1">
                 <Link
-                  href="/dns-management"
+                  href="/dns"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                 >
                   <span>Review DNS guidance</span>
@@ -82,7 +82,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                   />
                 </Link>
                 <Link
-                  href="/nameservers"
+                  href="/dns/nameservers"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                 >
                   <span>Nameservers</span>
@@ -193,7 +193,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                   from your provider.
                 </p>
                 <Link
-                  href="/account-settings"
+                  href="/account/settings"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                 >
                   <span>Account Security</span>
@@ -262,7 +262,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                 <li>Paid to Zoiko Domains</li>
               </ul>
               <Link
-                href="/pricing"
+                href="/domains/pricing"
                 className="mt-4 inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
               >
                 <span>Domain Pricing</span>
@@ -297,7 +297,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                 <li>Separate terms from your domain</li>
               </ul>
               <Link
-                href="/websites-email-dashboard"
+                href="/account/connections"
                 className="mt-4 inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
               >
                 <span>Zoiko Mail pricing</span>
@@ -369,7 +369,7 @@ export default function BusinessEmailSecurityPricingFaq() {
           <p className="mt-5 text-[16px] leading-[1.55] text-[#33475A]">
             Domain or DNS issue? Visit the{" "}
             <Link
-              href="/help-support-dashboard"
+              href="/account/support"
               className="font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
             >
               Help Center
@@ -421,7 +421,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                   <span>Explore Zoiko Mail</span>
                 </a>
                 <Link
-                  href="/domain-search"
+                  href="/domains/search"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] border border-white/45 px-6 py-[12.5px] text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   <img

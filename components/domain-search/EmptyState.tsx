@@ -99,7 +99,7 @@ export default function EmptyState({ onTryExample, onPickTld }: Props) {
               <h2 className="mt-3 text-3xl font-extrabold sm:text-[2.6rem]">Pick an ending, then add your name.</h2>
             </Reveal>
             <Reveal delay={0.1}>
-              <ArrowLink href="/all-extensions">View all domain extensions</ArrowLink>
+              <ArrowLink href="/domains/extensions">View all domain extensions</ArrowLink>
             </Reveal>
           </div>
 

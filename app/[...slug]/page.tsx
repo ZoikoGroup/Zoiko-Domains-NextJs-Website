@@ -3,71 +3,76 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowLeft, Construction } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
-import {
-  ecosystemLinks,
-  findLabelForPath,
-  footerGroups,
-  legalLinks,
-  mainNav,
-} from "@/lib/navigation";
+import { findLabelForPath } from "@/lib/navigation";
 
 type Props = { params: Promise<{ slug: string[] }> };
 
 export const dynamicParams = false;
 
-/**
- * Placeholder for nav/footer routes that don't have a dedicated page yet.
- * To build a real page: create app/<route>/page.tsx with components in components/<route>/.
- */
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
-  return { title: findLabelForPath("/" + slug.join("/")) ?? "Page" };
-}
-
-const ALIAS_REDIRECTS: Record<string, string> = {
-  "/cart": "/shopping-cart",
-  "/login": "/sign-in",
-  "/signin": "/sign-in",
-  "/manage-dns-records": "/dns-management",
-  "/track-a-transfer": "/track-transfer",
-  "/track-transfer_sign_in": "/track-transfer-sign-in",
-  "/track-transfer/sign-in": "/track-transfer-sign-in",
-  "/website-and-hosting": "/website-hosting",
+type RouteSpec = {
+  label: string;
+  indexable: boolean;
 };
 
-const CANONICAL_ROUTES = [
-  "/about-us",
-  "/account-security",
-  "/account-settings",
-  "/agencies-developers",
-  "/bulk-search",
-  "/business-email",
-  "/contacts-verification",
-  "/creators-professionals",
-  "/dns-management",
-  "/domain-faqs",
-  "/domain-search",
-  "/domain-workspace",
-  "/enterprise",
-  "/find-domain-dashboard",
-  "/glossary",
-  "/help-support-dashboard",
-  "/ideas-searched",
-  "/lookup",
-  "/name-ideas",
-  "/nameservers",
-  "/premium-domains",
-  "/pricing",
-  "/shopping-cart",
-  "/sign-in",
-  "/start-a-business",
-  "/track-transfer",
-  "/track-transfer-sign-in",
-  "/transfer-a-domain",
-  "/transfer-guide",
-  "/website-hosting",
-  "/websites-email-dashboard",
-];
+/**
+ * Remaining P0/P1 routes from Zoiko_Domains_URL_Path_Architecture_V1.0.docx
+ * that do not yet have a dedicated app/<route>/page.tsx.
+ */
+const DOC_PLACEHOLDER_ROUTES: Record<string, RouteSpec> = {
+  "/domains/bulk-search/results": { label: "Bulk Search Results", indexable: false },
+  "/domains/lookup/results": { label: "Lookup Result", indexable: false },
+  "/domains/pricing/compare": { label: "Pricing Comparison", indexable: false },
+  "/resources/search": { label: "Resource Search Results", indexable: false },
+  "/help/search": { label: "Help Search Results", indexable: false },
+  "/contact/confirmation": { label: "Contact Confirmation", indexable: false },
+  "/security/report/submit": { label: "Submit Security Report", indexable: false },
+  "/abuse/submit": { label: "Abuse Submission", indexable: false },
+  "/abuse/confirmation": { label: "Abuse Report Confirmation", indexable: false },
+  "/partners/inquire": { label: "Partner Inquiry Form", indexable: false },
+  "/legal/registration-data/request": { label: "Registration Data Request Form", indexable: false },
+  "/legal/privacy/request": { label: "Privacy Rights Request Form", indexable: false },
+  "/auth/passkey/enroll": { label: "Passkey Enrollment", indexable: false },
+  "/account/domains/export": { label: "Domain Export", indexable: false },
+  "/account/domains/bulk": { label: "Domain Bulk Actions", indexable: false },
+  "/account/renewals/expired": { label: "Expired Domains", indexable: false },
+  "/account/renewals/auto-renewal": { label: "Auto-Renewal Management", indexable: false },
+  "/account/renewals/history": { label: "Renewal History", indexable: false },
+  "/account/transfers/in/new": { label: "Start Transfer In", indexable: false },
+  "/account/connections/mail": { label: "Mail Connection", indexable: false },
+  "/account/connections/cloud": { label: "Cloud Connection", indexable: false },
+  "/account/connections/callback": { label: "Integration Return", indexable: false },
+  "/account/billing/invoices": { label: "Invoices", indexable: false },
+  "/account/billing/payment-methods": { label: "Payment Methods", indexable: false },
+  "/account/billing/profile": { label: "Billing Profile & Tax Details", indexable: false },
+  "/account/billing/transactions": { label: "Transaction History", indexable: false },
+  "/account/support/tickets": { label: "Support Tickets", indexable: false },
+  "/account/status": { label: "Account Status", indexable: false },
+  "/account/settings/profile": { label: "Profile Settings", indexable: false },
+  "/account/settings/security": { label: "Security Settings", indexable: false },
+  "/account/settings/security/methods": { label: "Passkeys and MFA", indexable: false },
+  "/account/settings/security/sessions": { label: "Active Sessions", indexable: false },
+  "/account/settings/security/recovery": { label: "Recovery Settings", indexable: false },
+  "/account/notifications": { label: "Notification Center", indexable: false },
+  "/account/settings/notifications": { label: "Notification Preferences", indexable: false },
+  "/account/settings/privacy": { label: "Privacy Preferences", indexable: false },
+  "/account/settings/privacy/requests": { label: "Data Export & Deletion", indexable: false },
+  "/account/settings/team": { label: "Team Access", indexable: false },
+  "/account/settings/activity": { label: "Audit Activity", indexable: false },
+  "/403": { label: "Access Denied (403)", indexable: false },
+  "/maintenance": { label: "Scheduled Maintenance", indexable: false },
+};
+
+const ALIAS_REDIRECTS: Record<string, string> = {
+  "/signin": "/login",
+  "/sign-in": "/login",
+  "/shopping-cart": "/cart",
+  "/about-us": "/about",
+  "/pricing": "/domains/pricing",
+  "/domain-search": "/domains/search",
+  "/transfer-a-domain": "/domains/transfer",
+  "/contact-support": "/contact",
+  "/help-center": "/help",
+};
 
 function resolveRedirectTarget(slug: string[]): string | null {
   const raw = "/" + slug.join("/");
@@ -81,45 +86,41 @@ function resolveRedirectTarget(slug: string[]): string | null {
   if (ALIAS_REDIRECTS[normalized]) {
     return ALIAS_REDIRECTS[normalized];
   }
-  if (CANONICAL_ROUTES.includes(normalized) && raw !== normalized) {
+  if (DOC_PLACEHOLDER_ROUTES[normalized] && raw !== normalized) {
     return normalized;
   }
   return null;
 }
 
-const EXISTING_STATIC_ROUTES = new Set([
-  "/",
-  ...CANONICAL_ROUTES,
-]);
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const fullPath = "/" + slug.join("/");
+  const spec = DOC_PLACEHOLDER_ROUTES[fullPath];
+  const title = spec?.label ?? findLabelForPath(fullPath) ?? "Page";
+
+  if (spec && !spec.indexable) {
+    return {
+      title,
+      robots: { index: false, follow: false },
+    };
+  }
+
+  return {
+    title,
+    alternates: { canonical: fullPath },
+  };
+}
 
 export function generateStaticParams(): { slug: string[] }[] {
   const paths = new Set<string>([
-    ...Object.keys(ALIAS_REDIRECTS).filter((p) => p !== "/track-transfer_sign_in"),
-    "/track-transfer_Sign_IN",
-    "/registrar-disclosures",
+    ...Object.keys(DOC_PLACEHOLDER_ROUTES),
+    ...Object.keys(ALIAS_REDIRECTS),
   ]);
-
-  for (const g of footerGroups) {
-    for (const l of g.links) paths.add(l.href.split("#")[0]);
-  }
-  for (const l of legalLinks) paths.add(l.href.split("#")[0]);
-  for (const l of ecosystemLinks) paths.add(l.href.split("#")[0]);
-  for (const n of mainNav) {
-    if ("columns" in n) {
-      paths.add(n.overview.href.split("#")[0]);
-      for (const c of n.columns) {
-        for (const i of c.items) paths.add(i.href.split("#")[0]);
-      }
-    }
-  }
 
   const paramsList: { slug: string[] }[] = [];
   for (const rawPath of paths) {
-    if (!rawPath || !rawPath.startsWith("/") || EXISTING_STATIC_ROUTES.has(rawPath)) {
-      continue;
-    }
     const slug = rawPath.slice(1).split("/").filter(Boolean);
-    if (slug.length > 0 && (resolveRedirectTarget(slug) || findLabelForPath("/" + slug.join("/")))) {
+    if (slug.length > 0) {
       paramsList.push({ slug });
     }
   }
@@ -132,22 +133,37 @@ export default async function PlaceholderPage({ params }: Props) {
   if (redirectTarget) {
     redirect(redirectTarget);
   }
+
   const fullPath = "/" + slug.join("/");
-  const label = findLabelForPath(fullPath);
+  const spec = DOC_PLACEHOLDER_ROUTES[fullPath];
+  const label = spec?.label ?? findLabelForPath(fullPath);
   if (!label) notFound();
 
   return (
     <>
-      <PageHero eyebrow="Coming soon" crumbs={[{ label }]} title={label} description="We're putting the finishing touches on this page. Check back soon." />
+      <PageHero
+        eyebrow="Coming soon"
+        crumbs={[{ label }]}
+        title={label}
+        description="We're putting the finishing touches on this page. Check back soon."
+      />
       <section className="bg-white py-20">
         <div className="container-x flex flex-col items-center text-center">
           <Construction className="h-14 w-14 text-brand-500" />
-          <p className="mt-4 max-w-md text-slate-600">In the meantime, you can search for a domain or explore our pricing.</p>
+          <p className="mt-4 max-w-md text-slate-600">
+            In the meantime, you can search for a domain or explore our pricing.
+          </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/" className="inline-flex items-center gap-2 rounded-xl bg-ink-900 px-6 py-3 font-semibold text-white transition hover:bg-brand-600">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 rounded-xl bg-ink-900 px-6 py-3 font-semibold text-white transition hover:bg-brand-600"
+            >
               <ArrowLeft className="h-4 w-4" /> Back home
             </Link>
-            <Link href="/pricing" className="rounded-xl border border-slate-300 px-6 py-3 font-semibold text-slate-900 transition hover:border-ink-900">
+            <Link
+              href="/domains/pricing"
+              className="rounded-xl border border-slate-300 px-6 py-3 font-semibold text-slate-900 transition hover:border-ink-900"
+            >
               View pricing
             </Link>
           </div>

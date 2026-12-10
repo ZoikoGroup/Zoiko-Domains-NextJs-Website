@@ -82,7 +82,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topic: "dns",
     topicLabel: "DNS",
     definition: "Maps a hostname to an IPv4 address.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
     seeAlso: [
       { label: "AAAA record", slug: "aaaa-record" },
       { label: "CNAME record", slug: "cname-record" },
@@ -95,7 +95,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topic: "dns",
     topicLabel: "DNS",
     definition: "Maps a hostname to an IPv6 address.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
     seeAlso: [{ label: "A record", slug: "a-record" }],
   },
   {
@@ -108,7 +108,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "Measures that protect sign-in and account access, such as supported multifactor authentication.",
     relatedGuide: {
       label: "Related guide: Account Security",
-      href: "/account-security",
+      href: "/security/account-protection",
     },
     seeAlso: [
       {
@@ -127,7 +127,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A secret used to authorize eligible domain transfers; handling depends on the extension. Never share it publicly.",
     note: "Never share it publicly or paste it into a search box.",
     noteVariant: "warning",
-    relatedGuide: { label: "Related guide: Transfer Guide", href: "/transfer-guide" },
+    relatedGuide: { label: "Related guide: Transfer Guide", href: "/resources/guides/domain-transfer" },
     seeAlso: [
       { label: "Domain transfer", slug: "domain-transfer" },
       { label: "Transfer lock", slug: "transfer-lock" },
@@ -141,7 +141,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Pricing & renewal",
     definition:
       "A setting that requests renewal before expiration under the applicable terms. It does not guarantee payment or renewal success.",
-    relatedGuide: { label: "Related guide: Renew a Domain", href: "/renew-a-domain" },
+    relatedGuide: { label: "Related guide: Renew a Domain", href: "/domains/renew" },
     seeAlso: [{ label: "Renewal", slug: "renewal" }],
   },
   {
@@ -152,7 +152,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "Country-code top-level domain, generally associated with a country or territory. Registration rules vary.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [
       { label: "TLD", slug: "tld" },
       { label: "gTLD", slug: "gtld" },
@@ -166,7 +166,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Maps one DNS name to another canonical name; it is not a web redirect.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
   },
   {
     slug: "delegation",
@@ -176,7 +176,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Assignment of DNS authority for a domain or subdomain to specified nameservers.",
-    relatedGuide: { label: "Related guide: Nameservers guide", href: "/nameservers" },
+    relatedGuide: { label: "Related guide: Nameservers guide", href: "/dns/nameservers" },
     seeAlso: [{ label: "Nameserver", slug: "nameserver" }],
   },
   {
@@ -187,7 +187,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Domain Name System: a distributed system that provides records for names, including address and mail routing information.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
   },
   {
     slug: "dnssec",
@@ -197,7 +197,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Security & privacy",
     definition:
       "DNS Security Extensions authenticate DNS data through signatures and a chain of trust; they do not encrypt website traffic.",
-    relatedGuide: { label: "Related guide: DNSSEC", href: "/dnssec" },
+    relatedGuide: { label: "Related guide: DNSSEC", href: "/dns/dnssec" },
     seeAlso: [
       { label: "DS record", slug: "ds-record" },
       { label: "DNS", slug: "dns" },
@@ -211,7 +211,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "A human-readable Internet name registered for a term subject to applicable rules; not perpetual ownership.",
-    relatedGuide: { label: "Related guide: Domain Search", href: "/domain-search" },
+    relatedGuide: { label: "Related guide: Domain Search", href: "/domains/search" },
     seeAlso: [
       { label: "TLD", slug: "tld" },
       { label: "Registrant", slug: "registrant" },
@@ -225,7 +225,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Security & privacy",
     definition:
       "Services or rules that limit exposure of registration data where supported; not a guarantee of anonymity.",
-    relatedGuide: { label: "Related guide: Domain Privacy", href: "/domain-privacy" },
+    relatedGuide: { label: "Related guide: Domain Privacy", href: "/security/domain-privacy" },
   },
   {
     slug: "domain-transfer",
@@ -237,7 +237,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A change of registrar for an eligible registered domain; not necessarily a change of DNS host or website.",
     relatedGuide: {
       label: "Related guide: Transfer a Domain",
-      href: "/transfer-a-domain",
+      href: "/domains/transfer",
     },
     seeAlso: [
       { label: "Authorization code", slug: "authorization-code" },
@@ -252,7 +252,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Security & privacy",
     definition:
       "Delegation Signer record: connects a parent zone to a child zone’s DNSSEC key material.",
-    relatedGuide: { label: "Related guide: DNSSEC", href: "/dnssec" },
+    relatedGuide: { label: "Related guide: DNSSEC", href: "/dns/dnssec" },
     seeAlso: [{ label: "DNSSEC", slug: "dnssec" }],
   },
   {
@@ -267,7 +267,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     noteVariant: "info",
     relatedGuide: {
       label: "Related guide: Renewal & Expiry policy",
-      href: "/renewal-and-expiry",
+      href: "/legal/renewals",
     },
     seeAlso: [
       { label: "Grace period", slug: "grace-period" },
@@ -283,7 +283,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Fully qualified domain name: a complete DNS name identifying a node in the DNS hierarchy.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
   },
   {
     slug: "grace-period",
@@ -297,7 +297,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     noteVariant: "info",
     relatedGuide: {
       label: "Related guide: Renewal & Expiry policy",
-      href: "/renewal-and-expiry",
+      href: "/legal/renewals",
     },
     seeAlso: [
       { label: "Expiration", slug: "expiration" },
@@ -312,7 +312,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "Generic top-level domain, such as .com or .org; eligibility and registration terms vary.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [
       { label: "TLD", slug: "tld" },
       { label: "ccTLD", slug: "cctld" },
@@ -328,7 +328,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A service that stores or runs a website or application; separate from domain registration.",
     relatedGuide: {
       label: "Related guide: Website & Hosting",
-      href: "/website-hosting",
+      href: "/ecosystem/zoiko-cloud",
     },
     seeAlso: [
       { label: "A record", slug: "a-record" },
@@ -343,7 +343,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "Internationalized domain name using supported non-ASCII characters, represented in DNS with an encoded form.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [{ label: "Punycode", slug: "punycode" }],
   },
   {
@@ -356,7 +356,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "Authentication using more than one distinct factor; supported methods depend on the identity service.",
     relatedGuide: {
       label: "Related guide: Account Security",
-      href: "/account-security",
+      href: "/security/account-protection",
     },
     seeAlso: [{ label: "Account security", slug: "account-security" }],
   },
@@ -367,7 +367,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topic: "dns",
     topicLabel: "DNS",
     definition: "Specifies mail exchange servers and priorities for a DNS name.",
-    relatedGuide: { label: "Related guide: Business Email", href: "/business-email" },
+    relatedGuide: { label: "Related guide: Business Email", href: "/ecosystem/zoiko-mail" },
     seeAlso: [
       { label: "SPF", slug: "spf" },
       { label: "TXT record", slug: "txt-record" },
@@ -381,7 +381,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "A DNS server that answers queries; authoritative nameservers serve records for a delegated zone.",
-    relatedGuide: { label: "Related guide: Nameservers guide", href: "/nameservers" },
+    relatedGuide: { label: "Related guide: Nameservers guide", href: "/dns/nameservers" },
     seeAlso: [
       { label: "Delegation", slug: "delegation" },
       { label: "Propagation", slug: "propagation" },
@@ -397,7 +397,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A domain offered under premium pricing or terms; acquisition and renewal costs may differ.",
     relatedGuide: {
       label: "Related guide: Premium Domains",
-      href: "/premium-domains",
+      href: "/domains/extensions",
     },
   },
   {
@@ -408,7 +408,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Common term for the time DNS changes take to become visible across caches; timing is not uniform.",
-    relatedGuide: { label: "Related guide: Nameservers guide", href: "/nameservers" },
+    relatedGuide: { label: "Related guide: Nameservers guide", href: "/dns/nameservers" },
     seeAlso: [
       { label: "TTL", slug: "ttl" },
       { label: "Nameserver", slug: "nameserver" },
@@ -422,7 +422,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "An encoding used in the ASCII-compatible representation of certain internationalized domain labels.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [{ label: "IDN", slug: "idn" }],
   },
   {
@@ -433,7 +433,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Security & privacy",
     definition:
       "Registration Data Access Protocol: a structured way to obtain registration data, subject to access and redaction rules.",
-    relatedGuide: { label: "Related guide: Domain Lookup", href: "/lookup" },
+    relatedGuide: { label: "Related guide: Domain Lookup", href: "/domains/lookup" },
     seeAlso: [{ label: "WHOIS", slug: "whois" }],
   },
   {
@@ -448,7 +448,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     noteVariant: "info",
     relatedGuide: {
       label: "Related guide: Renewal & Expiry policy",
-      href: "/renewal-and-expiry",
+      href: "/legal/renewals",
     },
   },
   {
@@ -461,7 +461,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "Person or organization holding registration rights under the applicable agreement.",
     relatedGuide: {
       label: "Related guide: Registrant Rights",
-      href: "/registrant-rights",
+      href: "/legal/registration",
     },
     seeAlso: [{ label: "Registrar", slug: "registrar" }],
   },
@@ -475,7 +475,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "Provider that registers and manages domain registrations through applicable registry arrangements.",
     note: "Zoiko Domains is a brand of Zoiko Tech Inc.; see the registration agreement for the applicable provider.",
     noteVariant: "info",
-    relatedGuide: { label: "Related guide: About Zoiko Domains", href: "/about-us" },
+    relatedGuide: { label: "Related guide: About Zoiko Domains", href: "/about" },
     seeAlso: [
       { label: "Registry", slug: "registry" },
       { label: "Registrant", slug: "registrant" },
@@ -489,7 +489,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "System and operator responsible for maintaining registrations in a top-level domain.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [
       { label: "Registrar", slug: "registrar" },
       { label: "TLD", slug: "tld" },
@@ -503,7 +503,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Pricing & renewal",
     definition:
       "Extension of a registration term after a successful renewal transaction under applicable terms.",
-    relatedGuide: { label: "Related guide: Renew a Domain", href: "/renew-a-domain" },
+    relatedGuide: { label: "Related guide: Renew a Domain", href: "/domains/renew" },
     seeAlso: [
       { label: "Auto-renewal", slug: "auto-renewal" },
       { label: "Expiration", slug: "expiration" },
@@ -517,7 +517,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Connected services",
     definition:
       "Sender Policy Framework: a DNS-published policy identifying authorized sending hosts for an email domain.",
-    relatedGuide: { label: "Related guide: Business Email", href: "/business-email" },
+    relatedGuide: { label: "Related guide: Business Email", href: "/ecosystem/zoiko-mail" },
     seeAlso: [
       { label: "MX record", slug: "mx-record" },
       { label: "TXT record", slug: "txt-record" },
@@ -531,7 +531,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "A name below another domain in the DNS hierarchy, such as shop.example.com.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
   },
   {
     slug: "tld",
@@ -541,7 +541,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "Registration",
     definition:
       "Top-level domain: the rightmost label of a domain name, such as com in example.com.",
-    relatedGuide: { label: "Related guide: All Extensions", href: "/pricing" },
+    relatedGuide: { label: "Related guide: All Extensions", href: "/domains/pricing" },
     seeAlso: [
       { label: "ccTLD", slug: "cctld" },
       { label: "gTLD", slug: "gtld" },
@@ -559,7 +559,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     noteVariant: "info",
     relatedGuide: {
       label: "Related guide: Website & Hosting",
-      href: "/website-hosting",
+      href: "/ecosystem/zoiko-cloud",
     },
   },
   {
@@ -572,7 +572,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A registration status or control that can prevent a registrar transfer; applicable rules vary.",
     note: "Requirements vary by extension and provider.",
     noteVariant: "info",
-    relatedGuide: { label: "Related guide: Domain Security", href: "/domain-security" },
+    relatedGuide: { label: "Related guide: Domain Security", href: "/security" },
     seeAlso: [{ label: "Domain transfer", slug: "domain-transfer" }],
   },
   {
@@ -583,7 +583,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "Time to live: a DNS cache lifetime value, generally expressed in seconds.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
     seeAlso: [{ label: "Propagation", slug: "propagation" }],
   },
   {
@@ -594,7 +594,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     topicLabel: "DNS",
     definition:
       "A DNS record carrying text, used by various verification and policy mechanisms.",
-    relatedGuide: { label: "Related guide: DNS Management", href: "/dns-management" },
+    relatedGuide: { label: "Related guide: DNS Management", href: "/dns" },
   },
   {
     slug: "whois",
@@ -606,7 +606,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       "A legacy protocol for requesting registration information; availability and disclosed data vary. RDAP is distinct.",
     note: "RDAP is a distinct protocol; the two are related but not synonyms.",
     noteVariant: "info",
-    relatedGuide: { label: "Related guide: Domain Lookup", href: "/lookup" },
+    relatedGuide: { label: "Related guide: Domain Lookup", href: "/domains/lookup" },
     seeAlso: [{ label: "RDAP", slug: "rdap" }],
   },
 ];

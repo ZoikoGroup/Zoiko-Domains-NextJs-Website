@@ -40,7 +40,7 @@ export default function AccountSecurityHero() {
 
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/account-settings"
+                  href="/account/settings"
                   className="inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[#3FD3C2] px-[26px] py-[13.5px] text-[16.5px] font-extrabold text-[#0B2236] transition hover:bg-[#5BE0D1]"
                 >
                   <img
@@ -62,7 +62,7 @@ export default function AccountSecurityHero() {
               <p className="mt-5 text-[15px] text-[#B9C7D2]">
                 Can’t sign in?{" "}
                 <Link
-                  href="/account-recovery"
+                  href="/auth/recovery"
                   className="font-bold text-[#3FD3C2] underline underline-offset-4 transition hover:text-[#5BE0D1]"
                 >
                   Recover access

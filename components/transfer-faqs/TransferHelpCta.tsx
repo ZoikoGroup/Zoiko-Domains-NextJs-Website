@@ -31,19 +31,19 @@ export default function TransferHelpCta() {
 
           <div className="flex flex-wrap items-center gap-[12px]">
             <Link
-              href="/contact-support"
+              href="/contact"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-[20px] py-[11.5px] font-sans text-[16px] leading-[24.8px] font-extrabold text-[#0B2236] transition-colors duration-150 hover:bg-[#5ae0d0]"
             >
               Contact Support
             </Link>
             <Link
-              href="/help-center"
+              href="/help"
               className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[20px] py-[10.5px] font-sans text-[16px] leading-[24.8px] font-bold text-white transition-colors duration-150 hover:bg-white/10"
             >
               Help Center
             </Link>
             <Link
-              href="/report-a-security-issue"
+              href="/security/report"
               className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[20px] py-[10.5px] font-sans text-[16px] leading-[24.8px] font-bold text-white transition-colors duration-150 hover:bg-white/10"
             >
               Report a security concern

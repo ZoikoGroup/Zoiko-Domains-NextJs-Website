@@ -10,21 +10,21 @@ const photoCards = [
   {
     title: "Check availability",
     description: "See if a name can be registered now — a separate check.",
-    href: "/domain-search",
+    href: "/domains/search",
     image: "/lookup/next-check-availability.webp",
     alt: "A winding road climbing green coastal hills",
   },
   {
     title: "Read the transfer guide",
     description: "Learn how transfers work. Eligibility is checked separately.",
-    href: "/transfer-guide",
+    href: "/resources/guides/domain-transfer",
     image: "/lookup/next-transfer-guide.webp",
     alt: "Fishing boats moored in a calm blue harbour",
   },
   {
     title: "My Domains",
     description: "Sign in to manage domains in your account.",
-    href: "/my-domains",
+    href: "/account/domains",
     image: "/lookup/next-my-domains.webp",
     alt: "A person in a dark coat beside a curved glass tower",
   },
@@ -35,14 +35,14 @@ const detailCards = [
     title: "Request registration data",
     description:
       "Guidance for asking a registrar or registry for nonpublic data. Disclosure isn’t guaranteed.",
-    href: "/registration-data-requests",
+    href: "/legal/registration-data",
     icon: "/lookup/icons/icon-next-data-request.svg",
   },
   {
     title: "Report abuse",
     description:
       "For phishing, malware or similar abuse. Not for ownership disputes.",
-    href: "/report-abuse",
+    href: "/abuse",
     icon: "/lookup/icons/icon-next-report-abuse.svg",
   },
 ];

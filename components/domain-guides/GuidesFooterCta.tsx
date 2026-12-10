@@ -35,13 +35,13 @@ export default function GuidesFooterCta() {
 
           <div className="flex flex-wrap items-center gap-[12px]">
             <Link
-              href="/domain-search"
+              href="/domains/search"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-[20px] pt-[13.33px] pb-[13.67px] font-sans text-[17px] leading-[26.35px] font-extrabold text-[#0B2236] transition-colors hover:bg-[#5ae0d0]"
             >
               Search domains
             </Link>
             <Link
-              href="/pricing"
+              href="/domains/pricing"
               className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[20px] pt-[12.33px] pb-[12.67px] font-sans text-[17px] leading-[26.35px] font-bold text-white transition-colors hover:bg-white/10"
             >
               See domain pricing
@@ -87,7 +87,7 @@ export default function GuidesFooterCta() {
               </p>
 
               <Link
-                href="/help-support-dashboard"
+                href="/account/support"
                 className="mt-[14px] inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] pt-[11.1px] pb-[11.9px] font-sans text-[16px] leading-[24.8px] font-extrabold text-white transition-colors hover:bg-[#086764]"
               >
                 Help Center

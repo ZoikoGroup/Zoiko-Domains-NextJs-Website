@@ -54,7 +54,7 @@ export default function DomainSecurityHero() {
                 <ManageSecurityButton variant="hero" />
 
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[24px] py-[12.5px] font-sans text-[17px] leading-[26.35px] font-bold text-white transition-colors duration-150 hover:bg-white/10"
                 >
                   See domain pricing
@@ -155,7 +155,7 @@ export default function DomainSecurityHero() {
                   View your domain security
                 </span>
                 <Link
-                  href="/account-security"
+                  href="/security/account-protection"
                   className="font-sans text-[14px] leading-[21.7px] font-bold text-[#0A6662] hover:underline"
                 >
                   Secure account →

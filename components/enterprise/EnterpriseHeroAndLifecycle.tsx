@@ -54,7 +54,7 @@ export default function EnterpriseHeroAndLifecycle() {
                 </a>
 
                 <Link
-                  href="/pricing"
+                  href="/domains/pricing"
                   className="inline-flex items-center gap-2 py-2.5 text-[17px] font-bold text-[#3FD3C2] underline underline-offset-4 transition hover:text-[#5BE0D1]"
                 >
                   <span>View domain pricing</span>
@@ -69,7 +69,7 @@ export default function EnterpriseHeroAndLifecycle() {
               <p className="mt-6 text-[15px] text-[#B9C7D2]">
                 Existing customer with an urgent issue?{" "}
                 <Link
-                  href="/contact-support"
+                  href="/contact"
                   className="font-bold text-[#3FD3C2] underline underline-offset-4 transition hover:text-[#5BE0D1]"
                 >
                   Use support instead

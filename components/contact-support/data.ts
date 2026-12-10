@@ -22,7 +22,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "You can check availability across extensions and see registration fees upfront before checking out.",
     guidanceLinkLabel: "Open Domain Search",
-    guidanceHref: "/domain-search",
+    guidanceHref: "/domains/search",
   },
   {
     value: "transfers",
@@ -31,7 +31,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "Review transfer unlock rules, authorization codes, and DNS continuity steps right here or in our transfer guide.",
     guidanceLinkLabel: "View Transfer Guide",
-    guidanceHref: "/transfer-guide",
+    guidanceHref: "/resources/guides/domain-transfer",
   },
   {
     value: "dns",
@@ -40,7 +40,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "Keep existing email MX and TXT records intact when updating web hosting A or CNAME records.",
     guidanceLinkLabel: "Explore DNS Management",
-    guidanceHref: "/dns-management",
+    guidanceHref: "/dns",
   },
   {
     value: "renewals",
@@ -49,7 +49,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "Renewal fees and grace rules depend on the domain extension and billing schedule.",
     guidanceLinkLabel: "See Domain Pricing",
-    guidanceHref: "/pricing",
+    guidanceHref: "/domains/pricing",
   },
   {
     value: "privacy",
@@ -58,7 +58,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "Policy-based redaction and optional privacy services vary by registry policy and market.",
     guidanceLinkLabel: "View Domain Privacy",
-    guidanceHref: "/domain-privacy",
+    guidanceHref: "/security/domain-privacy",
   },
   {
     value: "billing",
@@ -67,7 +67,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "You can continue submitting your general question below, or sign in to view account billing records.",
     guidanceLinkLabel: "Sign in to Account",
-    guidanceHref: "/sign-in",
+    guidanceHref: "/login",
   },
 ];
 
@@ -75,14 +75,14 @@ export const URGENT_LINKS = [
   {
     title: "Can’t sign in?",
     subtitle: "Get account security help",
-    href: "/domain-security",
+    href: "/security",
     icon: "/contact-support/icons/urgent-signin.svg",
     arrow: "/contact-support/icons/urgent-arrow-1.svg",
   },
   {
     title: "Report abuse",
     subtitle: "Phishing, malware or other misuse",
-    href: "/report-abuse",
+    href: "/abuse",
     icon: "/contact-support/icons/urgent-abuse.svg",
     arrow: "/contact-support/icons/urgent-arrow-2.svg",
   },
@@ -92,13 +92,13 @@ export const HELPFUL_RESOURCES = [
   {
     title: "Help Center",
     subtitle: "Search reviewed help across every topic.",
-    href: "/help-support-dashboard",
+    href: "/account/support",
     arrow: "/contact-support/icons/aside-arrow-1.svg",
   },
   {
     title: "Domain FAQs",
     subtitle: "Short answers to common questions.",
-    href: "/transfer-faqs",
+    href: "/help/categories/transfers",
     arrow: "/contact-support/icons/aside-arrow-2.svg",
   },
 ] as const;
@@ -110,13 +110,13 @@ export const WHAT_HAPPENS_NEXT = [
 ] as const;
 
 export const SELF_SERVICE_LINKS = [
-  { label: "Help Center", href: "/help-support-dashboard" },
-  { label: "Domain FAQs", href: "/transfer-faqs" },
-  { label: "Domain Guides", href: "/domain-guides" },
+  { label: "Help Center", href: "/account/support" },
+  { label: "Domain FAQs", href: "/help/categories/transfers" },
+  { label: "Domain Guides", href: "/resources/guides" },
 ] as const;
 
 export const LEGAL_POLICY_LINKS = [
   { label: "Domain disputes", href: "/domain-disputes" },
-  { label: "Registration data requests", href: "/registration-data-requests" },
-  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Registration data requests", href: "/legal/registration-data" },
+  { label: "Privacy Policy", href: "/legal/privacy" },
 ] as const;

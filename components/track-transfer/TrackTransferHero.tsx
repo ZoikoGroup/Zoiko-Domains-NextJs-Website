@@ -388,7 +388,7 @@ export default function TrackTransferHero({
                   </ul>
 
                   <Link
-                    href="/sign-in"
+                    href="/login"
                     className="mt-5 flex w-full items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[17px] font-extrabold text-white transition hover:bg-[#0A6662]"
                   >
                     Sign in to track transfers
@@ -408,7 +408,7 @@ export default function TrackTransferHero({
                       used at checkout. Haven’t started one yet?
                     </p>
                     <Link
-                      href="/transfer-a-domain"
+                      href="/domains/transfer"
                       className="mt-2 inline-flex items-center gap-1.5 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                     >
                       <span>Transfer a domain</span>

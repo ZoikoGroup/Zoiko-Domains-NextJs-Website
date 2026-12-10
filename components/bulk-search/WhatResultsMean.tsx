@@ -101,13 +101,13 @@ export default function WhatResultsMean() {
 
           <div className="flex flex-wrap items-center gap-3">
             <Link
-              href="/pricing"
+              href="/domains/pricing"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-[11.5px] text-[16px] font-extrabold text-white transition hover:bg-[#086764]"
             >
               View domain pricing
             </Link>
             <Link
-              href="/all-extensions"
+              href="/domains/extensions"
               className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-5 py-[10.5px] text-[16px] font-bold text-[#0B2236] transition hover:border-[#0B2236]"
             >
               Compare extensions
