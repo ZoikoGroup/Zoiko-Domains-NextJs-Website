@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ChevronDown, X, User, LifeBuoy, ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import clsx from "clsx";
-import Logo from "@/components/ui/Logo";
+import { LogoBadge } from "@/components/ui/Logo";
 import { mainNav } from "@/lib/navigation";
 import { EcosystemMenu, RegionMenu } from "./TopBar";
 
@@ -43,7 +43,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
             transition={{ type: "spring", damping: 30, stiffness: 300 }}
           >
             <div className="flex h-16 items-center justify-between border-b border-white/10 px-4">
-              <Logo />
+              <LogoBadge />
               <button
                 type="button"
                 onClick={onClose}
