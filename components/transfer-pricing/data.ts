@@ -675,7 +675,7 @@ export const PATH_CARDS = [
       "paying again.",
     ],
     ctaLabel: "Track a transfer",
-    href: "/account/transfers",
+    href: "/login",
     image: "/transfer-pricing/path-started-2c89a4.webp",
     alt: "Sailboats at anchor in a calm bay at sunrise",
   },

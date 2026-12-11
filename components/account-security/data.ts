@@ -129,7 +129,7 @@ export const THREE_STEPS: StepItem[] = [
 
 export const SEPARATE_CONTROLS_LINKS = [
   { label: "Domain Security", href: "/security" },
-  { label: "My Domains", href: "/account/domains" },
+  { label: "My Domains", href: "/login" },
   { label: "Domain Privacy", href: "/security/domain-privacy" },
   { label: "DNSSEC", href: "/dns/dnssec" },
 ];

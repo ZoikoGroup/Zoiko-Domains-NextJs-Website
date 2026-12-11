@@ -70,7 +70,7 @@ export const mainNav: MainNavItem[] = [
       {
         title: "Manage your domains",
         items: [
-          { label: "My Domains", href: "/account/domains", icon: Folder, description: "Sign in to manage your names" },
+          { label: "My Domains", href: "/login", icon: Folder, description: "Sign in to manage your names" },
           { label: "Renew a Domain", href: "/domains/renew", icon: RefreshCw, description: "Keep your name active" },
           { label: "Domain Name Ideas", href: "/domains/search", icon: Lightbulb, description: "Suggestions from your keywords" },
         ],
@@ -106,7 +106,7 @@ export const mainNav: MainNavItem[] = [
       {
         title: "Manage your transfer",
         items: [
-          { label: "Track a Transfer", href: "/account/transfers", icon: MapPin, description: "See status and next steps" },
+          { label: "Track a Transfer", href: "/login", icon: MapPin, description: "See status and next steps" },
           { label: "Transfer Pricing", href: "/domains/pricing", icon: Tag, description: "Costs before you commit" },
           { label: "Transfer FAQs", href: "/help/categories/transfers", icon: CircleHelp, description: "Answers to common questions" },
         ],

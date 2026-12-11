@@ -14,7 +14,7 @@ export default function TransferLockPage() {
       crumbs={[{ label: "Security", href: "/security" }, { label: "Transfer Lock" }]}
       title="Registrar transfer lock"
       description="Keep your domain locked against unauthorized registrar transfers. Unlocking requires authenticated account access and step-up verification."
-      primaryCta={{ label: "Manage domain locks", href: "/account/domains" }}
+      primaryCta={{ label: "Manage domain locks", href: "/login" }}
       secondaryCta={{ label: "Account protection", href: "/security/account-protection" }}
       cards={[
         { title: "Default Lock Protection", description: "Eligible domains are locked automatically upon registration or transfer-in.", href: "/security", ctaLabel: "Security overview" },

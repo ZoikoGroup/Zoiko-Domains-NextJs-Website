@@ -114,7 +114,7 @@ export default function SearchStepper({ current }: { current: number }) {
             Prices for <strong className="text-slate-900">United States · USD</strong>
           </p>
           <MarketPicker />
-          <Link href="/login" className="rounded-lg bg-ink-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-ink-700 sm:text-sm">
+          <Link href="/checkout" className="rounded-lg bg-ink-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-ink-700 sm:text-sm">
             Cart (
             <motion.span key={items.length} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="inline-block">
               {items.length}

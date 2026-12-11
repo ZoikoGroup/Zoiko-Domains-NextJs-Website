@@ -113,7 +113,7 @@ export default function Header() {
 
           <div className="flex items-center gap-2">
             <Link
-              href="/login"
+              href="/checkout"
               aria-label="Cart, 0 items"
               className="group relative grid h-11 w-11 place-items-center rounded-xl border border-white/15 bg-white/[0.03] text-slate-100 transition hover:border-brand-400/60 hover:bg-brand-400/10 hover:text-white"
             >

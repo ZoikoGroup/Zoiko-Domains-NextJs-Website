@@ -89,7 +89,7 @@ export const TASK_PATHWAYS: TaskPathway[] = [
     label: "MANAGE",
     title: "Manage domains",
     description: "Access domains you are authorized to manage.",
-    href: "/account/domains",
+    href: "/login",
     image: "/agencies-developers/task-manage-model.webp",
     imageAlt: "Architectural workspace model representing ongoing domain management",
   },
@@ -168,7 +168,7 @@ export const CHECKLIST_STEPS: ChecklistStep[] = [
     description:
       "Confirm the client holds direct account access, recovery methods, renewal dates, and a summary of DNS and provider links.",
     linkLabel: "Review domain workspace",
-    linkHref: "/account/domains",
+    linkHref: "/login",
   },
 ];
 

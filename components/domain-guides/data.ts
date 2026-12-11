@@ -245,7 +245,7 @@ export const ALL_GUIDES: readonly GuideItem[] = [
     image: "/domain-guides/lib-business-email.webp",
     libraryImage: "/domain-guides/lib-business-email.webp",
     imageAlt: "Clean studio desk workspace",
-    actionHref: "/account/connections",
+    actionHref: "/login",
     actionLabel: "Explore website & email options",
     keyTakeaways: [
       "MX records tell sending mail servers where to deliver messages for @yourdomain.",

@@ -63,7 +63,7 @@ const AUTH_STEPS: Record<string, FormFlowProps> = {
     submitLabel: "Verify & continue",
     successTitle: "Verification complete",
     successMessage: "Your session has been verified.",
-    nextAction: { label: "Go to Account", href: "/account" },
+    nextAction: { label: "Go to Account", href: "/login" },
     secondaryLink: { label: "Use recovery challenge", href: "/auth/recovery" },
   },
   recovery: {
@@ -113,7 +113,7 @@ const AUTH_STEPS: Record<string, FormFlowProps> = {
     submitLabel: "Accept invitation",
     successTitle: "Invitation accepted",
     successMessage: "You now have access to the shared workspace.",
-    nextAction: { label: "Open Account", href: "/account" },
+    nextAction: { label: "Open Account", href: "/login" },
   },
   callback: {
     eyebrow: "Identity",
@@ -124,7 +124,7 @@ const AUTH_STEPS: Record<string, FormFlowProps> = {
     submitLabel: "Continue to Account",
     successTitle: "Signed in",
     successMessage: "Your session is active.",
-    nextAction: { label: "Go to Account", href: "/account" },
+    nextAction: { label: "Go to Account", href: "/login" },
   },
 };
 

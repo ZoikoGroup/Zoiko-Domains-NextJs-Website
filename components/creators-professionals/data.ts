@@ -259,7 +259,7 @@ export const CONTROL_CARDS: ControlCard[] = [
     title: "Manage your domain",
     description: "View domain and DNS settings in your account.",
     icon: "/creators-professionals/icons/icon-control-manage.svg",
-    links: [{ label: "My Domains", href: "/account/domains" }],
+    links: [{ label: "My Domains", href: "/login" }],
   },
   {
     title: "Protect your access",

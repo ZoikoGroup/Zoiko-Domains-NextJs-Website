@@ -29,7 +29,7 @@ export default function HelpCenterBottom() {
 
             <div className="mt-[15px] flex flex-wrap items-center gap-[12px]">
               <Link
-                href="/account/domains"
+                href="/login"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] pt-[11.09px] pb-[11.91px] font-sans text-[16px] leading-[24.8px] font-extrabold text-white"
               >
                 My Domains

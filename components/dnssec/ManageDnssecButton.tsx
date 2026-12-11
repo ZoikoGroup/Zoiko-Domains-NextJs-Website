@@ -71,7 +71,7 @@ export default function ManageDnssecButton({ className = "" }: { className?: str
                 Sign in to continue
               </Link>
               <Link
-                href="/account/domains"
+                href="/login"
                 className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-4 py-3 font-sans text-[15px] font-bold text-[#0B2236] hover:bg-[#F7FAFB]"
               >
                 Workspace preview

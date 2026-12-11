@@ -14,7 +14,7 @@ export default function ThirdPartyServicesPage() {
       crumbs={[{ label: "Ecosystem", href: "/ecosystem" }, { label: "Third-Party Services" }]}
       title="Connect any website or email provider"
       description="Use standard A, AAAA, CNAME, MX, and TXT records—or custom nameservers—to connect your domain to any third-party service."
-      primaryCta={{ label: "Open DNS workspace", href: "/account/dns" }}
+      primaryCta={{ label: "Open DNS workspace", href: "/login" }}
       secondaryCta={{ label: "Nameservers guide", href: "/dns/nameservers" }}
       cards={[
         { title: "Website & CDN Setup", description: "Point root and www records to your external host or CDN.", href: "/dns", ctaLabel: "DNS management" },

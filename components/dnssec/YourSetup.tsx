@@ -56,7 +56,7 @@ export default function YourSetup() {
 
               <div className="mt-auto pt-[28px] lg:pt-[75px]">
                 <Link
-                  href="/account/domains"
+                  href="/login"
                   className="inline-flex items-center gap-[8px] py-[9.5px] font-sans text-[16px] leading-[24.8px] font-bold text-[#0A6662] underline underline-offset-4 transition-colors hover:text-[#0A7C78]"
                 >
                   <span>Review setup</span>

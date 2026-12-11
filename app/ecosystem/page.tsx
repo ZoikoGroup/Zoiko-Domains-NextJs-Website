@@ -14,7 +14,7 @@ export default function EcosystemOverviewPage() {
       crumbs={[{ label: "Ecosystem" }]}
       title="Connect your domain across Zoiko and beyond"
       description="Your domain stays portable and registrar-neutral. Optionally connect Zoiko Mail, Zoiko Cloud, or any third-party host."
-      primaryCta={{ label: "Manage connections", href: "/account/connections" }}
+      primaryCta={{ label: "Manage connections", href: "/login" }}
       secondaryCta={{ label: "DNS overview", href: "/dns" }}
       cards={[
         { title: "Zoiko Mail", description: "Optional business email hosting connected cleanly via MX, SPF, and DKIM.", href: "/ecosystem/zoiko-mail", ctaLabel: "Explore Zoiko Mail" },

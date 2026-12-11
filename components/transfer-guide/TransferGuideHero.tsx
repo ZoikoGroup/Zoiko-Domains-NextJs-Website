@@ -65,7 +65,7 @@ export default function TransferGuideHero() {
                 </Link>
 
                 <Link
-                  href="/account/transfers"
+                  href="/login"
                   className="inline-flex items-center gap-2 py-2.5 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Track a Transfer</span>

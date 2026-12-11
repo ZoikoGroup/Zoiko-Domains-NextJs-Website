@@ -163,7 +163,7 @@ export const DOMAIN_FAQS: DomainFaqItem[] = [
     answer:
       "Once a transfer is initiated, you can view live registry status updates, pending approval prompts, and estimated completion steps on the Track My Transfer page or inside your domain workspace.",
     relatedLabel: "Track your transfer",
-    relatedHref: "/account/transfers",
+    relatedHref: "/login",
   },
 
   // DNS & nameservers
