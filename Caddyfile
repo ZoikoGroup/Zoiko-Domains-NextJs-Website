@@ -81,16 +81,19 @@ https://zoikodomains.com {
 	redir /your-privacy-choices /privacy-choices 301
 	redir /sign-in /login 301
 	redir /signin /login 301
-	redir /shopping-cart /login 302
-	redir /cart /login 302
-	redir /account-overview /account 301
-	redir /domain-workspace /account/domains 301
+	redir /shopping-cart /checkout 302
+	redir /cart /checkout 302
+	redir /account-overview /login 302
+	redir /domain-workspace /login 302
 	redir /account-settings /login 302
 	redir /account/settings /login 302
-	redir /help-support-dashboard /account/support 301
-	redir /websites-email-dashboard /account/connections 301
-	redir /track-transfer /account/transfers 301
-	redir /track-a-transfer /account/transfers 301
+	# The account dashboard is a separate app: send every /account URL to sign-in.
+	redir /account /login 302
+	redir /account/* /login 302
+	redir /help-support-dashboard /login 302
+	redir /websites-email-dashboard /login 302
+	redir /track-transfer /login 302
+	redir /track-a-transfer /login 302
 	redir /account-recovery /auth/recovery 301
 
 	# 5. Private, transactional, and noindex response headers

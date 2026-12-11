@@ -205,7 +205,7 @@ export default function TransferDomainStepsAndFaq() {
                 authorization code by email or chat.
               </p>
               <Link
-                href="/account/support"
+                href="/login"
                 className="mt-1 inline-flex w-full items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[16px] font-extrabold text-[#0B2236] transition hover:brightness-105"
               >
                 Contact Support

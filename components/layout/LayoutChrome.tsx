@@ -13,11 +13,6 @@ export default function LayoutChrome({
 }) {
   const pathname = usePathname();
   const isDashboard =
-    pathname.startsWith("/account/connections") ||
-    pathname.startsWith("/account/support") ||
-    pathname.startsWith("/account/domains/example-com/verify-contact") ||
-    pathname.startsWith("/account") ||
-    pathname.startsWith("/account/domains") ||
     pathname.startsWith("/login");
 
   if (isDashboard) {

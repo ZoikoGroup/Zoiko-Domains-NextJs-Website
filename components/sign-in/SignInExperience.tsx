@@ -38,7 +38,7 @@ export default function SignInExperience() {
       type: "success",
       text: "Signing in to your Zoiko Domains workspace…",
     });
-    router.push("/account/domains");
+    router.push("/login");
   };
 
   const handleRegisterSubmit = (e: React.FormEvent) => {
@@ -265,7 +265,7 @@ export default function SignInExperience() {
                 <div className="space-y-2.5">
                   <button
                     type="button"
-                    onClick={() => router.push("/account/domains")}
+                    onClick={() => router.push("/login")}
                     className="flex h-[50px] w-full items-center gap-5 rounded-[6px] border border-[#D9DFEA] bg-white px-[18px] text-left transition hover:bg-[#F9FBFD]"
                   >
                     <img
@@ -283,7 +283,7 @@ export default function SignInExperience() {
 
                   <button
                     type="button"
-                    onClick={() => router.push("/account/domains")}
+                    onClick={() => router.push("/login")}
                     className="flex h-[50px] w-full items-center gap-5 rounded-[6px] border border-[#D9DFEA] bg-white px-[18px] text-left transition hover:bg-[#F9FBFD]"
                   >
                     <img
@@ -488,7 +488,7 @@ export default function SignInExperience() {
                 Accessibility
               </Link>
               <span className="px-2 text-[#9CA3AF]">•</span>
-              <Link href="/account/support" className="hover:underline">
+              <Link href="/login" className="hover:underline">
                 Help
               </Link>
             </nav>

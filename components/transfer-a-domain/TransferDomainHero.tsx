@@ -184,7 +184,7 @@ export default function TransferDomainHero() {
                           Create an account
                         </Link>
                         <Link
-                          href="/account/support"
+                          href="/login"
                           className="text-[13.5px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                         >
                           Forgot password?
@@ -299,7 +299,7 @@ export default function TransferDomainHero() {
 
               <div className="mt-3">
                 <Link
-                  href="/account/transfers"
+                  href="/login"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Already started? Track a Transfer</span>

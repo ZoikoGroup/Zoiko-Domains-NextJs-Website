@@ -82,7 +82,7 @@ export default function TransferGuideContinuityAndFaq() {
           <p className="text-[16px] leading-[1.55] text-[#33475A]">
             This guide never changes DNS or migrates services. Need a hand?{" "}
             <Link
-              href="/account/support"
+              href="/login"
               className="font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
             >
               Contact Support
@@ -173,13 +173,13 @@ export default function TransferGuideContinuityAndFaq() {
             </div>
             <div className="flex flex-wrap gap-2.5">
               <Link
-                href="/account/support"
+                href="/login"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-2.5 text-[15px] font-extrabold text-[#0B2236] transition hover:brightness-105"
               >
                 Contact Support
               </Link>
               <Link
-                href="/account/transfers"
+                href="/login"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-2 text-[15px] font-bold text-white transition hover:bg-white/10"
               >
                 Track a Transfer
@@ -242,13 +242,13 @@ export default function TransferGuideContinuityAndFaq() {
             <div className="space-y-3">
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/account/transfers"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[16px] font-extrabold text-white transition hover:bg-[#0A6662]"
                 >
                   Track a Transfer
                 </Link>
                 <Link
-                  href="/account/domains"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-5 py-2.5 text-[16px] font-bold text-[#0B2236] transition hover:bg-[#F7FAFB]"
                 >
                   My Domains
@@ -346,7 +346,7 @@ export default function TransferGuideContinuityAndFaq() {
               </h3>
               <div className="flex flex-col gap-2">
                 <Link
-                  href="/account/support"
+                  href="/login"
                   className="inline-flex items-center gap-2 text-[16px] font-bold text-[#3FD3C2] underline hover:text-white"
                 >
                   <span>Transfer FAQs</span>
@@ -357,7 +357,7 @@ export default function TransferGuideContinuityAndFaq() {
                   />
                 </Link>
                 <Link
-                  href="/account/support"
+                  href="/login"
                   className="inline-flex items-center gap-2 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Help Center</span>

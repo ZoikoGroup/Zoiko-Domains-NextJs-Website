@@ -204,7 +204,7 @@ export default function PrivacyEligibilityChecker() {
 
             <div className="mt-[13px] flex flex-col">
               <Link
-                href="/account/support"
+                href="/login"
                 className="inline-flex items-center gap-[8px] pt-[9.09px] pb-[9.91px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors hover:text-[#6ae3d5]"
               >
                 <span>Help Center</span>

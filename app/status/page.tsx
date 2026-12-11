@@ -14,7 +14,7 @@ export default function ServiceStatusPage() {
       crumbs={[{ label: "Trust Center", href: "/trust" }, { label: "Service Status" }]}
       title="All core services operational"
       description="Real-time operational summary for Zoiko Domains discovery, checkout, authoritative DNS, and customer portal."
-      primaryCta={{ label: "Account Status", href: "/account/status" }}
+      primaryCta={{ label: "Account Status", href: "/login" }}
       secondaryCta={{ label: "Contact Support", href: "/contact" }}
       cards={[
         { badge: "Operational", title: "Domain Search & Lookup", description: "Real-time availability checks and RDAP registration-data lookups are operating normally." },

@@ -123,3 +123,26 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Checkout flow palette (Zoiko checkout design) */
+@theme {
+  --color-ck-ink: #242821; /* primary dark: text, completed steps, banners */
+  --color-ck-lime: #d7ed36; /* accent: active step, checks, highlights */
+  --color-ck-lime-soft: #f1f8c4;
+  --color-ck-teal: #17786b; /* primary action buttons */
+  --color-ck-teal-dark: #116358;
+  --color-ck-cream: #f3f5ec; /* soft panels */
+  --color-ck-line: #dfe3d6;
+
+  --animate-ck-shake: ck-shake 0.4s ease-in-out;
+  @keyframes ck-shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+  }
+}
+
+@keyframes ck-shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}

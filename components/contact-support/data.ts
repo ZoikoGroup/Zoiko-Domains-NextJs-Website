@@ -92,7 +92,7 @@ export const HELPFUL_RESOURCES = [
   {
     title: "Help Center",
     subtitle: "Search reviewed help across every topic.",
-    href: "/account/support",
+    href: "/login",
     arrow: "/contact-support/icons/aside-arrow-1.svg",
   },
   {
@@ -110,7 +110,7 @@ export const WHAT_HAPPENS_NEXT = [
 ] as const;
 
 export const SELF_SERVICE_LINKS = [
-  { label: "Help Center", href: "/account/support" },
+  { label: "Help Center", href: "/login" },
   { label: "Domain FAQs", href: "/help/categories/transfers" },
   { label: "Domain Guides", href: "/resources/guides" },
 ] as const;

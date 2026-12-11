@@ -15,9 +15,9 @@ export default function ComplaintsPage() {
       title="Complaints and escalation process"
       description="If an issue has not been resolved through standard support, follow our structured escalation path."
       primaryCta={{ label: "Contact Support", href: "/contact" }}
-      secondaryCta={{ label: "Account Support", href: "/account/support" }}
+      secondaryCta={{ label: "Account Support", href: "/login" }}
       cards={[
-        { badge: "Step 1", title: "Open a Support Ticket", description: "Start with our support team so your case is documented with a ticket ID.", href: "/account/support/tickets/new", ctaLabel: "Create ticket" },
+        { badge: "Step 1", title: "Open a Support Ticket", description: "Start with our support team so your case is documented with a ticket ID.", href: "/login", ctaLabel: "Create ticket" },
         { badge: "Step 2", title: "Request Formal Review", description: "Reference your existing ticket ID when requesting an escalation review.", href: "/contact", ctaLabel: "Contact us" },
         { badge: "Step 3", title: "Registry / Dispute Policies", description: "Review applicable registrar terms and domain dispute procedures.", href: "/legal/domain-disputes", ctaLabel: "Domain disputes" },
       ]}

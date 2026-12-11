@@ -204,7 +204,7 @@ export default function DnsControlAndFaq() {
                     />
                   </Link>
                   <Link
-                    href="/account/support"
+                    href="/login"
                     className="flex items-center gap-2 py-2 text-[16px] font-bold text-white underline"
                   >
                     <span>Help Center</span>
@@ -251,7 +251,7 @@ export default function DnsControlAndFaq() {
 
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/account/domains"
+                href="/login"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-7 py-3.5 text-[17px] font-extrabold text-[#0B2236] transition hover:brightness-105"
               >
                 Manage DNS

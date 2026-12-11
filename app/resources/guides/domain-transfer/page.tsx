@@ -65,7 +65,7 @@ export default function TransferGuidePage() {
                   Check transfer eligibility
                 </Link>
                 <Link
-                  href="/account/support"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-2.5 text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Get help

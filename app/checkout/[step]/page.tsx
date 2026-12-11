@@ -1,27 +1,13 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import DetailsStep from "@/components/checkout/DetailsStep";
+import PaymentStep from "@/components/checkout/PaymentStep";
+import CompleteStep from "@/components/checkout/CompleteStep";
 import FormFlowPage, { type FormFlowProps } from "@/components/templates/FormFlowPage";
 
 type Props = { params: Promise<{ step: string }> };
 
 const CHECKOUT_STEPS: Record<string, FormFlowProps> = {
-  registrant: {
-    eyebrow: "Checkout · Step 1",
-    crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Registrant" }],
-    title: "Registrant contact details",
-    description: "Provide accurate registrant details required by registry policy.",
-    fields: [
-      { name: "fullName", label: "Registrant full name", placeholder: "Alex Morgan", required: true },
-      { name: "org", label: "Organization (optional)", placeholder: "Zoiko Tech Inc." },
-      { name: "email", label: "Registrant email", type: "email", placeholder: "registrant@example.com", required: true },
-      { name: "country", label: "Country / Jurisdiction", type: "select", required: true, options: ["United States", "Canada", "United Kingdom", "European Union", "Australia"] },
-    ],
-    submitLabel: "Save & check eligibility",
-    successTitle: "Registrant details saved",
-    successMessage: "Continue to confirm TLD eligibility requirements.",
-    nextAction: { label: "Continue to Eligibility", href: "/checkout/eligibility" },
-    secondaryLink: { label: "Back to Checkout", href: "/checkout" },
-  },
   eligibility: {
     eyebrow: "Checkout · Step 2",
     crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Eligibility" }],
@@ -47,33 +33,6 @@ const CHECKOUT_STEPS: Record<string, FormFlowProps> = {
     successMessage: "Proceed to payment and final review.",
     nextAction: { label: "Payment Method", href: "/checkout/payment" },
   },
-  payment: {
-    eyebrow: "Checkout · Step 3",
-    crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Payment" }],
-    title: "Payment method",
-    description: "Select a payment method in USD to complete your order.",
-    fields: [
-      { name: "method", label: "Payment method", type: "select", required: true, options: ["Credit / Debit Card", "Saved Payment Method"] },
-      { name: "billingZip", label: "Billing ZIP / Postal code", placeholder: "10001", required: true },
-    ],
-    submitLabel: "Review order",
-    successTitle: "Payment method selected",
-    successMessage: "Review your order totals and registration agreement before submitting.",
-    nextAction: { label: "Review & Consent", href: "/checkout/review" },
-  },
-  review: {
-    eyebrow: "Checkout · Step 4",
-    crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Review" }],
-    title: "Review order and consent",
-    description: "Confirm domain terms, renewal rates, and sponsoring registrar disclosures before placing your order.",
-    fields: [
-      { name: "consent", label: "Agreement consent", type: "select", required: true, options: ["I agree to the Domain Registration Agreement & Terms of Service"] },
-    ],
-    submitLabel: "Place order",
-    successTitle: "Order submitted",
-    successMessage: "Your order is being processed.",
-    nextAction: { label: "View Confirmation", href: "/checkout/confirmation" },
-  },
   "payment-return": {
     eyebrow: "Checkout",
     crumbs: [{ label: "Payment Return" }],
@@ -96,18 +55,6 @@ const CHECKOUT_STEPS: Record<string, FormFlowProps> = {
     successMessage: "Your domain order has been confirmed.",
     nextAction: { label: "Order Confirmation", href: "/checkout/confirmation" },
   },
-  confirmation: {
-    eyebrow: "Order Confirmed",
-    crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Confirmation" }],
-    title: "Your domain order is confirmed",
-    description: "Thank you for registering with Zoiko Domains. Manage your domain, DNS, and contacts in your workspace.",
-    fields: [],
-    submitLabel: "Open My Domains",
-    successTitle: "Ready to manage",
-    successMessage: "Visit My Domains to configure DNS and verify your contact details.",
-    nextAction: { label: "Go to My Domains", href: "/account/domains" },
-    secondaryLink: { label: "View Orders", href: "/account/orders" },
-  },
   "payment-failed": {
     eyebrow: "Payment Issue",
     crumbs: [{ label: "Checkout", href: "/checkout" }, { label: "Payment Failed" }],
@@ -129,25 +76,33 @@ const CHECKOUT_STEPS: Record<string, FormFlowProps> = {
     submitLabel: "Return to Cart",
     successTitle: "Cart ready",
     successMessage: "Review your cart anytime to resume checkout.",
-    nextAction: { label: "Back to Cart", href: "/login" },
+    nextAction: { label: "Back to Cart", href: "/checkout" },
   },
 };
 
+/** Steps of the main checkout flow (Cart is /checkout itself). */
+const FLOW: Record<string, { title: string; Page: () => React.ReactNode }> = {
+  registrant: { title: "Registrant & billing details", Page: DetailsStep },
+  payment: { title: "Review and pay", Page: PaymentStep },
+  confirmation: { title: "Order confirmed", Page: CompleteStep },
+};
+
 export function generateStaticParams() {
-  return Object.keys(CHECKOUT_STEPS).map((step) => ({ step }));
+  return [...Object.keys(FLOW), ...Object.keys(CHECKOUT_STEPS), "review"].map((step) => ({ step }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { step } = await params;
-  const cfg = CHECKOUT_STEPS[step];
-  return {
-    title: cfg ? cfg.title : "Checkout",
-    robots: { index: false, follow: false },
-  };
+  const title = FLOW[step]?.title ?? CHECKOUT_STEPS[step]?.title ?? "Checkout";
+  return { title, robots: { index: false, follow: false } };
 }
 
 export default async function CheckoutStepPage({ params }: Props) {
   const { step } = await params;
+  // Review is now part of the payment step.
+  if (step === "review") redirect("/checkout/payment");
+  const flow = FLOW[step];
+  if (flow) return <flow.Page />;
   const cfg = CHECKOUT_STEPS[step];
   if (!cfg) notFound();
   return <FormFlowPage {...cfg} />;

@@ -14,7 +14,7 @@ export default function DomainRenewPage() {
       crumbs={[{ label: "Domains", href: "/domains" }, { label: "Renew" }]}
       title="Keep your domains active without surprises"
       description="Manage manual and automatic renewals with advance reminders and clear renewal pricing."
-      primaryCta={{ label: "Manage renewals", href: "/account/renewals" }}
+      primaryCta={{ label: "Manage renewals", href: "/login" }}
       secondaryCta={{ label: "Renewal policy", href: "/legal/renewals" }}
       cards={[
         { title: "Auto-Renew & Reminders", description: "Enable auto-renew and receive timely notices before expiration.", href: "/domains/renewal-reminders", ctaLabel: "Learn about reminders" },

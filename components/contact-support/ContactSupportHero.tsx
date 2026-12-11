@@ -40,7 +40,7 @@ export default function ContactSupportHero() {
               </Link>
 
               <Link
-                href="/account/support"
+                href="/login"
                 className="inline-flex items-center gap-[8px] pt-[11.09px] pb-[11.91px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4 transition-colors hover:text-[#6ae3d5]"
               >
                 <span>Visit Help Center</span>

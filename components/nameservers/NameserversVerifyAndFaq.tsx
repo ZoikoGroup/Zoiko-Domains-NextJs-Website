@@ -75,7 +75,7 @@ export default function NameserversVerifyAndFaq() {
               Registry acceptance doesn’t confirm all caches have refreshed.
               Check status in your account, and{" "}
               <Link
-                href="/account/support"
+                href="/login"
                 className="font-bold text-[#3FD3C2] underline hover:text-white"
               >
                 contact support
@@ -232,13 +232,13 @@ export default function NameserversVerifyAndFaq() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <Link
-                  href="/account/domains"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-5 py-3 text-[16px] font-extrabold text-[#0B2236] transition hover:brightness-105"
                 >
                   Manage nameservers
                 </Link>
                 <Link
-                  href="/account/support"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-2.5 text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Contact Support

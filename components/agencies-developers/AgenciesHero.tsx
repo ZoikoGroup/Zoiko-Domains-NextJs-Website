@@ -90,7 +90,7 @@ export default function AgenciesHero() {
                 </Link>
 
                 <Link
-                  href="/account/domains"
+                  href="/login"
                   className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-[22px] py-[12.5px] text-[16px] font-bold text-white transition hover:bg-white/10"
                 >
                   Manage your domains

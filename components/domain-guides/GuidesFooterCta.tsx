@@ -87,7 +87,7 @@ export default function GuidesFooterCta() {
               </p>
 
               <Link
-                href="/account/support"
+                href="/login"
                 className="mt-[14px] inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] pt-[11.1px] pb-[11.9px] font-sans text-[16px] leading-[24.8px] font-extrabold text-white transition-colors hover:bg-[#086764]"
               >
                 Help Center

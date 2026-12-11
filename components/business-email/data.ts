@@ -100,7 +100,7 @@ export const STARTING_POINTS: StartingPointCard[] = [
     title: "I have a domain.",
     description: "Sign in to see the domains you manage and their DNS.",
     ctaLabel: "Manage my domains",
-    href: "/account/domains",
+    href: "/login",
     photo: "/business-email/start-kingfisher.webp",
     photoAlt: "A kingfisher perched on a branch",
   },

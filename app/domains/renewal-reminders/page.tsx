@@ -14,12 +14,12 @@ export default function RenewalRemindersPage() {
       crumbs={[{ label: "Domains", href: "/domains" }, { label: "Renewal Reminders" }]}
       title="Never lose a domain to an unexpected expiration"
       description="Configure auto-renewal per domain and receive scheduled reminders at 30 days, 7 days, and 1 day before expiry."
-      primaryCta={{ label: "Manage auto-renewal", href: "/account/renewals/auto-renewal" }}
-      secondaryCta={{ label: "Notification settings", href: "/account/settings/notifications" }}
+      primaryCta={{ label: "Manage auto-renewal", href: "/login" }}
+      secondaryCta={{ label: "Notification settings", href: "/login" }}
       cards={[
-        { title: "Auto-Renew Controls", description: "Toggle auto-renewal per domain from your renewals workspace.", href: "/account/renewals/auto-renewal", ctaLabel: "Configure auto-renew" },
-        { title: "Billing Profile", description: "Keep a valid payment method on file so renewals complete smoothly.", href: "/account/billing/payment-methods", ctaLabel: "Payment methods" },
-        { title: "Notification Preferences", description: "Choose how and where renewal alerts are delivered.", href: "/account/settings/notifications", ctaLabel: "Update alerts" },
+        { title: "Auto-Renew Controls", description: "Toggle auto-renewal per domain from your renewals workspace.", href: "/login", ctaLabel: "Configure auto-renew" },
+        { title: "Billing Profile", description: "Keep a valid payment method on file so renewals complete smoothly.", href: "/login", ctaLabel: "Payment methods" },
+        { title: "Notification Preferences", description: "Choose how and where renewal alerts are delivered.", href: "/login", ctaLabel: "Update alerts" },
       ]}
     />
   );

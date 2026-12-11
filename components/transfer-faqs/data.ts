@@ -280,7 +280,7 @@ export const RELATED_TRANSFER_TASKS: RelatedTaskCard[] = [
     title: "Track a Transfer",
     descriptionLine1: "Sign in to see the status and next",
     descriptionLine2: "action for your transfers.",
-    href: "/account/transfers",
+    href: "/login",
     image: "/transfer-faqs/next-track-transfer-596954.webp",
     alt: "Lanes of a running track stretching into the distance",
     badge: "Sign-in required",

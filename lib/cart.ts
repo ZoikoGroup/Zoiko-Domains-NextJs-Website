@@ -41,6 +41,14 @@ export const cart = {
     items = items.filter((i) => i.domain !== domain);
     emit();
   },
+  update(domain: string, patch: Partial<CartItem>) {
+    items = items.map((i) => (i.domain === domain ? { ...i, ...patch } : i));
+    emit();
+  },
+  clear() {
+    items = EMPTY;
+    emit();
+  },
 };
 
 export function useCart() {

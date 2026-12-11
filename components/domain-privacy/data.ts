@@ -273,7 +273,7 @@ export const POLICY_SUPPORT_LINKS = [
   { label: "Privacy Policy", href: "/legal/privacy" },
   { label: "Registrant Rights", href: "/legal/registration" },
   { label: "Registration Data Requests", href: "/legal/registration-data" },
-  { label: "Contact Support", href: "/account/support" },
+  { label: "Contact Support", href: "/login" },
   { label: "Report Abuse", href: "/abuse" },
 ] as const;
 

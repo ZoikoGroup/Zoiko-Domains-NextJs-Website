@@ -45,11 +45,11 @@ export const footerGroups: FooterGroup[] = [
     title: "Domain Management",
     icon: Layers,
     links: [
-      { label: "My Domains", href: "/account/domains" },
+      { label: "My Domains", href: "/login" },
       { label: "Renew a Domain", href: "/domains/renew" },
-      { label: "Domain Settings", href: "/account/dns" },
+      { label: "Domain Settings", href: "/login" },
       { label: "Domain Expiration & Recovery", href: "/domains/recover" },
-      { label: "Bulk Management", href: "/account/domains/bulk" },
+      { label: "Bulk Management", href: "/login" },
     ],
   },
   {
@@ -59,7 +59,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "Transfer a Domain", href: "/domains/transfer" },
       { label: "Transfer Requirements", href: "/legal/transfers" },
       { label: "Transfer Your Domain Out", href: "/domains/transfer-out" },
-      { label: "Track My Transfer", href: "/account/transfers" },
+      { label: "Track My Transfer", href: "/login" },
       { label: "Transfer Pricing", href: "/domains/pricing" },
     ],
   },
@@ -136,10 +136,10 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "Sign In", href: "/login" },
       { label: "Create an Account", href: "/register" },
-      { label: "Account Overview", href: "/account" },
-      { label: "Orders", href: "/account/orders" },
-      { label: "Billing & Invoices", href: "/account/billing" },
-      { label: "Account Security", href: "/account/settings/security" },
+      { label: "Account Overview", href: "/login" },
+      { label: "Orders", href: "/login" },
+      { label: "Billing & Invoices", href: "/login" },
+      { label: "Account Security", href: "/login" },
     ],
   },
   {
@@ -197,7 +197,7 @@ export const regions = [
 
 /** Routes linked from the header / footer bar that aren't in any link group. */
 const utilityLinks: NavLink[] = [
-  { label: "Cart", href: "/login" },
+  { label: "Cart", href: "/checkout" },
   { label: "Registrar Disclosures", href: "/legal/registrar-and-registry-terms" },
 ];
 

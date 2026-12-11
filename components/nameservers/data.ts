@@ -185,7 +185,7 @@ export const DNS_PROVIDER_OPTIONS: ProviderOption[] = [
     calloutText:
       "You can keep a third-party DNS provider. Prepare your records with them first, then change nameservers at your registrar.",
     linkLabel: "Help Center",
-    linkHref: "/account/support",
+    linkHref: "/login",
   },
   {
     id: "notsure",
@@ -309,7 +309,7 @@ export const RELATED_GUIDES: RelatedGuideItem[] = [
     subtitle: "Locks, account security and protection.",
     image: "/nameservers/guide-domain-security.webp",
     imageAlt: "A natural limestone arch over a beach and clear sea",
-    href: "/account/domains",
+    href: "/login",
   },
   {
     title: "Transfer Guide",

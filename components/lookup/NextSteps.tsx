@@ -24,7 +24,7 @@ const photoCards = [
   {
     title: "My Domains",
     description: "Sign in to manage domains in your account.",
-    href: "/account/domains",
+    href: "/login",
     image: "/lookup/next-my-domains.webp",
     alt: "A person in a dark coat beside a curved glass tower",
   },
