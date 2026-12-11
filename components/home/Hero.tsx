@@ -108,9 +108,9 @@ function SearchCard() {
 }
 
 const points = [
-  { icon: Tag, text: "Clear registration and renewal pricing." },
-  { icon: ShieldCheck, text: "Included security where supported." },
-  { icon: Layers, text: "Connect to the provider you choose." },
+  { icon: Tag, lines: ["Clear registration", "and renewal pricing."] },
+  { icon: ShieldCheck, lines: ["Included security", "where supported."] },
+  { icon: Layers, lines: ["Connect to the", "provider you choose."] },
 ];
 
 const services = [
@@ -184,9 +184,13 @@ export default function Hero() {
 
           <motion.ul initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55 }} className="mt-8 grid gap-5 sm:grid-cols-3 sm:gap-0">
             {points.map((p, i) => (
-              <li key={p.text} className={clsx("flex items-center gap-4 sm:px-5", i === 0 && "sm:pl-0", i > 0 && "sm:border-l sm:border-white/20")}>
+              <li key={p.lines[0]} className={clsx("flex items-center gap-4 sm:px-5", i === 0 && "sm:pl-0", i > 0 && "sm:border-l sm:border-white/20")}>
                 <p.icon className="h-7 w-7 shrink-0 text-[#D8F21C]" strokeWidth={1.6} />
-                <span className="text-sm leading-snug text-slate-200 sm:text-[15px]">{p.text}</span>
+                <span className="text-sm leading-snug whitespace-nowrap text-slate-200 sm:text-[15px]">
+                  {p.lines[0]}
+                  <br />
+                  {p.lines[1]}
+                </span>
               </li>
             ))}
           </motion.ul>

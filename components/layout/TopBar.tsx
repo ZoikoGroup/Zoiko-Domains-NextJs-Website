@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
-import { ChevronDown, Grid2x2, Globe, User, Check, ArrowUpRight } from "lucide-react";
+import { ChevronDown, Layers, Globe, User, Check, ArrowUpRight, CircleHelp, Activity } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { ecosystemLinks, regions } from "@/lib/navigation";
@@ -43,7 +43,7 @@ export function EcosystemMenu() {
         aria-expanded={open}
         className="flex items-center gap-2 rounded-md px-1.5 py-1 text-[13px] font-medium text-slate-200 transition hover:text-white"
       >
-        <Grid2x2 className="h-4 w-4 text-brand-400" />
+        <Layers className="h-4 w-4 text-[#D8F21C]" />
         Zoiko Ecosystem
         <ChevronDown className={clsx("h-3.5 w-3.5 transition-transform", open && "rotate-180")} />
       </button>
@@ -143,20 +143,21 @@ export default function TopBar() {
     <div className="hidden border-b border-white/5 bg-ink-950 lg:block">
       <div className="container-x flex h-10 items-center justify-between">
         <EcosystemMenu />
-        <div className="flex items-center divide-x divide-white/10 text-[13px]">
-          <Link href="/help" className="px-4 text-slate-200 transition hover:text-white">
+        <div className="flex h-full items-center divide-x divide-white/10 text-[13px]">
+          <Link href="/help" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
+            <CircleHelp className="h-4 w-4" />
             Help Center
           </Link>
           <Link href="/status" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-ring" />
+            <Activity className="h-4 w-4 text-[#D8F21C]" />
             Service Status
           </Link>
           <div className="px-3">
             <RegionMenu />
           </div>
-          <Link href="/login" className="flex items-center gap-1.5 pl-4 font-semibold text-white transition hover:text-brand-300">
+          <Link href="/login" className="flex items-center gap-2 pl-4 text-slate-200 transition hover:text-white">
             <User className="h-4 w-4" />
-            Sign in
+            Sign In
           </Link>
         </div>
       </div>

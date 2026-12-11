@@ -6,7 +6,7 @@ import { motion, useMotionValueEvent, useScroll } from "motion/react";
 import { ChevronDown, ShoppingCart, Menu } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import clsx from "clsx";
-import Logo from "@/components/ui/Logo";
+import { LogoBadge } from "@/components/ui/Logo";
 import TopBar from "./TopBar";
 import MobileMenu from "./MobileMenu";
 import MegaMenu from "./MegaMenu";
@@ -57,15 +57,19 @@ export default function Header() {
         )}
         onMouseLeave={scheduleClose}
       >
-        {/* Mobile: logo | actions. Desktop: 3 columns — logo | centred nav | actions (equal side columns keep the nav truly centred). */}
+        {/* Logo badge | divider ............ nav | cart */}
         <div
           className={clsx(
-            "container-x flex items-center justify-between gap-6 transition-all duration-300 lg:grid lg:grid-cols-[1fr_auto_1fr]",
+            "container-x flex items-center justify-between gap-6 transition-all duration-300",
             scrolled ? "h-16" : "h-16 lg:h-[76px]",
           )}
         >
-          <div className="flex items-center lg:contents">
-            <Logo className="lg:justify-self-start" />
+          <div className="flex items-center gap-8">
+            <LogoBadge />
+            <span aria-hidden className="hidden h-11 w-px bg-white/15 lg:block" />
+          </div>
+
+          <div className="flex items-center gap-4">
             <nav aria-label="Main" className="hidden lg:block">
               <ul className="flex items-center gap-1">
                 {mainNav.map((item) => {
@@ -80,7 +84,7 @@ export default function Header() {
                           aria-expanded={isOpen}
                           onClick={() => setActive(isOpen ? null : item.label)}
                           className={clsx(
-                            "relative flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-[15px] font-semibold transition-colors",
+                            "relative flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-[15px] font-medium transition-colors",
                             isOpen ? "text-white" : "text-slate-100 hover:text-white",
                           )}
                         >
@@ -94,7 +98,7 @@ export default function Header() {
                         <Link
                           href={item.href}
                           className={clsx(
-                            "relative block rounded-lg px-3.5 py-2 text-[15px] font-semibold transition-colors",
+                            "relative block rounded-lg px-3.5 py-2 text-[15px] font-medium transition-colors",
                             isCurrent ? "text-brand-300" : "text-slate-100 hover:text-white",
                           )}
                         >
@@ -106,16 +110,15 @@ export default function Header() {
                 })}
               </ul>
             </nav>
-          </div>
 
-          <div className="flex items-center gap-2 lg:justify-self-end">
+          <div className="flex items-center gap-2">
             <Link
               href="/login"
               aria-label="Cart, 0 items"
               className="group relative grid h-11 w-11 place-items-center rounded-xl border border-white/15 bg-white/[0.03] text-slate-100 transition hover:border-brand-400/60 hover:bg-brand-400/10 hover:text-white"
             >
               <ShoppingCart className="h-5 w-5 transition-transform group-hover:-rotate-6 group-hover:scale-110" />
-              <span className="absolute -top-2 -right-2 grid h-5 min-w-5 place-items-center rounded-full bg-brand-400 px-1 text-[11px] font-bold text-ink-900 ring-2 ring-ink-900">
+              <span className="absolute -top-2 -right-2 grid h-5 min-w-5 place-items-center rounded-full bg-[#D8F21C] px-1 text-[11px] font-bold text-ink-900 ring-2 ring-ink-900">
                 0
               </span>
             </Link>
@@ -127,6 +130,7 @@ export default function Header() {
             >
               <Menu className="h-5 w-5" />
             </button>
+          </div>
           </div>
         </div>
 

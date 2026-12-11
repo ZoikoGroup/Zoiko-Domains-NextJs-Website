@@ -23,6 +23,29 @@ export function LogoMark({ className }: { className?: string }) {
   );
 }
 
+/** Brand logo image on a white rounded badge (as used in the site header). */
+export function LogoBadge({ className }: { className?: string }) {
+  return (
+    <Link
+      href="/"
+      aria-label="Zoiko Domains home"
+      className={clsx(
+        "inline-flex items-center rounded-xl bg-white px-3.5 py-2 shadow-sm ring-1 ring-black/5 transition hover:shadow-md sm:px-4 sm:py-2.5",
+        className,
+      )}
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/brand/zoiko-domains-logo.webp"
+        alt="Zoiko Domains"
+        width={960}
+        height={110}
+        className="h-6 w-auto sm:h-7"
+      />
+    </Link>
+  );
+}
+
 export default function Logo({ variant = "default", className, markOnly }: Props) {
   return (
     <Link href="/" aria-label="Zoiko Domains home" className={clsx("group inline-flex items-center gap-2.5", className)}>
