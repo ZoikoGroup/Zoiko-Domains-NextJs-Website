@@ -5,8 +5,12 @@ import { LEGAL_DOCS } from "@/lib/legalDocs";
 
 type Props = { params: Promise<{ policy: string }> };
 
+const DEDICATED_LEGAL_SLUGS = new Set(["terms", "registration"]);
+
 export function generateStaticParams() {
-  return Object.keys(LEGAL_DOCS).map((policy) => ({ policy }));
+  return Object.keys(LEGAL_DOCS)
+    .filter((policy) => !DEDICATED_LEGAL_SLUGS.has(policy))
+    .map((policy) => ({ policy }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
