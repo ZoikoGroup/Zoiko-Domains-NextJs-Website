@@ -87,6 +87,9 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/transfer-a-domain": "/domains/transfer",
   "/contact-support": "/contact",
   "/help-center": "/help",
+  "/terms-of-service": "/legal/terms",
+  "/domain-registration-agreement": "/legal/registration",
+  "/registration-agreement": "/legal/registration",
 };
 
 function resolveRedirectTarget(slug: string[]): string | null {
