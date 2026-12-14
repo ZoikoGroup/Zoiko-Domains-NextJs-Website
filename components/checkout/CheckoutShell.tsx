@@ -217,9 +217,11 @@ type ShellProps = {
   aside?: React.ReactNode;
   children: React.ReactNode;
   showHelp?: boolean;
+  /** Replaces the default trust strip at the bottom. */
+  footer?: React.ReactNode;
 };
 
-export default function CheckoutShell({ step, aside, children, showHelp = true }: ShellProps) {
+export default function CheckoutShell({ step, aside, children, showHelp = true, footer }: ShellProps) {
   return (
     <div className="min-h-dvh bg-[linear-gradient(180deg,#fbfcf7_0%,#ffffff_40%)] text-ck-ink">
       <Stepper current={step} />
@@ -230,7 +232,7 @@ export default function CheckoutShell({ step, aside, children, showHelp = true }
         </motion.div>
         {aside}
       </div>
-      <TrustStrip />
+      {footer ?? <TrustStrip />}
     </div>
   );
 }
