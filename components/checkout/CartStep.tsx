@@ -1,15 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowRight, Check, ChevronDown, Info, KeyRound, Lock, Plus, Search, ShieldCheck, Server, Tag, Trash2, EyeOff, RefreshCw } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Info, KeyRound, Lock, Plus, ShieldCheck, Server, Tag, Trash2, EyeOff, RefreshCw } from "lucide-react";
 import clsx from "clsx";
 import { cart, useCart } from "@/lib/cart";
 import { checkout, useCheckout } from "@/lib/checkout";
 import CheckoutShell, { OrderSummary } from "./CheckoutShell";
-import { Button, Card, Input, LimeCheck, Select } from "./ui";
+import { Button, Card, Input, LimeCheck, Select, StepSkeleton } from "./ui";
+import EmptyCart from "./EmptyCart";
 import { SERVICES, checkPromo, money, renewalDate, summarize, termTotal, termsFor, tldFor } from "./pricing";
 
 const INCLUDED = [
@@ -236,33 +236,9 @@ function PromoBox({ subtotal, applied }: { subtotal: number; applied: string | n
   );
 }
 
-function EmptyCart() {
-  return (
-    <Card className="py-14 text-center">
-      <motion.span initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ type: "spring", stiffness: 260, damping: 18 }} className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-ck-lime text-ck-ink">
-        <Search className="h-7 w-7" />
-      </motion.span>
-      <h2 className="mt-5 text-2xl font-extrabold !text-ck-ink">Your cart is empty</h2>
-      <p className="mx-auto mt-2 max-w-sm text-sm text-slate-600">Search for a name you love and add it to your cart. It only takes a moment.</p>
-      <div className="mt-6 flex flex-wrap justify-center gap-3">
-        <Link href="/domains/search" className="group inline-flex items-center gap-2 rounded-lg bg-ck-teal px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-ck-teal-dark hover:shadow-lg">
-          Search domains <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-        </Link>
-        <button
-          type="button"
-          onClick={() => cart.add({ domain: "brightharbor.co.uk", years: 1, total: termTotal(tldFor("brightharbor.co.uk"), 1) })}
-          className="inline-flex items-center gap-2 rounded-lg border border-ck-ink px-5 py-3 text-sm font-semibold text-ck-ink transition hover:bg-ck-ink hover:text-white"
-        >
-          <Plus className="h-4 w-4" /> Add an example domain
-        </button>
-      </div>
-    </Card>
-  );
-}
-
 export default function CartStep() {
   const items = useCart();
-  const [state] = useCheckout();
+  const [state, ready] = useCheckout();
   const router = useRouter();
   const [openIncluded, setOpenIncluded] = useState(false);
   const [going, setGoing] = useState(false);
@@ -273,6 +249,16 @@ export default function CartStep() {
     setGoing(true);
     router.push("/checkout/registrant");
   };
+
+  // Wait for the saved cart before choosing between the empty and filled views.
+  if (!ready) {
+    return (
+      <CheckoutShell step={0} showHelp={false}>
+        <StepSkeleton />
+      </CheckoutShell>
+    );
+  }
+  if (items.length === 0) return <EmptyCart />;
 
   return (
     <CheckoutShell
@@ -294,9 +280,6 @@ export default function CartStep() {
         <p className="mt-2 text-sm text-slate-600">Review your domains, choose a term and add anything else you need.</p>
       </header>
 
-      {items.length === 0 ? (
-        <EmptyCart />
-      ) : (
         <>
           <div className="space-y-4">
             <AnimatePresence initial={false}>
@@ -385,7 +368,6 @@ export default function CartStep() {
 
           <PromoBox subtotal={summary.subtotal} applied={summary.promo} />
         </>
-      )}
     </CheckoutShell>
   );
 }
