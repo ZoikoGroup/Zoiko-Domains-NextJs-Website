@@ -440,7 +440,7 @@ export default function AbuseReportFormSection() {
                     <span className="font-sans text-[16px] leading-[24px] font-normal text-[#0B2236]">
                       I have read the{" "}
                       <Link
-                        href="/privacy-policy"
+                        href="/legal/privacy"
                         className="font-bold text-[#0A6662] underline underline-offset-2"
                       >
                         reporting notice
