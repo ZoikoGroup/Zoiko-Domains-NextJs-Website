@@ -5,7 +5,7 @@ import { LEGAL_DOCS } from "@/lib/legalDocs";
 
 type Props = { params: Promise<{ policy: string }> };
 
-const DEDICATED_LEGAL_SLUGS = new Set(["terms", "registration"]);
+const DEDICATED_LEGAL_SLUGS = new Set(["terms", "registration", "cookies"]);
 
 export function generateStaticParams() {
   return Object.keys(LEGAL_DOCS)
