@@ -90,6 +90,9 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/terms-of-service": "/legal/terms",
   "/domain-registration-agreement": "/legal/registration",
   "/registration-agreement": "/legal/registration",
+  "/privacy-policy": "/legal/privacy",
+  "/privacy": "/legal/privacy",
+  "/more-zoiko-products": "/ecosystem",
 };
 
 function resolveRedirectTarget(slug: string[]): string | null {
