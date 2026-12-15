@@ -82,7 +82,7 @@ export const URGENT_LINKS = [
   {
     title: "Report abuse",
     subtitle: "Phishing, malware or other misuse",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/contact-support/icons/urgent-abuse.svg",
     arrow: "/contact-support/icons/urgent-arrow-2.svg",
   },

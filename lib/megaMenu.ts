@@ -198,8 +198,8 @@ export const mainNav: MainNavItem[] = [
         items: [
           { label: "Help Center", href: "/help", icon: CircleHelp, description: "Search support articles" },
           { label: "Contact Support", href: "/contact", icon: MessageCircle, description: "Reach our team" },
-          { label: "Report Abuse", href: "/abuse", icon: Flag, description: "Report misuse of a domain" },
-          { label: "Service Status", href: "/status", icon: Activity, description: "Live status by service" },
+          { label: "Report Abuse", href: "/report-abuse", icon: Flag, description: "Report misuse of a domain" },
+          { label: "Service Status", href: "/service-status", icon: Activity, description: "Live status by service" },
         ],
       },
     ],

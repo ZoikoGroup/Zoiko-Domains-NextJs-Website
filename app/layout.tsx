@@ -11,6 +11,9 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", 
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zoikodomains.com"),
+  verification: {
+    google: "NDOR33f0DtwQWlE_OjvvQ_6bWsNW33Ba6J2nKXcnX88",
+  },
   title: {
     default: "Zoiko Domains — Your place in the digital world",
     template: "%s | Zoiko Domains",

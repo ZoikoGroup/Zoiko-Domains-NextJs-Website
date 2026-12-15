@@ -13,11 +13,7 @@ function renderMultiline(text: string) {
   return parts.map((line, i) => (
     <span key={line}>
       {line}
-      {i < parts.length - 1 && (
-        <>
-          <br className="hidden xl:inline" />{" "}
-        </>
-      )}
+      {i < parts.length - 1 && <br />}
     </span>
   ));
 }

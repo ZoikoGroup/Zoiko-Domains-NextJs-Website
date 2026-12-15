@@ -82,6 +82,8 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/account/settings/team": "/login",
   "/account/settings/activity": "/login",
   "/about-us": "/about",
+  "/news": "/news-and-updates",
+  "/about/news": "/news-and-updates",
   "/pricing": "/domains/pricing",
   "/transfer-pricing": "/domains/pricing",
   "/domain-search": "/domains/search",
@@ -129,6 +131,7 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/refund-policy": "/legal/refunds",
   "/renewal-and-expiry": "/legal/renewals",
   "/renewal-expiry-policy": "/legal/renewals",
+  "/renewal-and-expiry-policy": "/legal/renewals",
   "/acceptable-use-policy": "/legal/acceptable-use",
   "/domain-disputes": "/legal/domain-disputes",
   "/registration-data-requests": "/legal/registration-data",
@@ -142,7 +145,8 @@ const ALIAS_REDIRECTS: Record<string, string> = {
   "/track-transfer": "/login",
   "/track-a-transfer": "/login",
   "/track-transfer_sign_in": "/login",
-  "/account-recovery": "/auth/recovery",
+  "/account-recovery": "/help/account-recovery",
+  "/help-account-recovery": "/help/account-recovery",
 };
 
 function resolveRedirectTarget(slug: string[]): string | null {

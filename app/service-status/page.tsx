@@ -11,6 +11,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: "Service Status",
+  alternates: { canonical: "/service-status" },
   description:
     "Check current operational information for monitored Zoiko Domains services.",
 };

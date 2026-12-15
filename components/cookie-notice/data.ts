@@ -368,7 +368,7 @@ export const NOTICE_RELATED_POLICIES: readonly NoticeRelatedItem[] = [
   {
     title: "Report Abuse",
     description: "Report spam, phishing or misuse of a domain.",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/cookie-notice/icons/icon-rel-aup.svg",
   },
 ];
