@@ -71,7 +71,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "DNSSEC", href: "/dns/dnssec" },
       { label: "Domain Security", href: "/security" },
       { label: "Domain Protection", href: "/security/transfer-lock" },
-      { label: "Fraud & Abuse Reporting", href: "/abuse" },
+      { label: "Fraud & Abuse Reporting", href: "/report-abuse" },
     ],
   },
   {
@@ -125,9 +125,9 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "Help Center", href: "/help" },
       { label: "Contact Us", href: "/contact" },
-      { label: "Account Recovery", href: "/auth/recovery" },
-      { label: "Service Status", href: "/status", status: true },
-      { label: "Report Abuse", href: "/abuse" },
+      { label: "Account Recovery", href: "/help/account-recovery" },
+      { label: "Service Status", href: "/service-status", status: true },
+      { label: "Report Abuse", href: "/report-abuse" },
     ],
   },
   {
@@ -152,7 +152,7 @@ export const footerGroups: FooterGroup[] = [
       // TODO: Leadership and Careers have no pages yet; point these at the real URLs once they exist.
       { label: "Leadership", href: "/about" },
       { label: "Careers", href: "/contact", external: true },
-      { label: "News & Updates", href: "/resources" },
+      { label: "News & Updates", href: "/news-and-updates" },
     ],
   },
   {

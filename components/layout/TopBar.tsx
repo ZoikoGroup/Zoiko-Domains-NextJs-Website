@@ -148,7 +148,7 @@ export default function TopBar() {
             <CircleHelp className="h-4 w-4" />
             Help Center
           </Link>
-          <Link href="/status" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
+          <Link href="/service-status" className="flex items-center gap-2 px-4 text-slate-200 transition hover:text-white">
             <Activity className="h-4 w-4 text-[#D8F21C]" />
             Service Status
           </Link>

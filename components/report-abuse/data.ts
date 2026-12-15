@@ -111,20 +111,20 @@ export const ALTERNATIVE_CHANNELS = [
     title: "Your account was compromised",
     description:
       "Get recovery guidance for your Zoiko Domains\naccount.",
-    href: "/domain-security",
+    href: "/security/account-protection",
     icon: "/report-abuse/icons/channel-account.svg",
   },
   {
     title: "Website content complaint",
     description:
       "The hosting or content provider may be the\nright contact.",
-    href: "/help-center",
+    href: "/help",
     icon: "/report-abuse/icons/channel-website.svg",
   },
   {
     title: "Billing, transfer, renewal or DNS help",
     description: "Contact Support for general service issues.",
-    href: "/contact-support",
+    href: "/contact",
     icon: "/report-abuse/icons/channel-billing.svg",
   },
 ] as const;

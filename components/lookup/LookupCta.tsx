@@ -53,7 +53,7 @@ export default function LookupCta() {
                 Registration data requests
               </Link>
               <Link
-                href="/abuse"
+                href="/report-abuse"
                 className="inline-flex items-center justify-center rounded-[12px] border border-white/45 px-5 py-[10.5px] text-[16px] leading-[24.8px] font-bold text-white transition hover:bg-white/10"
               >
                 Report abuse

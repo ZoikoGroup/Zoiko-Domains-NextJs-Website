@@ -210,7 +210,7 @@ export default function AccountSecurityFaqSupport() {
                 </div>
 
                 <Link
-                  href="/abuse"
+                  href="/report-abuse"
                   className="inline-flex items-center gap-2 text-[16px] font-bold text-[#3FD3C2] underline underline-offset-4 transition hover:text-[#5BE0D1]"
                 >
                   <span>Report Abuse</span>
