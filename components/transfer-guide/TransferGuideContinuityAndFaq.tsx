@@ -144,7 +144,7 @@ export default function TransferGuideContinuityAndFaq() {
                 {card.badgePrefix}
                 {card.badgeHighlight && (
                   <Link
-                    href="/abuse"
+                    href="/report-abuse"
                     className="ml-1 text-[#0A6662] underline"
                   >
                     {card.badgeHighlight}

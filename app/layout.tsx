@@ -1,16 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Manrope, JetBrains_Mono } from "next/font/google";
+import { inter, manrope, mono } from "@/app/fonts";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/footer/Footer";
 import LayoutChrome from "@/components/layout/LayoutChrome";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap" });
-
 export const metadata: Metadata = {
   metadataBase: new URL("https://zoikodomains.com"),
+  verification: {
+    google: "NDOR33f0DtwQWlE_OjvvQ_6bWsNW33Ba6J2nKXcnX88",
+  },
   title: {
     default: "Zoiko Domains — Your place in the digital world",
     template: "%s | Zoiko Domains",

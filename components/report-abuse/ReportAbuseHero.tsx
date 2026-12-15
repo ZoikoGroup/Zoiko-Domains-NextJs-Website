@@ -46,7 +46,7 @@ export default function ReportAbuseHero() {
               </Link>
 
               <Link
-                href="/help-center"
+                href="/help"
                 className="inline-flex items-center gap-[8px] pt-[11.09px] pb-[11.91px] font-sans text-[16px] leading-[24.8px] font-bold text-[#3FD3C2] underline underline-offset-4"
               >
                 <span>Get help with a different issue</span>

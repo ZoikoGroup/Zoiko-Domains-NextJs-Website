@@ -1,27 +1,19 @@
 import type { Metadata } from "next";
-import DomainJourney from "@/components/ecosystem-more-zoiko-products/DomainJourney";
-import EcosystemCta from "@/components/ecosystem-more-zoiko-products/EcosystemCta";
-import EcosystemFaq from "@/components/ecosystem-more-zoiko-products/EcosystemFaq";
-import EcosystemHero from "@/components/ecosystem-more-zoiko-products/EcosystemHero";
-import ListingCriteria from "@/components/ecosystem-more-zoiko-products/ListingCriteria";
-import ProductDirectory from "@/components/ecosystem-more-zoiko-products/ProductDirectory";
+import EcosystemHeroAndCards from "@/components/ecosystem/EcosystemHeroAndCards";
+import EcosystemStepsAndFaq from "@/components/ecosystem/EcosystemStepsAndFaq";
 
 export const metadata: Metadata = {
-  title: "More Zoiko Products",
+  title: "Zoiko Ecosystem",
   description:
-    "See the Zoiko products verified for Zoiko Domains customers — Zoiko Mail and Zoiko Cloud — and how each optional service works with your domain.",
+    "Discover how domain names, professional email and hosting can work together — on your terms. Explore Zoiko Domains, Zoiko Mail, and Zoiko Cloud.",
   alternates: { canonical: "/ecosystem" },
 };
 
-export default function MoreZoikoProductsPage() {
+export default function EcosystemOverviewPage() {
   return (
     <main>
-      <EcosystemHero />
-      <ProductDirectory />
-      <ListingCriteria />
-      <DomainJourney />
-      <EcosystemFaq />
-      <EcosystemCta />
+      <EcosystemHeroAndCards />
+      <EcosystemStepsAndFaq />
     </main>
   );
 }

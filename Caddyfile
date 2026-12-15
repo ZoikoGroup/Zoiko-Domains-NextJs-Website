@@ -65,8 +65,8 @@ https://zoikodomains.com {
 	redir /transfer-faqs /help/categories/transfers 301
 	redir /contact-support /contact 301
 	redir /trust-center /trust 301
-	redir /service-status /status 301
-	redir /report-abuse /abuse 301
+	redir /status /service-status 301
+	redir /abuse /report-abuse 301
 	redir /report-a-security-issue /security/report 301
 	redir /terms-of-service /legal/terms 301
 	redir /domain-registration-agreement /legal/registration 301
@@ -74,6 +74,7 @@ https://zoikodomains.com {
 	redir /cookie-notice /legal/cookies 301
 	redir /refund-policy /legal/refunds 301
 	redir /renewal-and-expiry /legal/renewals 301
+	redir /renewal-and-expiry-policy /legal/renewals 301
 	redir /acceptable-use-policy /legal/acceptable-use 301
 	redir /domain-disputes /legal/domain-disputes 301
 	redir /registration-data-requests /legal/registration-data 301
@@ -94,7 +95,8 @@ https://zoikodomains.com {
 	redir /websites-email-dashboard /login 302
 	redir /track-transfer /login 302
 	redir /track-a-transfer /login 302
-	redir /account-recovery /auth/recovery 301
+	redir /account-recovery /help/account-recovery 301
+	redir /help-account-recovery /help/account-recovery 301
 
 	# 5. Private, transactional, and noindex response headers
 	@privateNoStore {

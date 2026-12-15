@@ -21,7 +21,7 @@ const commitmentLinks = [
   { label: "Learn about domain security", href: "/security" },
   { label: "Visit the Trust Center", href: "/trust-center" },
   { label: "Read our Privacy Policy", href: "/legal/privacy" },
-  { label: "Report Abuse", href: "/abuse" },
+  { label: "Report Abuse", href: "/report-abuse" },
 ];
 
 export default function Values() {

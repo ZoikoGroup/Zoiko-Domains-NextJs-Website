@@ -136,7 +136,7 @@ export default function DomainFaqsHelpSection() {
               Suspect abuse or an unauthorized change?
               <br />
               <Link
-                href="/abuse"
+                href="/report-abuse"
                 className="font-bold text-[#0A6662] underline underline-offset-2 hover:text-[#08514e]"
               >
                 Report abuse
