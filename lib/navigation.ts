@@ -94,7 +94,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "Manage DNS Records", href: "/dns/nameservers" },
       { label: "WHOIS Lookup", href: "/domains/lookup" },
       { label: "Domain Health Check", href: "/dns" },
-      { label: "Domain Valuation", href: "/domains/pricing" },
+      { label: "Domain Valuation", href: "/domain-valuation" },
       { label: "Bulk Search", href: "/domains/bulk-search" },
     ],
   },

@@ -1,26 +1,19 @@
 import type { Metadata } from "next";
-import InfoHubPage from "@/components/templates/InfoHubPage";
+import EmailHeroAndSteps from "@/components/connect-business-email/EmailHeroAndSteps";
+import EmailReadinessDnsAndFaq from "@/components/connect-business-email/EmailReadinessDnsAndFaq";
 
 export const metadata: Metadata = {
-  title: "Email Forwarding",
-  description: "Forward email sent to your custom domain addresses to your existing inbox.",
+  title: "Connect to Business Email",
+  description:
+    "Connect your domain to a compatible email service, get mailboxes ready before switching, and review MX, SPF, DKIM, and DMARC records.",
   alternates: { canonical: "/features/email-forwarding" },
 };
 
-export default function EmailForwardingPage() {
+export default function ConnectBusinessEmailPage() {
   return (
-    <InfoHubPage
-      eyebrow="Features"
-      crumbs={[{ label: "Features", href: "/features" }, { label: "Email Forwarding" }]}
-      title="Simple email forwarding for your domain"
-      description="Create custom aliases on your domain and forward incoming messages to your preferred inbox—or connect full mailbox hosting with Zoiko Mail."
-      primaryCta={{ label: "Manage forwarding", href: "/login" }}
-      secondaryCta={{ label: "Explore Zoiko Mail", href: "/ecosystem/zoiko-mail" }}
-      cards={[
-        { title: "Alias Routing", description: "Route hello@, support@, or team@ addresses to any destination email.", href: "/login", ctaLabel: "Configure aliases" },
-        { title: "Full Mailboxes (Optional)", description: "Need full IMAP/SMTP mailboxes? Connect your domain to Zoiko Mail.", href: "/ecosystem/zoiko-mail", ctaLabel: "View Zoiko Mail" },
-        { title: "DNS & SPF/DKIM", description: "Manage TXT and MX records cleanly in your DNS workspace.", href: "/dns", ctaLabel: "DNS management" },
-      ]}
-    />
+    <main>
+      <EmailHeroAndSteps />
+      <EmailReadinessDnsAndFaq />
+    </main>
   );
 }
