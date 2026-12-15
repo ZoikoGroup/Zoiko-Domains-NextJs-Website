@@ -1,14 +1,7 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { plusJakartaSans } from "@/app/fonts";
 import DomainGuidesExplorer from "@/components/domain-guides/DomainGuidesExplorer";
 import GuidesFooterCta from "@/components/domain-guides/GuidesFooterCta";
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["700", "800"],
-  variable: "--font-plus-jakarta",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Domain Guides",

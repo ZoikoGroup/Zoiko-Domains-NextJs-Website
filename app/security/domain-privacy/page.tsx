@@ -1,17 +1,10 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { plusJakartaSans } from "@/app/fonts";
 import DomainPrivacyHero from "@/components/domain-privacy/DomainPrivacyHero";
 import DomainPrivacyModels from "@/components/domain-privacy/DomainPrivacyModels";
 import PrivacyEligibilityChecker from "@/components/domain-privacy/PrivacyEligibilityChecker";
 import WhatStaysVisible from "@/components/domain-privacy/WhatStaysVisible";
 import PrivacyManageAndFaq from "@/components/domain-privacy/PrivacyManageAndFaq";
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["700", "800"],
-  variable: "--font-plus-jakarta",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Domain Privacy",

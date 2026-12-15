@@ -1,4 +1,4 @@
-import { Montserrat, Plus_Jakarta_Sans } from "next/font/google";
+import { plusJakartaSans, montserrat } from "@/app/fonts";
 import Hero from "@/components/home/Hero";
 import PopularExtensions from "@/components/home/PopularExtensions";
 import DomainLifecycle from "@/components/home/DomainLifecycle";
@@ -10,8 +10,6 @@ import FAQ from "@/components/home/FAQ";
 import IdeaCta from "@/components/home/IdeaCta";
 
 /* Plus Jakarta Sans for most headings; Montserrat for the Ecosystem, FAQ and closing CTA headings (as in the design). */
-const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["700", "800"], variable: "--font-plus-jakarta", display: "swap" });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["700", "800"], variable: "--font-montserrat", display: "swap" });
 
 export default function HomePage() {
   return (
