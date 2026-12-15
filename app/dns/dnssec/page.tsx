@@ -1,18 +1,11 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { plusJakartaSans } from "@/app/fonts";
 import DnssecHero from "@/components/dnssec/DnssecHero";
 import HowDnssecWorks from "@/components/dnssec/HowDnssecWorks";
 import YourSetup from "@/components/dnssec/YourSetup";
 import ThreeSteps from "@/components/dnssec/ThreeSteps";
 import StayReachable from "@/components/dnssec/StayReachable";
 import DnssecQuestionsAndCta from "@/components/dnssec/DnssecQuestionsAndCta";
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["700", "800"],
-  variable: "--font-plus-jakarta",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "DNSSEC",
