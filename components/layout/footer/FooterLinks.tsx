@@ -22,8 +22,8 @@ function FooterLink({ link }: { link: NavLink }) {
 
 function GroupIcon({ group }: { group: FooterGroup }) {
   return (
-    <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] transition-all duration-300 group-hover:shadow-[0_0_20px_-4px_rgba(52,211,182,0.7)]">
-      <group.icon className="h-5 w-5" strokeWidth={1.6} />
+    <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg xl:h-8 xl:w-8 bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.2)] transition-all duration-300 group-hover:shadow-[0_0_20px_-4px_rgba(52,211,182,0.7)]">
+      <group.icon className="h-5 w-5 xl:h-[18px] xl:w-[18px]" strokeWidth={1.6} />
     </span>
   );
 }
@@ -36,11 +36,12 @@ function GroupColumn({ group, index }: { group: FooterGroup; index: number }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.55, delay: (index % 6) * 0.06 }}
-      className="group"
+      className="group @container"
     >
-      <div className="flex min-h-10 items-center gap-2.5">
+      <div className="flex min-h-10 items-center gap-2 xl:gap-1.5">
         <GroupIcon group={group} />
-        <h3 className="font-display text-base leading-tight font-bold !text-white xl:text-[15px] 2xl:text-base">{group.title}</h3>
+        {/* One line that always fits: the size follows the column width (cqw), between 12px and 20px. */}
+        <h3 className="font-display min-w-0 text-[clamp(12px,6.9cqw,20px)] leading-tight font-bold whitespace-nowrap !text-white">{group.title}</h3>
       </div>
       <ul className="mt-4 space-y-2 pl-1.5">
         {group.links.map((l) => (
@@ -100,7 +101,7 @@ export default function FooterLinks() {
       {/* Tablet & desktop: two rows of six columns, split by a thin rule like the design */}
       <div className="hidden sm:block">
         {rows.map((row, r) => (
-          <div key={r} className={clsx("grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 xl:grid-cols-6 xl:gap-x-2", r === 1 && "mt-6 border-t border-white/10 pt-6 xl:border-t-0")}>
+          <div key={r} className={clsx("grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 xl:grid-cols-6 xl:gap-x-4", r === 1 && "mt-6 border-t border-white/10 pt-6 xl:border-t-0")}>
             {row.map((g, i) => (
               <div key={g.title} className={clsx("min-w-0", r === 0 && "xl:border-b xl:border-white/15 xl:pb-5")}>
                 <GroupColumn group={g} index={i} />
