@@ -5,12 +5,15 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import { useState } from "react";
-import { Search, ArrowRight, ShieldCheck, Laptop, ChartNoAxesCombined, Globe, Layers, Users, Cpu, Rocket, CodeXml, Lock, Zap, Headphones } from "lucide-react";
+import { Search, ArrowRight, ShieldCheck, Laptop, ChartNoAxesCombined, Globe, Layers, Users, Cpu, Rocket, CodeXml, Copy, Lock, Zap, Headphones } from "lucide-react";
 import Reveal, { Stagger, staggerChild } from "@/components/ui/Reveal";
 
-function UkFlag() {
+type FlagProps = { className?: string };
+
+// Flags fill the whole square tile, so they are drawn square (or cropped to square with "slice").
+function UkFlag({ className }: FlagProps) {
   return (
-    <svg viewBox="0 0 60 30" className="h-6 w-9 rounded-[3px]" aria-hidden>
+    <svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" className={className} aria-hidden>
       <clipPath id="uk-flag">
         <path d="M30 15h30v15zv15H0zH0V0zV0h30z" />
       </clipPath>
@@ -23,28 +26,101 @@ function UkFlag() {
   );
 }
 
+const starPoints = Array.from({ length: 10 }, (_, i) => {
+  const r = i % 2 === 0 ? 1 : 0.4;
+  const a = (Math.PI / 5) * i - Math.PI / 2;
+  return `${(r * Math.cos(a)).toFixed(3)},${(r * Math.sin(a)).toFixed(3)}`;
+}).join(" ");
+
+function EuFlag({ className }: FlagProps) {
+  return (
+    <svg viewBox="0 0 60 60" className={className} aria-hidden>
+      <rect width="60" height="60" fill="#003399" />
+      {Array.from({ length: 12 }, (_, i) => {
+        const a = (Math.PI / 6) * i;
+        return (
+          <polygon
+            key={i}
+            points={starPoints}
+            fill="#FFCC00"
+            transform={`translate(${(30 + 16 * Math.sin(a)).toFixed(2)} ${(30 - 16 * Math.cos(a)).toFixed(2)}) scale(3.2)`}
+          />
+        );
+      })}
+    </svg>
+  );
+}
+
+function DeFlag({ className }: FlagProps) {
+  return (
+    <svg viewBox="0 0 60 60" className={className} aria-hidden>
+      <rect width="60" height="20" fill="#000" />
+      <rect y="20" width="60" height="20" fill="#DD0000" />
+      <rect y="40" width="60" height="20" fill="#FFCE00" />
+    </svg>
+  );
+}
+
+function InFlag({ className }: FlagProps) {
+  return (
+    <svg viewBox="0 0 60 60" className={className} aria-hidden>
+      <rect width="60" height="20" fill="#FF9933" />
+      <rect y="20" width="60" height="20" fill="#fff" />
+      <rect y="40" width="60" height="20" fill="#138808" />
+      <circle cx="30" cy="30" r="7.5" fill="none" stroke="#000080" strokeWidth="1.4" />
+      <circle cx="30" cy="30" r="1.6" fill="#000080" />
+      {Array.from({ length: 12 }, (_, i) => (
+        <line key={i} x1="30" y1="30" x2="30" y2="23" stroke="#000080" strokeWidth="0.6" transform={`rotate(${i * 30} 30 30)`} />
+      ))}
+    </svg>
+  );
+}
+
+function CaFlag({ className }: FlagProps) {
+  return (
+    <svg viewBox="0 0 60 60" className={className} aria-hidden>
+      <rect width="60" height="60" fill="#fff" />
+      <rect width="15" height="60" fill="#D52B1E" />
+      <rect x="45" width="15" height="60" fill="#D52B1E" />
+      <svg x="15" y="15" width="30" height="30" viewBox="2400 0 4800 4800">
+        <path
+          fill="#D52B1E"
+          d="m4890 4430-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"
+        />
+      </svg>
+    </svg>
+  );
+}
+
 type Extension = {
   tld: string;
   tag: string;
   text: string;
-  register: string;
-  renew: string;
-  term: string;
+  /** Omitted when the price isn't fixed yet: the card then shows "Check pricing". */
+  register?: string;
+  renew?: string;
+  term?: string;
+  note?: string;
   icon: React.ComponentType<{ className?: string }>;
-  tile: string;
+  /** Gradient classes for icon tiles; flags fill the tile and need none. */
+  tile?: string;
 };
 
 // Standard first-term and renewal prices (USD) from the design.
 const extensions: Extension[] = [
   // Tile gradients are sampled from the Figma icon tiles.
-  { tld: ".com", tag: "Global Favorite", text: "A globally recognized choice for businesses and individuals.", register: "$12.99", renew: "$19.99", term: "year", icon: Globe, tile: "from-[#1fb48f] to-[#0e8c6d]" },
-  { tld: ".co.uk", tag: "UK Presence", text: "A distinctive choice for your UK digital presence.", register: "$9.99", renew: "$12.99", term: "year", icon: UkFlag, tile: "from-[#5b4fd6] to-[#3b2f9e]" },
-  { tld: ".net", tag: "Technology", text: "Ideal for technology, networks and online services.", register: "$14.99", renew: "$19.99", term: "year", icon: Layers, tile: "from-[#4b9af0] to-[#2363dc]" },
-  { tld: ".org", tag: "Organizations", text: "A familiar home for nonprofits, communities and open projects.", register: "$12.99", renew: "$19.99", term: "year", icon: Users, tile: "from-[#9479f2] to-[#7152e3]" },
-  { tld: ".ai", tag: "AI & Innovation", text: "For artificial intelligence and emerging technology.", register: "$69.99", renew: "$69.99", term: "2 years", icon: Cpu, tile: "from-[#1fb48f] to-[#0e8c6d]" },
-  { tld: ".co", tag: "Entrepreneurs", text: "A short, versatile choice for startups and growing businesses.", register: "$24.99", renew: "$29.99", term: "year", icon: Rocket, tile: "from-[#ffa64d] to-[#f5832a]" },
-  { tld: ".io", tag: "Developers", text: "Popular with software teams, SaaS and developer tools.", register: "$39.99", renew: "$49.99", term: "year", icon: CodeXml, tile: "from-[#4b8cf5] to-[#2363dc]" },
-  { tld: ".xyz", tag: "Modern Brands", text: "A modern choice for creative, innovative and digital-first brands.", register: "$12.99", renew: "$14.99", term: "year", icon: Layers, tile: "from-[#f2557f] to-[#d93466]" },
+  { tld: ".com", tag: "Global Standard", text: "A globally recognised choice for businesses and individuals.", register: "$17.50", renew: "$17.50", term: "year", icon: Globe, tile: "from-[#1fb48f] to-[#0e8c6d]" },
+  { tld: ".co.uk", tag: "UK Presence", text: "A distinctive choice for your UK digital presence.", register: "$9.99", renew: "$12.99", term: "year", icon: UkFlag },
+  { tld: ".net", tag: "Technology", text: "Ideal for technology, networks and online services.", register: "$11.99", renew: "$15.99", term: "year", icon: Layers, tile: "from-[#4b9af0] to-[#2363dc]" },
+  { tld: ".org", tag: "Organisations", text: "A familiar home for nonprofits, communities and open projects.", register: "$8.99", renew: "$12.99", term: "year", icon: Users, tile: "from-[#9479f2] to-[#7152e3]" },
+  { tld: ".eu", tag: "European Presence", text: "Establish your European digital identity and reach customers across Europe.", icon: EuFlag },
+  { tld: ".ai", tag: "AI & Innovation", text: "For artificial intelligence and emerging technology.", note: "2-year minimum · $139.98 first term", register: "$69.99", renew: "$79.99", term: "year", icon: Cpu, tile: "from-[#1fb48f] to-[#0e8c6d]" },
+  { tld: ".co", tag: "Entrepreneurs", text: "A short, versatile choice for startups and growing businesses.", register: "$12.99", renew: "$29.99", term: "year", icon: Rocket, tile: "from-[#ffa64d] to-[#f5832a]" },
+  { tld: ".io", tag: "Developers", text: "Popular with software teams, SaaS and developer tools.", register: "$32.99", renew: "$44.99", term: "year", icon: CodeXml, tile: "from-[#4b8cf5] to-[#2363dc]" },
+  { tld: ".xyz", tag: "Modern Brands", text: "A modern choice for creative, innovative and digital-first brands.", register: "$12.99", renew: "$14.99", term: "year", icon: Copy, tile: "from-[#f2557f] to-[#d93466]" },
+  { tld: ".de", tag: "Germany", text: "A trusted choice for businesses and individuals in Germany.", icon: DeFlag },
+  { tld: ".in", tag: "India", text: "A strong choice for businesses and a growing online presence in India.", icon: InFlag },
+  { tld: ".ca", tag: "Canada", text: "A trusted choice for businesses and individuals in Canada.", icon: CaFlag },
 ];
 
 const panelSteps = [
@@ -154,31 +230,49 @@ export default function PopularExtensions() {
               className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition xl:px-4 duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/10"
             >
               <div className="flex items-start gap-4">
-                <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-white shadow-lg shadow-slate-900/15 ${x.tile}`}>
-                  <x.icon className="h-6 w-6" />
-                </span>
+                {x.tile ? (
+                  <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-white shadow-lg shadow-slate-900/15 ${x.tile}`}>
+                    <x.icon className="h-6 w-6" />
+                  </span>
+                ) : (
+                  <span className="h-14 w-14 shrink-0 overflow-hidden rounded-xl shadow-lg shadow-slate-900/15">
+                    <x.icon className="block h-full w-full" />
+                  </span>
+                )}
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-3xl font-bold tracking-tight">{x.tld}</h3>
                     <span className="rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold whitespace-nowrap text-brand-800">{x.tag}</span>
                   </div>
                   <p className="mt-1.5 text-[15px] leading-snug text-slate-600">{x.text}</p>
+                  {x.note && <p className="mt-2 text-[13px] text-slate-500 italic">{x.note}</p>}
                 </div>
               </div>
 
               <div className="mt-auto pt-5">
-                {/* Always one line. On 4-column desktops the text scales with the viewport (cards do too), capped at the Figma's 12px / 14px. */}
-                <div className="flex items-baseline justify-between gap-x-2 border-t border-slate-200 pt-5 text-xs whitespace-nowrap text-slate-600 xl:text-[min(12px,0.833vw)]">
-                  <span>
-                    Registration <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.register}</strong>
-                  </span>
-                  <span>
-                    Renewal <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.renew}</strong> / {x.term}
-                  </span>
-                </div>
+                {x.register && x.renew ? (
+                  // Always one line. On 4-column desktops the text scales with the viewport (cards do too), capped at the Figma's 12px / 14px.
+                  <div className="flex items-baseline justify-between gap-x-2 border-t border-slate-200 pt-5 text-xs whitespace-nowrap text-slate-600 xl:text-[min(12px,0.833vw)]">
+                    <span>
+                      Registration <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.register}</strong>
+                    </span>
+                    <span>
+                      Renewal <strong className="ml-0.5 text-sm font-bold text-slate-900 xl:text-[min(14px,0.972vw)]">{x.renew}</strong> / {x.term}
+                    </span>
+                  </div>
+                ) : (
+                  <div className="space-y-1.5 border-t border-slate-200 pt-5 text-xs text-slate-600">
+                    <p>
+                      Registration <strong className="ml-0.5 font-semibold text-slate-900">Check pricing</strong>
+                    </p>
+                    <p>
+                      Renewal <strong className="ml-0.5 font-semibold text-slate-900">Check pricing</strong>
+                    </p>
+                  </div>
+                )}
                 <Link
                   href={`/domains/search?tld=${encodeURIComponent(x.tld)}`}
-                  className="mt-4 flex items-center justify-center gap-2.5 rounded-lg border border-brand-700 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-700 hover:text-white"
+                  className="mt-4 flex items-center justify-center gap-2.5 rounded-lg border-2 border-slate-900 py-3 text-base font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white"
                 >
                   Search {x.tld}
                   <ArrowRight className="h-4 w-4" />
