@@ -38,40 +38,37 @@ export default function PricingHero() {
   };
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#1A221D] lg:min-h-[550px]">
+    <section className="relative isolate overflow-hidden bg-[linear-gradient(180deg,#004544_0%,#012e34_50%,#022831_100%)] lg:min-h-[570px]">
       {/*
-        The 1028×550 photo sits at its native size against the right edge (as in the design) and fades into the
-        solid panel on the left. On screens narrower than 1440px it is pushed past the right edge by half the
-        difference, so the face moves right with the edge instead of sliding under the headline.
+        The 1440×570 photo already fades into dark teal on its left; the section background repeats that edge
+        gradient so wider screens extend it seamlessly. The photo sits at its native size against the right edge;
+        on screens narrower than 1440px it is pushed past the right edge by half the difference, so the face moves
+        right with the edge instead of sliding under the headline.
         Below lg it covers the whole hero under a darker overlay so the text stays readable.
       */}
-      <div aria-hidden className="absolute inset-0 -z-10 lg:right-[min(0px,calc((100vw_-_1440px)/2))] lg:left-auto lg:w-[1028px]">
-        <Image src="/pricing/hero-smiling-professional.webp" alt="" fill priority sizes="(min-width: 1024px) 1028px, 100vw" className="object-cover object-[75%_center] lg:object-right" />
-        <div className="absolute inset-0 bg-[#1A221D]/80 lg:hidden" />
-        <div
-          className="absolute inset-0 hidden lg:block"
-          style={{ background: "linear-gradient(90deg, #1A221D 0%, rgba(26,34,29,0.92) 14%, rgba(26,34,29,0.6) 32%, rgba(26,34,29,0.18) 52%, rgba(26,34,29,0) 66%)" }}
-        />
-        <div className="absolute inset-0 hidden bg-[#1A221D]/15 lg:block" />
+      <div aria-hidden className="absolute inset-0 -z-10 lg:right-[min(0px,calc((100vw_-_1440px)/2))] lg:left-auto lg:w-[1440px]">
+        <Image src="/pricing/hero-professional-zoiko-laptop.webp" alt="" fill priority sizes="(min-width: 1024px) 1440px, 100vw" className="object-cover object-[78%_center] lg:object-right" />
+        <div className="absolute inset-0 bg-[#022831]/80 lg:hidden" />
       </div>
 
-      <div className="mx-auto w-full max-w-[1440px] px-4 pt-16 pb-8 sm:px-8 lg:px-[84px] lg:pt-[112px] lg:pb-[29px]">
+      <div className="mx-auto w-full max-w-[1440px] px-4 pt-16 pb-10 sm:px-8 lg:px-[78px] lg:pt-[78px] lg:pb-16">
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease }}
-          className="pl-1.5 font-[family-name:var(--font-montserrat)] text-[2.3rem] leading-[1.1] font-extrabold tracking-[-0.005em] !text-white sm:text-[3.2rem] lg:text-[clamp(42px,4.03vw,58px)]"
+          className="font-[family-name:var(--font-montserrat)] text-[2.3rem] leading-[1.15] font-extrabold tracking-[-0.005em] !text-white sm:text-[3.2rem] lg:text-[clamp(44px,4.03vw,58px)]"
         >
-          Clear pricing. Lasting <span className="text-[#D8F21C]">value.</span>
+          Transparent pricing.
+          <br />
+          <span className="text-[#D8F21C]">From Day One.</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.08, ease }}
-          className="mt-6 max-w-[610px] font-[family-name:var(--font-montserrat)] text-lg leading-[1.35] font-normal text-white sm:text-[21px] lg:mt-[30px]"
+          className="mt-5 max-w-[720px] font-[family-name:var(--font-montserrat)] text-lg leading-[1.4] font-normal text-white/90 sm:text-[20px] lg:mt-6"
         >
-          Register, transfer and renew domains with <strong className="font-bold">transparent</strong>, competitive pricing and{" "}
-          <strong className="font-bold">enterprise-grade protection.</strong>
+          Know what all you&apos;ll pay to register, transfer &amp; renew your domains. Essential security and privacy included — with no surprise fees.
         </motion.p>
 
         <motion.ul
@@ -99,7 +96,7 @@ export default function PricingHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2, ease }}
           role="search"
-          className="mt-8 flex max-w-[1258px] flex-col gap-2 rounded-2xl bg-white p-2 shadow-[0_0_0_2px_rgba(255,255,255,0.35),0_14px_40px_-16px_rgba(0,0,0,0.55)] sm:flex-row sm:items-center sm:gap-0 sm:rounded-[14px] sm:p-1 lg:h-14"
+          className="mt-8 flex max-w-[820px] flex-col gap-2 rounded-2xl bg-white p-2 shadow-[0_0_0_2px_rgba(255,255,255,0.35),0_14px_40px_-16px_rgba(0,0,0,0.55)] sm:flex-row sm:items-center sm:gap-0 sm:rounded-[14px] sm:p-1 lg:h-14"
         >
           <label className="flex min-w-0 flex-1 items-center gap-3.5 px-3 sm:pl-[22px]">
             <Search className="h-[22px] w-[22px] shrink-0 text-[#141A16]" strokeWidth={2.2} />
@@ -136,8 +133,8 @@ export default function PricingHero() {
         </motion.form>
 
         {/* Choosing a mode changes where the search goes */}
-        <div className="mt-14 flex justify-center lg:mt-[73px]">
-          <div role="tablist" aria-label="What do you want to do?" className="grid h-[37px] w-full max-w-[602px] grid-cols-3 overflow-hidden rounded-xl border-2 border-white bg-[#141A16]">
+        <div className="mt-8 flex lg:mt-9">
+          <div role="tablist" aria-label="What do you want to do?" className="grid h-[37px] w-full max-w-[600px] grid-cols-3 overflow-hidden rounded-xl border-2 border-white bg-[#141A16]">
             {modes.map((m, i) => (
               <button
                 key={m.id}
