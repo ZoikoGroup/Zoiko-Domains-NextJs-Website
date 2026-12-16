@@ -136,7 +136,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
                 <Link href="/help" onClick={onClose} className="flex items-center gap-2 px-1.5 text-[13px] text-slate-200">
                   <LifeBuoy className="h-4 w-4" /> Help Center
                 </Link>
-                <Link href="/status" onClick={onClose} className="flex items-center gap-2 px-1.5 text-[13px] text-slate-200">
+                <Link href="/service-status" onClick={onClose} className="flex items-center gap-2 px-1.5 text-[13px] text-slate-200">
                   <span className="mx-1 h-2 w-2 rounded-full bg-emerald-400 animate-pulse-ring" /> Service Status
                 </Link>
               </motion.div>

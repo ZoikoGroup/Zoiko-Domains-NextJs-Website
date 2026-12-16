@@ -217,7 +217,7 @@ export default function ServiceStatusClient() {
             <div className="relative h-[180px] w-full shrink-0 bg-[#04182A] sm:h-[151.5px] sm:w-[240px]">
               <Image
                 src="/service-status/active-frog.webp"
-                alt="A bright green tree frog resting calmly on a branch"
+                alt="A smiling team member sitting at a desk with two monitors"
                 fill
                 sizes="(min-width: 640px) 240px, 100vw"
                 className="object-cover"
@@ -244,7 +244,7 @@ export default function ServiceStatusClient() {
                 This covers the services listed below. A problem with one
                 specific domain may still need{" "}
                 <Link
-                  href="/help-center"
+                  href="/help"
                   className="font-bold text-[#0A6662] underline underline-offset-2"
                 >
                   help
@@ -340,7 +340,7 @@ export default function ServiceStatusClient() {
               <div className="relative h-[150px] w-full bg-[#04182A]">
                 <Image
                   src="/service-status/legend-owl.webp"
-                  alt="An owl keeping watch in a dark forest"
+                  alt="Engineers working at a desktop monitor and laptop"
                   fill
                   sizes="(min-width: 1024px) 365px, 100vw"
                   className="object-cover"
@@ -668,13 +668,13 @@ export default function ServiceStatusClient() {
 
             <div className="mt-[13px] flex flex-wrap items-center gap-[12px]">
               <Link
-                href="/help-center"
+                href="/help"
                 className="inline-flex h-[44px] items-center justify-center rounded-[12px] bg-[#0A7C78] px-[20px] font-sans text-[16px] leading-[24px] font-extrabold text-white"
               >
                 Help Center
               </Link>
               <Link
-                href="/contact-support"
+                href="/contact"
                 className="inline-flex h-[44px] items-center justify-center rounded-[12px] border border-[#C9D5DE] bg-white px-[20px] font-sans text-[16px] leading-[24px] font-bold text-[#0B2236]"
               >
                 Contact Support
@@ -689,7 +689,7 @@ export default function ServiceStatusClient() {
           <div className="relative min-h-[220px] bg-[#04182A] lg:h-[280px]">
             <Image
               src="/service-status/need-help-puppy.webp"
-              alt="A fluffy puppy resting in the grass"
+              alt="A support agent wearing a headset helping a customer"
               fill
               sizes="(min-width: 1024px) 467px, 100vw"
               className="object-cover"

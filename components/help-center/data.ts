@@ -235,7 +235,7 @@ export const REVIEWED_ANSWERS: readonly ReviewedAnswerCard[] = [
 export const SAFETY_AND_SERVICE_LINKS = [
   {
     label: "Report Abuse",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/help-center/icons/safety-abuse.svg",
   },
   {

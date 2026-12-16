@@ -42,7 +42,7 @@ const detailCards = [
     title: "Report abuse",
     description:
       "For phishing, malware or similar abuse. Not for ownership disputes.",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/lookup/icons/icon-next-report-abuse.svg",
   },
 ];

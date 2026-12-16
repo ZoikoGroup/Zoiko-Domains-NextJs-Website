@@ -274,7 +274,7 @@ export const POLICY_SUPPORT_LINKS = [
   { label: "Registrant Rights", href: "/legal/registration" },
   { label: "Registration Data Requests", href: "/legal/registration-data" },
   { label: "Contact Support", href: "/login" },
-  { label: "Report Abuse", href: "/abuse" },
+  { label: "Report Abuse", href: "/report-abuse" },
 ] as const;
 
 export const KEEP_EXPLORING_CARDS = [

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Report Abuse",
   description:
     "Tell us about a domain you believe is being used to cause harm. No account is needed.",
+  alternates: { canonical: "/report-abuse" },
 };
 
 export default function ReportAbusePage() {
