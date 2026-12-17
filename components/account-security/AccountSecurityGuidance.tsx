@@ -38,7 +38,7 @@ export default function AccountSecurityGuidance() {
 
             <div className="flex shrink-0 flex-wrap items-center gap-2.5">
               <Link
-                href="/auth/recovery"
+                href="https://app.zoikodomains.com/login"
                 className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
               >
                 Recover access
@@ -147,7 +147,7 @@ export default function AccountSecurityGuidance() {
 
               <div className="mt-5 flex flex-wrap items-center gap-3.5">
                 <Link
-                  href="/login"
+                  href="https://app.zoikodomains.com/login"
                   className="inline-flex items-center justify-center rounded-[12px] bg-[#0A7C78] px-5 py-3 text-[15px] font-bold text-white transition hover:bg-[#0A6662]"
                 >
                   Review account security

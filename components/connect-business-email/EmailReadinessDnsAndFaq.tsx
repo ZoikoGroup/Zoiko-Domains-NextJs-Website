@@ -547,7 +547,7 @@ export default function EmailReadinessDnsAndFaq() {
                     </p>
                     <div className="mt-5 flex gap-3">
                       <Link
-                        href="/login"
+                        href="https://app.zoikodomains.com/login"
                         className="rounded-xl bg-[#D8F21C] px-5 py-2.5 text-sm font-bold text-[#0B2236]"
                       >
                         Sign in to My Domains
@@ -844,7 +844,7 @@ export default function EmailReadinessDnsAndFaq() {
                 </Link>
 
                 <Link
-                  href="/login"
+                  href="https://app.zoikodomains.com/login"
                   className="inline-flex items-center rounded-[14px] border border-white/50 bg-white/[0.06] px-6 py-3.5 text-[15.5px] font-bold text-white backdrop-blur-xs transition hover:bg-white/15"
                 >
                   Manage my domains

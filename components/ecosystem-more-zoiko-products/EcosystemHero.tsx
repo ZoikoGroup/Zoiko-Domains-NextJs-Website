@@ -46,7 +46,7 @@ export default function EcosystemHero() {
               Find a domain
             </Link>
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="inline-flex h-[50px] items-center rounded-[10px] border-[1.5px] border-[#12806E] bg-white/70 px-[22px] font-sans text-[15px] font-bold text-[#12806E] transition-colors hover:bg-white"
             >
               My Domains

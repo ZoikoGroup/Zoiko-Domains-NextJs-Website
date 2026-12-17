@@ -144,7 +144,7 @@ export default function MobileMenu({ open, onClose }: { open: boolean; onClose: 
 
             <div className="grid grid-cols-2 gap-3 border-t border-white/10 p-4">
               <Link
-                href="/login"
+                href="https://app.zoikodomains.com/login"
                 onClick={onClose}
                 className="flex items-center justify-center gap-2 rounded-xl border border-white/15 py-3 text-sm font-semibold text-white transition hover:bg-white/5"
               >

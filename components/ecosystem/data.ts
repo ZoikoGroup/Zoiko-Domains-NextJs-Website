@@ -96,7 +96,7 @@ export const ECOSYSTEM_GOALS: EcosystemGoal[] = [
       "Update nameservers, edit DNS records, manage auto-renewal, lock transfers, and review domain health from one dashboard.",
     badge: "My Domains",
     ctaLabel: "Open My Domains",
-    ctaHref: "/login",
+    ctaHref: "https://app.zoikodomains.com/login",
   },
 ];
 
@@ -116,7 +116,7 @@ export const ECOSYSTEM_SERVICES: EcosystemServiceCard[] = [
     primaryLabel: "Find a domain",
     primaryHref: "/domains/search",
     secondaryLabel: "My Domains",
-    secondaryHref: "/login",
+    secondaryHref: "https://app.zoikodomains.com/login",
   },
   {
     id: "mail",
@@ -180,7 +180,7 @@ export const MANAGE_DOMAIN_LINKS: ManageDomainLink[] = [
   {
     title: "Manage your domain",
     subtitle: "Renewals, contacts and settings in My Domains",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     icon: "/ecosystem/icons/icon-link-manage.svg",
   },
   {

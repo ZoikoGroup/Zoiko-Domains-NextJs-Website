@@ -116,10 +116,10 @@ export default function CompleteStep() {
 
           <h3 className="mt-6 text-sm font-bold text-ck-ink">What&apos;s next</h3>
           <div className="mt-3 flex flex-wrap gap-3">
-            <Link href="/login" className="group inline-flex items-center gap-2 rounded-lg bg-ck-teal px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-ck-teal-dark hover:shadow-lg">
+            <Link href="https://app.zoikodomains.com/login" className="group inline-flex items-center gap-2 rounded-lg bg-ck-teal px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-ck-teal-dark hover:shadow-lg">
               Go to My Domains <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
-            <Link href="/login" className="group inline-flex items-center gap-2 rounded-lg border border-ck-ink px-5 py-3 text-sm font-semibold text-ck-ink transition hover:bg-ck-ink hover:text-white">
+            <Link href="https://app.zoikodomains.com/login" className="group inline-flex items-center gap-2 rounded-lg border border-ck-ink px-5 py-3 text-sm font-semibold text-ck-ink transition hover:bg-ck-ink hover:text-white">
               <Server className="h-4 w-4" /> Set up DNS
             </Link>
           </div>

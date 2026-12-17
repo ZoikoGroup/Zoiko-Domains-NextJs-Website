@@ -1,12 +1,12 @@
 export const ASSETS = "/renewal-and-expiry-policy";
 
 export const LINKS = {
-  myDomains: "/login",
+  myDomains: "https://app.zoikodomains.com/login",
   renewDomain: "/domains/renew",
   pricing: "/domains/pricing",
   expirationGuide: "/domains/recover",
   contactSupport: "/contact",
-  signIn: "/login",
+  signIn: "https://app.zoikodomains.com/login",
   registrationAgreement: "/legal/registration",
   privacyPolicy: "/legal/privacy",
   trustCenter: "/trust",

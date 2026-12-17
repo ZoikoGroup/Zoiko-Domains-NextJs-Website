@@ -117,7 +117,7 @@ export const CONCERN_OPTIONS: ConcernOption[] = [
       "First check whether the domain is active and not expired in Registration Data Lookup. Next, confirm which provider holds your nameservers, then review DNS records for website or mail.",
     recommendedTools: [
       { label: "Registration Data Lookup", href: "/domains/lookup" },
-      { label: "My Domains", href: "/login" },
+      { label: "My Domains", href: "https://app.zoikodomains.com/login" },
       { label: "Help Center", href: "/help" },
     ],
   },
@@ -548,7 +548,7 @@ export const TOOL_CARDS: ToolCardItem[] = [
   {
     title: "My Domains",
     subtitle: "Your portfolio and settings",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     image: "/health-check/tool-my-domains.webp",
   },
   {

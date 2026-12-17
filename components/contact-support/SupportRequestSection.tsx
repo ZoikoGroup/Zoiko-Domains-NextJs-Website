@@ -573,7 +573,7 @@ export default function SupportRequestSection() {
             </p>
 
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="inline-flex items-center justify-center rounded-[12px] bg-[#3FD3C2] px-[20px] pt-[10.1px] pb-[10.9px] font-sans text-[16px] leading-[24.8px] font-extrabold text-[#0B2236] transition-colors hover:bg-[#5ae0d0]"
             >
               Sign in

@@ -343,7 +343,7 @@ export default function TransferGuideRulesAndPrep() {
             </p>
             <div className="mt-auto pt-4">
               <Link
-                href="/login"
+                href="https://app.zoikodomains.com/login"
                 className="inline-flex items-center gap-2 text-[16px] font-extrabold text-[#0B2236] underline hover:opacity-80"
               >
                 <span>Track a Transfer</span>

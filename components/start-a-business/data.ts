@@ -204,7 +204,7 @@ export const CONNECT_CARDS = [
 ];
 
 export const CONTROL_LINKS = [
-  { label: "My Domains", href: "/login" },
+  { label: "My Domains", href: "https://app.zoikodomains.com/login" },
   { label: "Renew a Domain", href: "/domains/renew" },
   { label: "Domain Security", href: "/security" },
   { label: "Account Security", href: "/security/account-protection" },
@@ -233,7 +233,7 @@ export const LAUNCH_CHECKLIST: LaunchChecklistItem[] = [
     num: "04",
     text: "Confirm your registration and contact details through the secure account.",
     linkLabel: "My Domains →",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
   },
   {
     num: "05",

@@ -47,7 +47,7 @@ export default function TransferQuoteCta() {
             </p>
 
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="group flex items-center justify-between gap-2 border-b border-white/14 py-[11.5px]"
             >
               <span className="font-sans text-[16px] leading-[24.8px] font-bold text-white underline underline-offset-4">
