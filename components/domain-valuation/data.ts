@@ -230,7 +230,7 @@ export const NEXT_STEPS_CARDS: NextStepCard[] = [
     title: "My Domains",
     description: "Already own a domain? Manage renewals and settings.",
     ctaLabel: "Go to My Domains",
-    ctaHref: "/login",
+    ctaHref: "https://app.zoikodomains.com/login",
     image: "/domain-valuation/next-domains.webp",
     imageAlt: "Business owner managing domains in My Domains",
   },

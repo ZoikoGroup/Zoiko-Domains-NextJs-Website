@@ -27,7 +27,7 @@ const stages = [
     title: "Renew & manage",
     text: "Sign in to renew, update DNS and review renewal reminders for the domains you already have.",
     link: "Sign in to manage",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
   },
 ];
 

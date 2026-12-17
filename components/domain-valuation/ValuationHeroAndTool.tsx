@@ -489,7 +489,7 @@ export default function ValuationHeroAndTool() {
                     Manage renewals and settings in My Domains. Nothing is listed, sold or transferred from here.
                   </p>
                   <Link
-                    href="/login"
+                    href="https://app.zoikodomains.com/login"
                     className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#0B2236] px-4 py-2.5 text-[14.5px] font-bold text-white transition hover:bg-[#16324A]"
                   >
                     My Domains

@@ -23,8 +23,8 @@ export default function RegisterPage() {
       submitLabel="Create account"
       successTitle="Verify your email"
       successMessage="We've sent a single-use verification link to your email address. Follow the link to activate your account."
-      nextAction={{ label: "Continue to verification", href: "/auth/verify-email" }}
-      secondaryLink={{ label: "Already have an account? Sign in", href: "/login" }}
+      nextAction={{ label: "Continue to verification", href: "https://app.zoikodomains.com/login" }}
+      secondaryLink={{ label: "Already have an account? Sign in", href: "https://app.zoikodomains.com/login" }}
     />
   );
 }

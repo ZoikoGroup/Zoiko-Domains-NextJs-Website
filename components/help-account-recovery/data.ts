@@ -5,8 +5,8 @@ export const LINKS = {
   contactSupport: "/contact",
   accountSecurity: "/security/account-protection",
   renewalPolicy: "/legal/renewals",
-  myDomains: "/login",
-  signIn: "/login",
+  myDomains: "https://app.zoikodomains.com/login",
+  signIn: "https://app.zoikodomains.com/login",
 } as const;
 
 export type IssueKey = "password" | "mfa" | "email" | "unauthorized" | "other";

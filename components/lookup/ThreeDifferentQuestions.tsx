@@ -35,7 +35,7 @@ const questionCards = [
     description:
       "Sign in to see and manage domains you hold with us. Lookup can’t establish ownership.",
     ctaLabel: "Go to My Domains",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
   },
 ];
 

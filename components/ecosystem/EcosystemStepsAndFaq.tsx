@@ -376,7 +376,7 @@ export default function EcosystemStepsAndFaq() {
             </Link>
 
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="inline-flex items-center rounded-xl border border-white/30 bg-white/5 px-6 py-3.5 text-[15px] font-semibold text-white transition hover:border-white/60 hover:bg-white/10"
             >
               My Domains

@@ -155,7 +155,7 @@ export default function TopBar() {
           <div className="px-3">
             <RegionMenu />
           </div>
-          <Link href="/login" className="flex items-center gap-2 pl-4 text-slate-200 transition hover:text-white">
+          <Link href="https://app.zoikodomains.com/login" className="flex items-center gap-2 pl-4 text-slate-200 transition hover:text-white">
             <User className="h-4 w-4" />
             Sign In
           </Link>

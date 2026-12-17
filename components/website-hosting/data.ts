@@ -94,7 +94,7 @@ export const DNS_MANAGEMENT_OPTIONS: DnsManagementOption[] = [
     description:
       "Sign in to My Domains to view which nameservers are currently authoritative before making changes.",
     linkLabel: "Check My Domains",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
   },
 ];
 
@@ -149,7 +149,7 @@ export const CONTINUITY_STEPS: ContinuityStep[] = [
 ];
 
 export const CONTROL_LINKS = [
-  { label: "My Domains", href: "/login" },
+  { label: "My Domains", href: "https://app.zoikodomains.com/login" },
   { label: "Renew a domain", href: "/domains/renew" },
   { label: "Domain security", href: "/security" },
 ];

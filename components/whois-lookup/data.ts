@@ -345,7 +345,7 @@ export const NEXT_STEP_CARDS: NextStepItem[] = [
     title: "Manage your domains",
     description: "Already the holder? Sign in to see your full account details.",
     ctaLabel: "My Domains",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     image: "/whois-lookup/next-manage-domains.webp",
   },
   {

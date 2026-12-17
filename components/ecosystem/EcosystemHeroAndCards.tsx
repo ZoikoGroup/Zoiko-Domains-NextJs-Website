@@ -77,7 +77,7 @@ export default function EcosystemHeroAndCards() {
                 </Link>
 
                 <Link
-                  href="/login"
+                  href="https://app.zoikodomains.com/login"
                   className="inline-flex items-center gap-2 text-[15px] font-bold text-[#0E7C71] transition hover:text-[#0B665D]"
                 >
                   My Domains

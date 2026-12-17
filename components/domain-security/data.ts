@@ -42,7 +42,7 @@ export const SECURITY_CONTROLS: SecurityControlItem[] = [
     icon: "/domain-security/icons/icon-control-lock.svg",
     links: [
       { label: "Transfer guide", href: "/resources/guides/domain-transfer" },
-      { label: "Manage domain security", href: "/login", isDialog: true },
+      { label: "Manage domain security", href: "https://app.zoikodomains.com/login", isDialog: true },
     ],
   },
   {

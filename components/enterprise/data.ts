@@ -104,7 +104,7 @@ export const GOAL_CARDS: GoalCard[] = [
     title: "Manage existing domains",
     description: "Sign in to the domains you are authorized to manage.",
     linkLabel: "My Domains",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     image: "/enterprise/goal-sheep-heather.webp",
     imageAlt: "A flock of sheep grazing on heather",
   },
@@ -299,7 +299,7 @@ export const SUPPORT_LINKS = [
   {
     title: "My Domains",
     description: "Sign in to the domains you manage.",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     icon: "/enterprise/icons/icon-supp-domains.svg",
   },
   {

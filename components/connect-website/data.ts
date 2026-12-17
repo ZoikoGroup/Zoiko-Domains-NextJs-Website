@@ -127,9 +127,9 @@ export const WEBSITE_AUTHORITY_BRANCHES: WebsiteAuthorityBranch[] = [
       "Only the records you review are changed",
     ],
     primaryLabel: "Manage my DNS",
-    primaryHref: "/login",
+    primaryHref: "https://app.zoikodomains.com/login",
     secondaryLabel: "My Domains",
-    secondaryHref: "/login",
+    secondaryHref: "https://app.zoikodomains.com/login",
   },
   {
     id: "elsewhere",
@@ -146,7 +146,7 @@ export const WEBSITE_AUTHORITY_BRANCHES: WebsiteAuthorityBranch[] = [
     primaryLabel: "Check nameservers guide",
     primaryHref: "/dns/nameservers",
     secondaryLabel: "My Domains",
-    secondaryHref: "/login",
+    secondaryHref: "https://app.zoikodomains.com/login",
   },
   {
     id: "unsure",
