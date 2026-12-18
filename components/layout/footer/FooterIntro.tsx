@@ -18,7 +18,7 @@ export default function FooterIntro() {
   return (
     <div>
       <Link href="/" aria-label="Zoiko Domains home" className="inline-block rounded-2xl bg-white px-5 py-3.5 shadow-[0_8px_30px_-10px_rgba(0,0,0,0.6)]">
-        <Image src="/footer/zoiko-domains-logo.webp" alt="Zoiko Domains" width={240} height={55} className="h-auto w-[210px] sm:w-[240px]" />
+        <Image src="/footer/zoiko-domains-logo.webp" alt="Zoiko Domains" width={3350} height={496} className="h-auto w-[210px] sm:w-[240px]" />
       </Link>
       <div aria-hidden className="mt-3 h-0.5 w-[205px] rounded-full bg-lime-300" />
 
