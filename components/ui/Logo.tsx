@@ -10,16 +10,15 @@ type Props = {
 
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden className={clsx("h-6 w-6", className)}>
-      <defs>
-        <linearGradient id="zoiko-mark" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0" stopColor="#0f9481" />
-          <stop offset="1" stopColor="#5de6cb" />
-        </linearGradient>
-      </defs>
-      <path d="M5 19 L19 5" stroke="url(#zoiko-mark)" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M3.5 14.5 L9.5 8.5" stroke="#19b89d" strokeOpacity=".45" strokeWidth="2" strokeLinecap="round" />
-    </svg>
+    /* eslint-disable-next-line @next/next/no-img-element */
+    <img
+      src="/brand/zoiko-domains-icon.webp"
+      alt=""
+      aria-hidden
+      width={1025}
+      height={1025}
+      className={clsx("h-6 w-6 rounded-[6px] object-contain", className)}
+    />
   );
 }
 
@@ -38,8 +37,8 @@ export function LogoBadge({ className }: { className?: string }) {
       <img
         src="/brand/zoiko-domains-logo.webp"
         alt="Zoiko Domains"
-        width={960}
-        height={110}
+        width={3350}
+        height={496}
         className="h-6 w-auto sm:h-7"
       />
     </Link>
