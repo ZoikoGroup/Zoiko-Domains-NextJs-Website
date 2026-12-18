@@ -113,7 +113,7 @@ export const STARTING_PATHS: StartingPathCard[] = [
     description:
       "Sign in to see where your DNS is managed and open the right editor.",
     ctaLabel: "Manage my domains",
-    ctaHref: "/login",
+    ctaHref: "https://app.zoikodomains.com/login",
     image: "/connect-business-email/start-domain-owner.webp",
     imageAlt: "Domain owner looking out across a city",
   },
@@ -169,7 +169,7 @@ export const DNS_AUTHORITY_OPTIONS: DnsAuthorityOption[] = [
       "Website records, nameservers and DNSSEC stay as they are",
     ],
     primaryLabel: "Sign in to DNS Management",
-    primaryHref: "/login",
+    primaryHref: "https://app.zoikodomains.com/login",
     secondaryLabel: "Learn about DNS",
     secondaryHref: "/dns",
   },

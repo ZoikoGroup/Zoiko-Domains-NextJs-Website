@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
       { label: "Your domain", value: "Managed here, in My Domains" },
     ],
     primary: { label: "Find a domain", href: "/domains/search" },
-    secondary: { label: "My Domains", href: "/login" },
+    secondary: { label: "My Domains", href: "https://app.zoikodomains.com/login" },
   },
   {
     number: "02",
@@ -132,7 +132,7 @@ export const LISTING_CHECKS = [
 
 export const JOURNEY_LINKS = [
   { label: "Find a domain", href: "/domains/search", highlight: true },
-  { label: "My Domains", href: "/login" },
+  { label: "My Domains", href: "https://app.zoikodomains.com/login" },
   { label: "DNS Management", href: "/dns" },
   { label: "Transfer a domain", href: "/domains/transfer" },
 ];

@@ -273,8 +273,8 @@ export const POLICY_SUPPORT_LINKS = [
   { label: "Privacy Policy", href: "/legal/privacy" },
   { label: "Registrant Rights", href: "/legal/registration" },
   { label: "Registration Data Requests", href: "/legal/registration-data" },
-  { label: "Contact Support", href: "/login" },
-  { label: "Report Abuse", href: "/abuse" },
+  { label: "Contact Support", href: "https://app.zoikodomains.com/login" },
+  { label: "Report Abuse", href: "/report-abuse" },
 ] as const;
 
 export const KEEP_EXPLORING_CARDS = [

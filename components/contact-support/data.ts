@@ -67,7 +67,7 @@ export const SUPPORT_TOPICS: readonly SupportTopicOption[] = [
     guidanceBody:
       "You can continue submitting your general question below, or sign in to view account billing records.",
     guidanceLinkLabel: "Sign in to Account",
-    guidanceHref: "/login",
+    guidanceHref: "https://app.zoikodomains.com/login",
   },
 ];
 
@@ -82,7 +82,7 @@ export const URGENT_LINKS = [
   {
     title: "Report abuse",
     subtitle: "Phishing, malware or other misuse",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/contact-support/icons/urgent-abuse.svg",
     arrow: "/contact-support/icons/urgent-arrow-2.svg",
   },
@@ -92,7 +92,7 @@ export const HELPFUL_RESOURCES = [
   {
     title: "Help Center",
     subtitle: "Search reviewed help across every topic.",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     arrow: "/contact-support/icons/aside-arrow-1.svg",
   },
   {
@@ -110,7 +110,7 @@ export const WHAT_HAPPENS_NEXT = [
 ] as const;
 
 export const SELF_SERVICE_LINKS = [
-  { label: "Help Center", href: "/login" },
+  { label: "Help Center", href: "https://app.zoikodomains.com/login" },
   { label: "Domain FAQs", href: "/help/categories/transfers" },
   { label: "Domain Guides", href: "/resources/guides" },
 ] as const;

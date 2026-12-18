@@ -193,7 +193,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                   from your provider.
                 </p>
                 <Link
-                  href="/login"
+                  href="https://app.zoikodomains.com/login"
                   className="inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
                 >
                   <span>Account Security</span>
@@ -297,7 +297,7 @@ export default function BusinessEmailSecurityPricingFaq() {
                 <li>Separate terms from your domain</li>
               </ul>
               <Link
-                href="/login"
+                href="https://app.zoikodomains.com/login"
                 className="mt-4 inline-flex items-center gap-2 py-2 text-[16px] font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
               >
                 <span>Zoiko Mail pricing</span>
@@ -369,7 +369,7 @@ export default function BusinessEmailSecurityPricingFaq() {
           <p className="mt-5 text-[16px] leading-[1.55] text-[#33475A]">
             Domain or DNS issue? Visit the{" "}
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
             >
               Help Center

@@ -228,7 +228,7 @@ export default function WebsiteRecordsAndFaq() {
           {/* Horizontal Action Bar */}
           <div className="mt-7 flex flex-wrap items-center gap-4">
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="inline-flex items-center gap-2 rounded-[14px] bg-[#0B2236] px-5 py-3.5 text-[15.5px] font-bold text-white transition hover:bg-[#16324A]"
             >
               Manage my DNS
@@ -241,7 +241,7 @@ export default function WebsiteRecordsAndFaq() {
               />
             </Link>
             <Link
-              href="/login"
+              href="https://app.zoikodomains.com/login"
               className="inline-flex items-center rounded-[14px] border border-[#DCE3EA] bg-white px-5 py-3.5 text-[15.5px] font-bold text-[#0B2236] transition hover:border-[#0B2236]"
             >
               My Domains
@@ -429,7 +429,7 @@ export default function WebsiteRecordsAndFaq() {
                     </p>
                     <div className="mt-5 flex gap-3">
                       <Link
-                        href="/login"
+                        href="https://app.zoikodomains.com/login"
                         className="rounded-xl bg-[#0B2236] px-4 py-2.5 text-sm font-bold text-white"
                       >
                         Open My Domains
@@ -781,7 +781,7 @@ export default function WebsiteRecordsAndFaq() {
                 </Link>
 
                 <Link
-                  href="/login"
+                  href="https://app.zoikodomains.com/login"
                   className="inline-flex items-center rounded-[14px] border border-white/50 bg-white/[0.06] px-6 py-3.5 text-[15.5px] font-bold text-white backdrop-blur-xs transition hover:bg-white/15"
                 >
                   My Domains

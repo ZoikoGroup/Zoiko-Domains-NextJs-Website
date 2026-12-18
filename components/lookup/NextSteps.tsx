@@ -24,7 +24,7 @@ const photoCards = [
   {
     title: "My Domains",
     description: "Sign in to manage domains in your account.",
-    href: "/login",
+    href: "https://app.zoikodomains.com/login",
     image: "/lookup/next-my-domains.webp",
     alt: "A person in a dark coat beside a curved glass tower",
   },
@@ -42,7 +42,7 @@ const detailCards = [
     title: "Report abuse",
     description:
       "For phishing, malware or similar abuse. Not for ownership disputes.",
-    href: "/abuse",
+    href: "/report-abuse",
     icon: "/lookup/icons/icon-next-report-abuse.svg",
   },
 ];

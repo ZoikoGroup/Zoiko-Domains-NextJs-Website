@@ -7,11 +7,12 @@ import FooterBottom from "./FooterBottom";
 export default function Footer() {
   return (
     <footer className="relative bg-gradient-to-br from-[#06202f] via-[#04212b] to-[#052a2c] text-slate-300">
-      <div className="footer-container grid gap-10 pt-12 pb-10 lg:grid-cols-[335px_1fr] lg:gap-0">
-        <div className="lg:border-r lg:border-white/15 lg:pr-5">
+      <div className="footer-container pt-12 pb-10">
+        {/* Brand row (3 columns), then the link groups full width (6 columns). */}
+        <div className="border-b border-white/15 pb-10">
           <FooterIntro />
         </div>
-        <div className="lg:pl-5">
+        <div className="pt-10">
           <FooterLinks />
         </div>
       </div>

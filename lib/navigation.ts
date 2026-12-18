@@ -45,11 +45,11 @@ export const footerGroups: FooterGroup[] = [
     title: "Domain Management",
     icon: Layers,
     links: [
-      { label: "My Domains", href: "/login" },
+      { label: "My Domains", href: "https://app.zoikodomains.com/login" },
       { label: "Renew a Domain", href: "/domains/renew" },
-      { label: "Domain Settings", href: "/login" },
+      { label: "Domain Settings", href: "https://app.zoikodomains.com/login" },
       { label: "Domain Expiration & Recovery", href: "/domains/recover" },
-      { label: "Bulk Management", href: "/login" },
+      { label: "Bulk Management", href: "https://app.zoikodomains.com/login" },
     ],
   },
   {
@@ -59,7 +59,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "Transfer a Domain", href: "/domains/transfer" },
       { label: "Transfer Requirements", href: "/legal/transfers" },
       { label: "Transfer Your Domain Out", href: "/domains/transfer-out" },
-      { label: "Track My Transfer", href: "/login" },
+      { label: "Track My Transfer", href: "https://app.zoikodomains.com/login" },
       { label: "Transfer Pricing", href: "/domains/pricing" },
     ],
   },
@@ -71,7 +71,7 @@ export const footerGroups: FooterGroup[] = [
       { label: "DNSSEC", href: "/dns/dnssec" },
       { label: "Domain Security", href: "/security" },
       { label: "Domain Protection", href: "/security/transfer-lock" },
-      { label: "Fraud & Abuse Reporting", href: "/abuse" },
+      { label: "Fraud & Abuse Reporting", href: "/report-abuse" },
     ],
   },
   {
@@ -125,21 +125,21 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: "Help Center", href: "/help" },
       { label: "Contact Us", href: "/contact" },
-      { label: "Account Recovery", href: "/auth/recovery" },
-      { label: "Service Status", href: "/status", status: true },
-      { label: "Report Abuse", href: "/abuse" },
+      { label: "Account Recovery", href: "/help/account-recovery" },
+      { label: "Service Status", href: "/service-status", status: true },
+      { label: "Report Abuse", href: "/report-abuse" },
     ],
   },
   {
     title: "My Account",
     icon: User,
     links: [
-      { label: "Sign In", href: "/login" },
+      { label: "Sign In", href: "https://app.zoikodomains.com/login" },
       { label: "Create an Account", href: "/register" },
-      { label: "Account Overview", href: "/login" },
-      { label: "Orders", href: "/login" },
-      { label: "Billing & Invoices", href: "/login" },
-      { label: "Account Security", href: "/login" },
+      { label: "Account Overview", href: "https://app.zoikodomains.com/login" },
+      { label: "Orders", href: "https://app.zoikodomains.com/login" },
+      { label: "Billing & Invoices", href: "https://app.zoikodomains.com/login" },
+      { label: "Account Security", href: "https://app.zoikodomains.com/login" },
     ],
   },
   {
@@ -152,7 +152,7 @@ export const footerGroups: FooterGroup[] = [
       // TODO: Leadership and Careers have no pages yet; point these at the real URLs once they exist.
       { label: "Leadership", href: "/about" },
       { label: "Careers", href: "/contact", external: true },
-      { label: "News & Updates", href: "/resources" },
+      { label: "News & Updates", href: "/news-and-updates" },
     ],
   },
   {

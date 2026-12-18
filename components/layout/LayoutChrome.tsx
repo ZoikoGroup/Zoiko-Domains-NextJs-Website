@@ -1,7 +1,5 @@
 "use client";
 
-import { usePathname } from "next/navigation";
-
 export default function LayoutChrome({
   header,
   footer,
@@ -11,14 +9,6 @@ export default function LayoutChrome({
   footer: React.ReactNode;
   children: React.ReactNode;
 }) {
-  const pathname = usePathname();
-  const isDashboard =
-    pathname.startsWith("/login");
-
-  if (isDashboard) {
-    return <main id="main">{children}</main>;
-  }
-
   return (
     <>
       {header}
