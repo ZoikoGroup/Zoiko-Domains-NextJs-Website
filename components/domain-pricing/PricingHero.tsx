@@ -134,7 +134,7 @@ export default function PricingHero() {
 
         {/* Choosing a mode changes where the search goes */}
         <div className="mt-8 flex lg:mt-9">
-          <div role="tablist" aria-label="What do you want to do?" className="grid h-[37px] w-full max-w-[600px] grid-cols-3 overflow-hidden rounded-xl border-2 border-white bg-[#141A16]">
+          <div role="tablist" aria-label="What do you want to do?" className="grid min-h-[42px] w-full max-w-[600px] grid-cols-3 overflow-hidden rounded-xl border-2 border-white bg-[#141A16]">
             {modes.map((m, i) => (
               <button
                 key={m.id}
@@ -143,7 +143,7 @@ export default function PricingHero() {
                 aria-selected={mode === m.id}
                 onClick={() => setMode(m.id)}
                 className={clsx(
-                  "relative py-2 text-[17px] font-bold transition-colors",
+                  "relative flex items-center justify-center py-2 text-[17px] leading-tight font-bold transition-colors",
                   i > 0 && "border-l border-white/70",
                   mode === m.id ? "text-[#141A16]" : "text-white hover:bg-white/10",
                 )}

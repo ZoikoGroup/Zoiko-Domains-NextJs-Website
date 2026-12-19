@@ -185,7 +185,7 @@ export const DNS_PROVIDER_OPTIONS: ProviderOption[] = [
     calloutText:
       "You can keep a third-party DNS provider. Prepare your records with them first, then change nameservers at your registrar.",
     linkLabel: "Help Center",
-    linkHref: "https://app.zoikodomains.com/login",
+    linkHref: "/help",
   },
   {
     id: "notsure",

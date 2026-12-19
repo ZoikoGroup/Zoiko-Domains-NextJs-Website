@@ -36,7 +36,7 @@ const socials = [
   { name: "LinkedIn", href: "https://www.linkedin.com", Icon: LinkedInIcon },
   { name: "Facebook", href: "https://www.facebook.com", Icon: FacebookIcon },
   { name: "Instagram", href: "https://www.instagram.com", Icon: InstagramIcon },
-  { name: "YouTube", href: "https://www.youtube.com", Icon: YouTubeIcon },
+  { name: "YouTube", href: "https://www.youtube.com/@ZoikoDomains", Icon: YouTubeIcon },
   { name: "X", href: "https://x.com", Icon: XIcon },
 ];
 

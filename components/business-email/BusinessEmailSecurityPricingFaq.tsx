@@ -369,7 +369,7 @@ export default function BusinessEmailSecurityPricingFaq() {
           <p className="mt-5 text-[16px] leading-[1.55] text-[#33475A]">
             Domain or DNS issue? Visit the{" "}
             <Link
-              href="https://app.zoikodomains.com/login"
+              href="/help"
               className="font-bold text-[#0A6662] underline hover:text-[#0A7C78]"
             >
               Help Center

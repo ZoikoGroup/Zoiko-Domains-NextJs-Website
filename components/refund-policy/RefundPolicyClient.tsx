@@ -466,7 +466,7 @@ export default function RefundPolicyClient() {
       {/* 4. Sticky Sidebar Navigation + 10-Section Policy Article */}
       <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 items-start gap-10 px-4 pt-[36px] pb-[72px] sm:px-[40px] lg:grid-cols-[290px_minmax(0,1fr)] lg:gap-[56px]">
         {/* Left Sticky Sidebar */}
-        <aside className="flex flex-col gap-[16px] lg:sticky lg:top-6">
+        <aside className="flex flex-col gap-[16px] lg:sticky lg:top-[88px]">
           <nav
             aria-label="On this page"
             className="flex flex-col rounded-[20px] border border-[#E5EAE0] bg-[#F5F7F4] p-[15px] pt-[21px]"
