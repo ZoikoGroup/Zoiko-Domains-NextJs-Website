@@ -357,7 +357,7 @@ export default function TransferGuideContinuityAndFaq() {
                   />
                 </Link>
                 <Link
-                  href="https://app.zoikodomains.com/login"
+                  href="/help"
                   className="inline-flex items-center gap-2 text-[16px] font-bold text-white underline hover:text-[#BFEDE6]"
                 >
                   <span>Help Center</span>

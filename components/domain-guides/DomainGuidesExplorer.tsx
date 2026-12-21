@@ -543,7 +543,7 @@ export default function DomainGuidesExplorer() {
             {/* Refine Filter Sidebar */}
             <aside
               aria-label="Filter and sort guides"
-              className="flex flex-col gap-[15px] rounded-[24px] bg-white p-[22px] shadow-[0_0_0_1px_rgba(226,233,238,1)] lg:sticky lg:top-[24px]"
+              className="flex flex-col gap-[15px] rounded-[24px] bg-white p-[22px] shadow-[0_0_0_1px_rgba(226,233,238,1)] lg:sticky lg:top-[88px]"
             >
               <div className="flex items-center gap-[8px]">
                 <Image

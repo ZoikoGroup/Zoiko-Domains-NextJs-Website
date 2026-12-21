@@ -164,7 +164,7 @@ export default function StartBusinessHero() {
       {/* Sticky Sub-navigation */}
       <nav
         aria-label="On this page"
-        className="sticky top-0 z-20 border-b border-[#E2E9EE] bg-white/95 backdrop-blur-md"
+        className="sticky top-16 z-20 border-b border-[#E2E9EE] bg-white/95 backdrop-blur-md"
       >
         <div className="mx-auto max-w-[1376px] px-4 sm:px-20">
           <ol className="flex items-center gap-1.5 overflow-x-auto py-2.5 sm:px-4">

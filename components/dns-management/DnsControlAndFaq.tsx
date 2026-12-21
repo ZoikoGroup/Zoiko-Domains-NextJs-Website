@@ -204,7 +204,7 @@ export default function DnsControlAndFaq() {
                     />
                   </Link>
                   <Link
-                    href="https://app.zoikodomains.com/login"
+                    href="/help"
                     className="flex items-center gap-2 py-2 text-[16px] font-bold text-white underline"
                   >
                     <span>Help Center</span>

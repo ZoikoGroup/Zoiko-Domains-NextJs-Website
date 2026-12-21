@@ -169,7 +169,7 @@ export default function DomainSecurityHero() {
       {/* Section 2: Sticky On-Page Subnav */}
       <nav
         aria-label="On this page"
-        className="sticky top-0 z-30 border-b border-[#E2E9EE] bg-white/94 px-4 backdrop-blur-[10px] sm:px-8 lg:px-[80px]"
+        className="sticky top-16 z-30 border-b border-[#E2E9EE] bg-white/94 px-4 backdrop-blur-[10px] sm:px-8 lg:px-[80px]"
       >
         <ol className="no-scrollbar mx-auto flex w-full max-w-[1280px] items-center gap-[6px] overflow-x-auto py-[10px] lg:px-[32px]">
           {SUBNAV_ITEMS.map((item) => (

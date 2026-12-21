@@ -177,7 +177,7 @@ export default function DomainPrivacyHero() {
       {/* Sticky on-this-page sub-navigation */}
       <nav
         aria-label="On this page"
-        className="sticky top-0 z-30 border-b border-[#E2E9EE] bg-[rgba(255,255,255,0.94)] px-4 backdrop-blur-[10px] sm:px-8 lg:px-[80px]"
+        className="sticky top-16 z-30 border-b border-[#E2E9EE] bg-[rgba(255,255,255,0.94)] px-4 backdrop-blur-[10px] sm:px-8 lg:px-[80px]"
       >
         <ol className="mx-auto flex w-full max-w-[1280px] items-center gap-[6px] overflow-x-auto px-2 py-[10px] sm:px-[32px]">
           {PAGE_NAV_ITEMS.map((item) => (

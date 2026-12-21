@@ -92,7 +92,7 @@ export const HELPFUL_RESOURCES = [
   {
     title: "Help Center",
     subtitle: "Search reviewed help across every topic.",
-    href: "https://app.zoikodomains.com/login",
+    href: "/help",
     arrow: "/contact-support/icons/aside-arrow-1.svg",
   },
   {
@@ -110,7 +110,7 @@ export const WHAT_HAPPENS_NEXT = [
 ] as const;
 
 export const SELF_SERVICE_LINKS = [
-  { label: "Help Center", href: "https://app.zoikodomains.com/login" },
+  { label: "Help Center", href: "/help" },
   { label: "Domain FAQs", href: "/help/categories/transfers" },
   { label: "Domain Guides", href: "/resources/guides" },
 ] as const;
