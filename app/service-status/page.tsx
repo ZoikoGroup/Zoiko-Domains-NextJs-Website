@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import { plusJakartaSans } from "@/app/fonts";
 import ServiceStatusClient from "@/components/service-status/ServiceStatusClient";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/service-status", {
   title: "Service Status",
   alternates: { canonical: "/service-status" },
   description:
     "Check current operational information for monitored Zoiko Domains services.",
-};
+});
 
 export default function ServiceStatusPage() {
   return (

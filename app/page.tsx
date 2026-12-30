@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import { plusJakartaSans, montserrat } from "@/app/fonts";
 import Hero from "@/components/home/Hero";
 import PopularExtensions from "@/components/home/PopularExtensions";
@@ -7,7 +9,9 @@ import Ecosystem from "@/components/home/Ecosystem";
 import InternationalDomains from "@/components/home/InternationalDomains";
 import WhyZoiko from "@/components/home/WhyZoiko";
 import FAQ from "@/components/home/FAQ";
-import IdeaCta from "@/components/home/IdeaCta";
+import IdeaCta from "@/components/home/IdeaCta";
+
+export const metadata: Metadata = withSeo("/");
 
 /* Plus Jakarta Sans for most headings; Montserrat for the Ecosystem, FAQ and closing CTA headings (as in the design). */
 

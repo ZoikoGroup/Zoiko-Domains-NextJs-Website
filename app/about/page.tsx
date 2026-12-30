@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import Hero from "@/components/about-us/Hero";
 import WhoWeAre from "@/components/about-us/WhoWeAre";
 import Problems from "@/components/about-us/Problems";
@@ -13,12 +14,12 @@ import NextIdeaCta from "@/components/about-us/NextIdeaCta";
 import FinalCta from "@/components/home/FinalCta";
 import DigitalWorldBanner from "@/components/home/DigitalWorldBanner";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/about", {
   title: "About Zoiko Domains",
   description:
     "Zoiko Domains is a domain services brand of Zoiko Tech Inc. focused on the entire domain lifecycle — discover, establish, connect and protect, with you in control.",
   alternates: { canonical: "/about" },
-};
+});
 
 export default function AboutPage() {
   return (

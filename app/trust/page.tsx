@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/trust", {
   title: "Trust Center",
   description: "Security, privacy, abuse reporting, service status, and compliance commitments at Zoiko Domains.",
   alternates: { canonical: "/trust" },
-};
+});
 
 export default function TrustCenterPage() {
   return (

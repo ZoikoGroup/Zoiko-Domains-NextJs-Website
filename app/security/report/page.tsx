@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import FormFlowPage from "@/components/templates/FormFlowPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/security/report", {
   title: "Security Reporting",
   description: "Report security vulnerabilities responsibly to the Zoiko Domains security team.",
   alternates: { canonical: "/security/report" },
-};
+});
 
 export default function SecurityReportPage() {
   return (

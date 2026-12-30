@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains/extensions", {
   title: "Domain Extensions",
   description: "Explore supported top-level domains (TLDs), eligibility requirements, and lifecycle policies.",
   alternates: { canonical: "/domains/extensions" },
-};
+});
 
 export default function DomainExtensionsPage() {
   return (

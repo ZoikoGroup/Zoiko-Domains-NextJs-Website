@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import LegalDocPage from "@/components/templates/LegalDocPage";
 import { LEGAL_DOCS } from "@/lib/legalDocs";
@@ -17,11 +18,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { policy } = await params;
   const doc = LEGAL_DOCS[policy];
   if (!doc) return { title: "Legal Policy" };
-  return {
+  return withSeo(`/legal/${doc.slug}`, {
     title: doc.title,
     description: doc.description,
     alternates: { canonical: `/legal/${doc.slug}` },
-  };
+  });
 }
 
 export default async function LegalPolicyRoute({ params }: Props) {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/features/url-forwarding", {
   title: "URL Forwarding",
   description: "Redirect your domain or subdomains to any destination URL with 301 or 302 forwarding.",
   alternates: { canonical: "/features/url-forwarding" },
-};
+});
 
 export default function UrlForwardingPage() {
   return (

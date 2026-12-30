@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains/recover", {
   title: "Expired Domain Recovery",
   description: "How domain expiration, renewal grace periods, and redemption recovery work.",
   alternates: { canonical: "/domains/recover" },
-};
+});
 
 export default function DomainRecoverPage() {
   return (

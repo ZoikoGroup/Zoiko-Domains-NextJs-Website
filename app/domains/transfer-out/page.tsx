@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains/transfer-out", {
   title: "Domain Transfer-Out Guidance",
   description: "How to unlock your domain, reveal your authorization code, and transfer out cleanly.",
   alternates: { canonical: "/domains/transfer-out" },
-};
+});
 
 export default function DomainTransferOutPage() {
   return (

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/security/transfer-lock", {
   title: "Registrar Transfer Lock",
   description: "Protect your domains from unauthorized transfers with registrar transfer lock.",
   alternates: { canonical: "/security/transfer-lock" },
-};
+});
 
 export default function TransferLockPage() {
   return (
