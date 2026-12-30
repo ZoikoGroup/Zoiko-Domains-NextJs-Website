@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
@@ -21,11 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tld } = await params;
   const entry = TLD_DATA[tld];
   if (!entry) return { title: "Domain Extension" };
-  return {
+  return withSeo(`/domains/extensions/${tld}`, {
     title: `${entry.label} Domain Extension`,
     description: entry.summary,
     alternates: { canonical: `/domains/extensions/${tld}` },
-  };
+  });
 }
 
 export default async function ExtensionDetailPage({ params }: Props) {

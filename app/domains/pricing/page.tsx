@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import { plusJakartaSans, montserrat } from "@/app/fonts";
 import PricingHero from "@/components/domain-pricing/PricingHero";
 import PricingExplorer from "@/components/domain-pricing/PricingExplorer";
@@ -8,11 +9,11 @@ import PricingFaq from "@/components/domain-pricing/PricingFaq";
 
 /* Montserrat for the hero, extension cards and catalogue; Plus Jakarta Sans for the lower sections. */
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains/pricing", {
   title: "Domain Pricing",
   description: "Transparent registration, transfer and renewal pricing for popular domain extensions, with honest renewal prices and no transfer-out fees.",
   alternates: { canonical: "/domains/pricing" },
-};
+});
 
 export default function PricingPage() {
   return (

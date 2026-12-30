@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains", {
   title: "Domains Overview",
   description: "Search, register, transfer, renew, and protect domain names with Zoiko Domains.",
   alternates: { canonical: "/domains" },
-};
+});
 
 export default function DomainsOverviewPage() {
   return (

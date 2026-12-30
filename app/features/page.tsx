@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/features", {
   title: "Included Features",
   description: "Explore included domain features: authoritative DNS, DNSSEC, domain privacy, transfer lock, and forwarding.",
   alternates: { canonical: "/features" },
-};
+});
 
 export default function FeaturesOverviewPage() {
   return (

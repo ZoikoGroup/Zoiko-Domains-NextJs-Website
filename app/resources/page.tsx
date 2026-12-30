@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/resources", {
   title: "Resources Hub",
   description: "Plain-language domain guides, transfer walkthroughs, glossary terms, and help articles.",
   alternates: { canonical: "/resources" },
-};
+});
 
 export default function ResourcesHubPage() {
   return (

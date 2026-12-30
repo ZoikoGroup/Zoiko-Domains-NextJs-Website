@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/domains/renew", {
   title: "Domain Renewal Overview",
   description: "Keep your domains active with clear renewal pricing, auto-renew controls, and grace period protections.",
   alternates: { canonical: "/domains/renew" },
-};
+});
 
 export default function DomainRenewPage() {
   return (

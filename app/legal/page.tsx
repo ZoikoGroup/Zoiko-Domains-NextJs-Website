@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/legal", {
   title: "Legal Center",
   description: "Terms of service, domain registration agreement, privacy policy, and compliance documentation.",
   alternates: { canonical: "/legal" },
-};
+});
 
 export default function LegalCenterPage() {
   return (

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withSeo } from "@/lib/seo";
 import InfoHubPage from "@/components/templates/InfoHubPage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo("/help/complaints", {
   title: "Complaints and Escalation",
   description: "How to file a complaint or escalate an unresolved domain support issue.",
   alternates: { canonical: "/help/complaints" },
-};
+});
 
 export default function ComplaintsPage() {
   return (
